@@ -12,6 +12,7 @@ import {
   Hero,
   Management,
   Membership,
+  Parks,
   Policy,
   Purpose,
   ServiceList,
@@ -52,7 +53,15 @@ const VIEWS: Record<string, View> = {
   "mipa-structure": { title: "Гишүүнчлэл", tabs: ABOUT_TABS, content: <Membership /> },
   "mipa-forum": { title: "Форум", content: <Forum /> },
   "mipa-news": { title: "Мэдээ, арга хэмжээ", content: <News /> },
-  "mipa-parks": { title: "Паркууд", content: <Shortcuts /> },
+  "mipa-parks": {
+    title: "Паркууд",
+    content: (
+      <>
+        <Shortcuts />
+        <Parks />
+      </>
+    ),
+  },
   "mipa-services": {
     title: "Үйлчилгээ",
     tabs: SERVICE_TABS,

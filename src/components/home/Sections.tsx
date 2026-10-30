@@ -9,6 +9,7 @@ import {
   HERO,
   MANAGEMENT,
   MEMBERSHIP,
+  PARKS,
   POLICY,
   PURPOSE,
   SERVICES,
@@ -55,6 +56,35 @@ export function Shortcuts() {
         </SmartLink>
       ))}
     </div>
+  );
+}
+
+export function Parks() {
+  return (
+    <section className="parks">
+      <div className="mp-wrap">
+        {PARKS.groups.map((g) => (
+          <div key={g.title} className="parks-group">
+            <div className="parks-head">
+              <h2>{g.title}</h2>
+              {g.href && <SmartLink href={g.href}>{PARKS.allLabel}</SmartLink>}
+            </div>
+            <div className="parks-grid">
+              {g.items.map((p) => (
+                <SmartLink key={p.href} href={p.href} className="park-card">
+                  <img src={p.image} alt="" loading="lazy" />
+                  <span className="park-body">
+                    <strong>{p.name}</strong>
+                    <small>{p.place}</small>
+                    <span>{p.focus}</span>
+                  </span>
+                </SmartLink>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
   );
 }
 

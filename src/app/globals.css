@@ -1748,3 +1748,91 @@ html[data-translating] body {
   border-color: var(--green);
   color: #fff;
 }
+
+/* Parks view: every park, grouped */
+.parks {
+  padding: 20px 28px 70px;
+  background: var(--paper);
+}
+.parks-group + .parks-group {
+  margin-top: 48px;
+}
+.parks-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--green);
+}
+.parks-head h2 {
+  margin: 0;
+  font-size: clamp(22px, 2.4vw, 28px);
+  letter-spacing: -0.02em;
+}
+.parks-head a {
+  color: var(--green-link);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.parks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.park-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dce5e3;
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.park-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px #102d3a1a;
+}
+.park-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.park-body {
+  display: grid;
+  gap: 6px;
+  padding: 18px 20px 22px;
+}
+.park-body strong {
+  font-size: 19px;
+  line-height: 1.3;
+}
+.park-body small {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+.park-body span {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+@media (max-width: 980px) {
+  .parks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .parks {
+    padding: 12px 16px 48px;
+  }
+  .parks-grid {
+    grid-template-columns: 1fr;
+  }
+}
