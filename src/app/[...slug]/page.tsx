@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { TildaPage } from "@/components/TildaPage";
-import { allRoutes, getPage } from "@/content/pages";
+import { allRoutes, getPage, pageTitle } from "@/content/pages";
 import { PENDING_TRANSLATION_SCRIPT } from "@/lib/pendingView";
 
 type Props = { params: Promise<{ slug: string[] }> };
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = getPage("/" + (await params).slug.join("/"));
   if (!page) return {};
   return {
-    title: page.title,
+    title: pageTitle(page),
     description: page.description || undefined,
     openGraph: page.ogImage ? { images: [page.ogImage] } : undefined,
   };

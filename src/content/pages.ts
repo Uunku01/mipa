@@ -27,3 +27,32 @@ export function getPage(route: string): PageContent | undefined {
 export function allRoutes(): string[] {
   return Object.keys(pages);
 }
+
+// Tilda page titles that aren't fit to show as a heading
+const TITLE_OVERRIDES: Record<string, string> = {
+  "/mnmainblog": "Мэдээ, мэдээлэл",
+  "/mnabout": "Бидний тухай",
+  "/enabout": "About us",
+  "/enmainblog": "News",
+  "/en": "Mongolian Industrial Technology Parks Association",
+};
+
+export function pageTitle(page: PageContent) {
+  return TITLE_OVERRIDES[page.route] ?? page.title.replace(/^Eng\./, "");
+}
+
+// The page whose card list links here (e.g. a park's "Хүнд үйлдвэрийн парк"), for the back link
+let parents: Map<string, string> | undefined;
+export function parentOf(route: string): { route: string; title: string } | undefined {
+  if (!parents) {
+    parents = new Map();
+    for (const page of Object.values(pages)) {
+      for (const b of page.blocks) {
+        if (b.kind !== "html" || b.type !== "404") continue;
+        for (const m of b.html.matchAll(/href="(\/[^"#]+)"/g)) if (!parents.has(m[1]) && m[1] !== page.route) parents.set(m[1], page.route);
+      }
+    }
+  }
+  const parent = parents.get(route);
+  return parent && pages[parent] ? { route: parent, title: pageTitle(pages[parent]) } : undefined;
+}
