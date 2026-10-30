@@ -1,17 +1,20 @@
 "use client";
 
 import { useEffect, useSyncExternalStore } from "react";
+import { HAS_CYRILLIC, dictionaryFile, translateTexts, type Lang } from "@/lib/translation";
 
-// In-page machine translation of the Mongolian pages. Text nodes are sent in batches to Google's
-// translation endpoint and swapped in place; the page never leaves this site. Results are cached in
-// localStorage, and switching back to MN restores the original text without a reload.
+// In-page translation of the Mongolian pages; the page never leaves this site.
+// 1. Pre-built translations (public/i18n, from `npm run translations`) are applied straight away.
+// 2. Anything not in them (new content) is machine-translated live, batch by batch, and cached in
+//    localStorage. Switching back to MN restores the original text without a reload.
 
-export type Lang = "mn" | "en" | "zh-CN";
+export type { Lang };
 
 const STORAGE_KEY = "mipa-lang";
 const CACHE_KEY = (lang: Lang) => `mipa-tr2-${lang}`;
-const ENDPOINT = "https://translate.googleapis.com/translate_a/t?client=gtx&sl=mn&format=text&tl=";
-const BATCH_CHARS = 3000;
+// While a chosen language is being applied on load the page is hidden (see PENDING_TRANSLATION_SCRIPT);
+// this is the longest we keep it hidden waiting for live translations.
+const REVEAL_AFTER_MS = 1200;
 
 // ---- chosen language (shared by the header buttons and the translator) ----
 
@@ -45,59 +48,7 @@ export function useLang(): Lang {
   );
 }
 
-// ---- proper names are transliterated, not translated ----
-// Machine translation turns names into words ("Дархан" -> "Blacksmith"), so before a text is sent,
-// its proper names are written in Latin letters, which the translator leaves alone.
-
-const LATIN: Record<string, string> = {
-  а: "a", б: "b", в: "v", г: "g", д: "d", е: "ye", ё: "yo", ж: "j", з: "z", и: "i", й: "i", к: "k", л: "l",
-  м: "m", н: "n", о: "o", ө: "u", п: "p", р: "r", с: "s", т: "t", у: "u", ү: "u", ф: "f", х: "kh", ц: "ts",
-  ч: "ch", ш: "sh", щ: "sh", ъ: "", ы: "y", ь: "i", э: "e", ю: "yu", я: "ya",
-};
-
-export function transliterate(text: string) {
-  return text.replace(/[А-ЯЁӨҮа-яёөү]/g, (ch) => {
-    const lower = ch.toLowerCase();
-    const latin = LATIN[lower] ?? ch;
-    return ch === lower ? latin : latin.charAt(0).toUpperCase() + latin.slice(1);
-  });
-}
-
-// Names that are transliterated wherever they appear, even at the start of a sentence
-const PLACE_NAMES = [
-  "Бор-Өндөр", "Багануур", "Хөтөл", "Дархан", "Тавантолгой", "Эрдэнэт", "Эмээлт", "Багахангай", "Налайх",
-  "Улаанбаатар", "Хэнтий", "Завхан", "Дорноговь", "Өмнөговь", "Дундговь", "Говьсүмбэр", "Говь-Алтай", "Төв",
-  "Булган", "Сэлэнгэ", "Дорнод", "Сүхбаатар", "Баян-Өлгий", "Ховд", "Увс", "Хөвсгөл", "Архангай", "Өвөрхангай",
-  "Баянхонгор", "Орхон", "Дархан-Уул", "Сайншанд", "Замын-Үүд", "Чойр", "Юнион",
-];
-// Capitalised words that are not names: state names with an established translation (Mongolia, the
-// State Great Khural…) and job titles, which Mongolian also capitalises ("Гүйцэтгэх захирал")
-const TRANSLATE_ANYWAY = new Set([
-  "Монгол", "Монголын", "Монголд", "Улс", "Улсын", "Улсад", "Их", "Хурал", "Хурлын", "Засгийн", "Ерөнхий",
-  "Үндэсний", "Хятад", "Хятадын", "Солонгос",
-  "Гүйцэтгэх", "Захирал", "Ерөнхийлөгч", "Ерөнхийлөгчийн", "Сайд", "Дарга", "Орлогч", "Гишүүн", "Зөвлөх",
-  "Тэргүүн", "Профессор", "Доктор", "Менежер", "Нарийн", "Зохицуулагч",
-]);
-
-const WORD = "[А-ЯЁӨҮ][а-яёөү]+(?:-[А-ЯЁӨҮа-яёөү][а-яёөү]*)?";
-const PLACE_RE = new RegExp(`(^|[^А-ЯЁӨҮа-яёөү-])((?:${PLACE_NAMES.join("|")})[а-яёөү]*)`, "g");
-const INITIAL_NAME_RE = /\b([А-ЯЁӨҮ]\.\s?[А-ЯЁӨҮ][а-яёөү]+)/g; // С.Ганбаатар
-const QUOTED_RE = /([“"«])([А-ЯЁӨҮ][^“”"«»]{1,40}?)([”"»])/g; // “Эрдэнэс Монгол”
-const MID_SENTENCE_RE = new RegExp(`([^.!?:;\\n(\\s]\\s+)((?:${WORD})(?:\\s+${WORD})*)`, "g");
-
-function protectNames(text: string) {
-  return text
-    .replace(INITIAL_NAME_RE, (m) => transliterate(m))
-    .replace(QUOTED_RE, (m, open, inner, close) => open + transliterate(inner) + close)
-    .replace(PLACE_RE, (m, before, name) => before + transliterate(name))
-    .replace(MID_SENTENCE_RE, (m, before, names: string) => {
-      const words = names.split(/\s+/);
-      if (words.every((w) => TRANSLATE_ANYWAY.has(w))) return m;
-      return before + words.map((w) => (TRANSLATE_ANYWAY.has(w) ? w : transliterate(w))).join(" ");
-    });
-}
-
-// ---- translation cache ----
+// ---- translations: pre-built dictionaries + live cache ----
 
 const caches: Partial<Record<Lang, Map<string, string>>> = {};
 
@@ -112,53 +63,37 @@ function cacheFor(lang: Lang) {
   return caches[lang]!;
 }
 
-function saveCache(lang: Lang) {
+// Only live results are saved; dictionaries come back from the HTTP cache
+const live: Partial<Record<Lang, Record<string, string>>> = {};
+function saveLive(lang: Lang, results: Map<string, string>) {
   try {
-    localStorage.setItem(CACHE_KEY(lang), JSON.stringify(Object.fromEntries(cacheFor(lang))));
+    const saved = (live[lang] ??= JSON.parse(localStorage.getItem(CACHE_KEY(lang)) || "{}"));
+    results.forEach((v, k) => (saved[k] = v));
+    localStorage.setItem(CACHE_KEY(lang), JSON.stringify(saved));
   } catch {}
 }
 
-async function fetchTranslations(lang: Lang, texts: string[]) {
-  const cache = cacheFor(lang);
-  // What actually goes to the translator: names in Latin letters, ҮТП as its English abbreviation
-  const prepared = new Map(texts.map((t) => [t, protectNames(t).replace(/ҮТП/g, "ITP")]));
-  for (const [src, text] of prepared) if (!HAS_CYRILLIC.test(text)) cache.set(src, text); // nothing left to translate
-  const batches: string[][] = [[]];
-  let size = 0;
-  for (const t of texts.filter((t) => !cache.has(t))) {
-    if (size + t.length > BATCH_CHARS && batches[batches.length - 1].length) {
-      batches.push([]);
-      size = 0;
-    }
-    batches[batches.length - 1].push(t);
-    size += t.length;
+const loadedDictionaries = new Map<string, Promise<void>>();
+function loadDictionary(lang: Lang, file: string) {
+  const url = `/i18n/${lang}/${file}.json`;
+  if (!loadedDictionaries.has(url)) {
+    loadedDictionaries.set(
+      url,
+      fetch(url)
+        .then((r) => (r.ok ? r.json() : {}))
+        .then((dict: Record<string, string>) => {
+          const cache = cacheFor(lang);
+          for (const [k, v] of Object.entries(dict)) if (!cache.has(k)) cache.set(k, v);
+        })
+        .catch(() => {})
+    );
   }
-  await Promise.all(
-    batches.map(async (batch) => {
-      if (!batch.length) return;
-      const body = new URLSearchParams();
-      batch.forEach((src) => body.append("q", prepared.get(src)!));
-      try {
-        const res = await fetch(ENDPOINT + lang, { method: "POST", body });
-        const out: unknown = await res.json();
-        if (!Array.isArray(out)) return;
-        batch.forEach((src, i) => {
-          const tr = out[i];
-          const text = Array.isArray(tr) ? tr[0] : tr;
-          if (typeof text === "string") cache.set(src, lang === "en" ? text.replace(/\bUTP\b/g, "ITP") : text);
-        });
-      } catch {
-        // Network trouble: leave this batch in Mongolian and try again on the next change
-      }
-    })
-  );
-  saveCache(lang);
+  return loadedDictionaries.get(url)!;
 }
 
 // ---- DOM walking ----
 
 const SKIP_TAGS = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA", "CODE", "IFRAME", "SVG"]);
-const HAS_CYRILLIC = /[Ѐ-ӿ]/;
 
 // What each text node said in Mongolian, and what we last wrote into it
 const originals = new WeakMap<Text, string>();
@@ -190,38 +125,65 @@ function write(node: Text, value: string) {
   written.set(node, value);
 }
 
+function reveal() {
+  document.documentElement.removeAttribute("data-translating");
+}
+
 let titleSource = "";
 
-async function translatePage(lang: Lang) {
-  const nodes = textNodes(document.body);
+// Writes every known translation into the page as it is now; returns the texts still missing
+function applyTranslations(lang: Lang) {
   const cache = cacheFor(lang);
-
-  if (lang === "mn") {
-    for (const n of nodes) if (originals.has(n) && written.get(n) === n.nodeValue) write(n, originals.get(n)!);
-    if (titleSource && document.title !== titleSource) document.title = titleSource;
-    return;
-  }
-
-  const items = nodes
-    .map((n) => {
-      const src = sourceOf(n);
-      return { n, src, key: src.trim() };
-    })
-    .filter((i) => i.key && HAS_CYRILLIC.test(i.key));
-
-  const title = document.title;
-  if (HAS_CYRILLIC.test(title)) titleSource = title;
-
-  const missing = [...new Set([...items.map((i) => i.key), titleSource].filter((k) => k && !cache.has(k)))];
-  if (missing.length) await fetchTranslations(lang, missing);
-  if (readLang() !== lang) return; // language changed while waiting
-
-  for (const { n, src, key } of items) {
+  const missing = new Set<string>();
+  for (const n of textNodes(document.body)) {
+    const src = sourceOf(n);
+    const key = src.trim();
+    if (!key || !HAS_CYRILLIC.test(key)) continue;
     const tr = cache.get(key);
     if (tr) write(n, src.replace(key, tr));
+    else missing.add(key);
   }
+  if (HAS_CYRILLIC.test(document.title)) titleSource = document.title;
   const trTitle = titleSource && cache.get(titleSource);
-  if (trTitle && document.title !== trTitle) document.title = trTitle;
+  if (trTitle) {
+    if (document.title !== trTitle) document.title = trTitle;
+  } else if (titleSource) missing.add(titleSource);
+  return missing;
+}
+
+function restoreMongolian() {
+  for (const n of textNodes(document.body)) if (originals.has(n) && written.get(n) === n.nodeValue) write(n, originals.get(n)!);
+  if (titleSource && document.title !== titleSource) document.title = titleSource;
+}
+
+// Texts already on their way to the translator, so overlapping passes don't ask twice
+const inFlight = new Set<string>();
+
+async function translatePage(lang: Lang) {
+  if (lang === "mn") {
+    restoreMongolian();
+    return reveal();
+  }
+
+  await Promise.all([loadDictionary(lang, "common"), loadDictionary(lang, dictionaryFile(location.pathname))]);
+  if (readLang() !== lang) return; // language changed while loading
+
+  const missing = [...applyTranslations(lang)].filter((k) => !inFlight.has(k));
+  if (!missing.length) return inFlight.size ? undefined : reveal();
+
+  missing.forEach((k) => inFlight.add(k));
+  const revealTimer = setTimeout(reveal, REVEAL_AFTER_MS);
+  const cache = cacheFor(lang);
+  const results = await translateTexts(lang, missing, {
+    onBatch: (got) => {
+      got.forEach((v, k) => cache.set(k, v));
+      if (readLang() === lang) applyTranslations(lang);
+    },
+  });
+  missing.forEach((k) => inFlight.delete(k));
+  clearTimeout(revealTimer);
+  saveLive(lang, results);
+  reveal();
 }
 
 // Mounted once on the Mongolian pages; follows the chosen language and any re-rendered content.
@@ -231,19 +193,13 @@ export function PageTranslator() {
   useEffect(() => {
     document.documentElement.lang = lang === "mn" ? "mn" : lang;
     let timer: ReturnType<typeof setTimeout> | undefined;
-    let running = false;
-    const run = async () => {
-      if (running) return void (timer = setTimeout(run, 150));
-      running = true;
-      await translatePage(lang);
-      running = false;
-    };
+    const run = () => void translatePage(lang);
     run();
     if (lang === "mn") return;
 
     const observer = new MutationObserver(() => {
       clearTimeout(timer);
-      timer = setTimeout(run, 120);
+      timer = setTimeout(run, 30);
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
     const titleEl = document.querySelector("title");

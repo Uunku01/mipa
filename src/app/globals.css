@@ -1673,3 +1673,8 @@ html[data-view-pending] main.home {
 .langs button:hover {
   color: #c6ddba;
 }
+
+/* Hidden until the chosen language is applied (see lib/pendingView.ts) */
+html[data-translating] body {
+  visibility: hidden;
+}

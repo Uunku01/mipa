@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { TildaPage } from "@/components/TildaPage";
 import { allRoutes, getPage } from "@/content/pages";
+import { PENDING_TRANSLATION_SCRIPT } from "@/lib/pendingView";
 
 type Props = { params: Promise<{ slug: string[] }> };
 
@@ -29,6 +30,7 @@ export default async function SubPage({ params }: Props) {
 
   return (
     <div lang={page.lang}>
+      {page.lang === "mn" && <script dangerouslySetInnerHTML={{ __html: PENDING_TRANSLATION_SCRIPT }} />}
       <Header lang={page.lang} alternates={page.alternates} />
       <TildaPage page={page} />
       {!page.hideFooter && <Footer lang={page.lang} />}
