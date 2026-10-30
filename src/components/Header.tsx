@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { LANG_MN, LOGO, NAV_EN, NAV_MN, VIEW_MENU, type NavItem } from "@/content/site";
 import { useHash } from "@/lib/useHash";
+import { GoogleTranslate, setLang, useLang } from "./Translate";
 
 export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; alternates?: Record<string, string> }) {
   const pathname = usePathname();
@@ -21,12 +22,7 @@ export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; altern
   const href = (h: string) => (h.startsWith("#mipa-") && pathname !== "/" ? `/${h}` : h);
   const active = pathname === "/" ? VIEW_MENU[hash] : undefined;
   const nav: NavItem[] = isEn ? NAV_EN : NAV_MN;
-  const langs = isEn
-    ? [
-        { label: "EN", href: alternates?.en || "/en" },
-        { label: "MN", href: alternates?.mn || "/" },
-      ]
-    : LANG_MN;
+  const shownLang = useLang();
 
   return (
     <header className="site-header">
@@ -60,13 +56,29 @@ export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; altern
               </a>
             )
           )}
-          <span className="langs">
-            {langs.map((l) => (
-              <a key={l.label} href={l.href} className={l.label === (isEn ? "EN" : "MN") ? "lang-active" : undefined}>
-                {l.label}
-              </a>
-            ))}
+          <span className="langs notranslate" translate="no">
+            {isEn ? (
+              <>
+                <a href={alternates?.en || "/en"} className="lang-active">
+                  EN
+                </a>
+                <a href={alternates?.mn || "/"}>MN</a>
+              </>
+            ) : (
+              LANG_MN.map((l) => (
+                <button
+                  key={l.lang}
+                  type="button"
+                  className={l.lang === shownLang ? "lang-active" : undefined}
+                  aria-pressed={l.lang === shownLang}
+                  onClick={() => l.lang !== shownLang && setLang(l.lang)}
+                >
+                  {l.label}
+                </button>
+              ))
+            )}
           </span>
+          {!isEn && <GoogleTranslate />}
         </nav>
       </div>
     </header>

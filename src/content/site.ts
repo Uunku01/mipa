@@ -43,11 +43,12 @@ export const VIEW_MENU: Record<string, string> = {
   "mipa-domestic-partners": "#mipa-international-partners",
 };
 
+// Mongolian pages are translated in place (see components/Translate.tsx)
 export const LANG_MN = [
-  { label: "MN", href: "/" },
-  { label: "EN", href: "https://translate.google.com/translate?sl=mn&tl=en&u=https%3A%2F%2Fmipa.mn%2F" },
-  { label: "中文", href: "https://translate.google.com/translate?sl=mn&tl=zh-CN&u=https%3A%2F%2Fmipa.mn%2F" },
-];
+  { label: "MN", lang: "mn" },
+  { label: "EN", lang: "en" },
+  { label: "中文", lang: "zh-CN" },
+] as const;
 
 export const NAV_EN: NavItem[] = [
   { label: "About us", href: "/enabout" },
