@@ -5,3 +5,4 @@ out/
 .claude/
 next-env.d.ts
 *.tsbuildinfo
+.next-preview/

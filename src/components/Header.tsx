@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { LANG_MN, LOGO, NAV_EN, NAV_MN, VIEW_MENU, type NavItem } from "@/content/site";
 import { useHash } from "@/lib/useHash";
-import { GoogleTranslate, setLang, useLang } from "./Translate";
+import { PageTranslator, setLang, useLang } from "./Translate";
 
 export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; alternates?: Record<string, string> }) {
   const pathname = usePathname();
@@ -71,14 +71,14 @@ export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; altern
                   type="button"
                   className={l.lang === shownLang ? "lang-active" : undefined}
                   aria-pressed={l.lang === shownLang}
-                  onClick={() => l.lang !== shownLang && setLang(l.lang)}
+                  onClick={() => setLang(l.lang)}
                 >
                   {l.label}
                 </button>
               ))
             )}
           </span>
-          {!isEn && <GoogleTranslate />}
+          {!isEn && <PageTranslator />}
         </nav>
       </div>
     </header>

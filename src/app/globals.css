@@ -1673,24 +1673,3 @@ html[data-view-pending] main.home {
 .langs button:hover {
   color: #c6ddba;
 }
-
-/* Hide Google Translate's own toolbar and tooltips; the header buttons replace them */
-iframe.skiptranslate,
-.goog-te-banner-frame,
-.goog-te-balloon-frame,
-#goog-gt-tt,
-.goog-tooltip,
-.VIpgJd-ZVi9od-ORHb-OEVmcd,
-.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
-.VIpgJd-ZVi9od-l4eHX-hSRGPd,
-#google-translate {
-  display: none !important;
-}
-html,
-body {
-  top: 0 !important;
-}
-.goog-text-highlight {
-  background: none !important;
-  box-shadow: none !important;
-}

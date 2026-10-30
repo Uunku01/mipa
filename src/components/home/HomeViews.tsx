@@ -103,14 +103,15 @@ export function HomeViews() {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [viewKey]);
 
-  // Next.js applies the page's metadata title after hydration, so keep re-asserting the view's title
+  // Next.js applies the page's metadata title after hydration; put the view's title back when it does.
+  // (Only then: the page translator may legitimately replace the title with a translation.)
   useEffect(() => {
     const title = view ? `${view.title} | МҮТПНХ` : SITE_TITLE;
     document.title = title;
     const head = document.querySelector("head");
     if (!head) return;
     const observer = new MutationObserver(() => {
-      if (document.title !== title) document.title = title;
+      if (document.title === SITE_TITLE && title !== SITE_TITLE) document.title = title;
     });
     observer.observe(head, { subtree: true, childList: true, characterData: true });
     return () => observer.disconnect();
