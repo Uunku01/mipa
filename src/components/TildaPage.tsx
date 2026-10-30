@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { pageTitle, parentOf, type Block, type PageContent } from "@/content/pages";
 import { TildaForm } from "./TildaForm";
 
@@ -19,10 +18,10 @@ function hasCover(block: Block | undefined) {
 export function TildaPage({ page }: { page: PageContent }) {
   const title = pageTitle(page);
   const parent = parentOf(page.route);
-  const back = parent ?? (page.lang === "en" ? { route: "/en", title: "Home" } : { route: "/", title: "Нүүр хуудас" });
+  const back = parent ?? { route: "/", title: "Нүүр хуудас" };
   const [first] = page.blocks;
   // Pages starting with a hand-written section or a photo cover bring their own heading
-  const ownHeading = first?.kind === "custom" || hasCover(first) || (first?.kind === "html" && !!first.bgImage);
+  const ownHeading = first?.kind === "custom" || hasCover(first);
   // The heading block repeated by the page header is left out
   const blocks = page.blocks.filter(
     (b) => !(b.kind === "html" && b.type === "127" && b.html.replace(/<[^>]+>/g, "").trim() === title.trim())
@@ -68,12 +67,9 @@ export function TildaPage({ page }: { page: PageContent }) {
             </section>
           );
         }
-        // Background photos (e.g. the English home page) stay, with white text over a dark overlay
-        const style: CSSProperties = {};
-        if (b.bgImage) style.backgroundImage = `linear-gradient(#0b2533b3,#0b2533b3),url('${b.bgImage}')`;
-        const cls = ["tb", `tb-${b.type}`, TEXT_TYPES.has(b.type) && "tb-text", b.bgImage && "tb-photo"].filter(Boolean).join(" ");
+        const cls = ["tb", `tb-${b.type}`, TEXT_TYPES.has(b.type) && "tb-text"].filter(Boolean).join(" ");
         return (
-          <section key={b.id} className={cls} style={style}>
+          <section key={b.id} className={cls}>
             <div className="tb-wrap" dangerouslySetInnerHTML={{ __html: plain(b.html) }} />
           </section>
         );

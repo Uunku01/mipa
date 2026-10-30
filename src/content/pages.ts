@@ -9,12 +9,10 @@ export type Block =
 
 export type PageContent = {
   route: string;
-  lang: "mn" | "en";
   title: string;
   description: string;
   ogImage: string;
   hideFooter: boolean;
-  alternates: Record<string, string>;
   blocks: Block[];
 };
 
@@ -32,13 +30,10 @@ export function allRoutes(): string[] {
 const TITLE_OVERRIDES: Record<string, string> = {
   "/mnmainblog": "Мэдээ, мэдээлэл",
   "/mnabout": "Бидний тухай",
-  "/enabout": "About us",
-  "/enmainblog": "News",
-  "/en": "Mongolian Industrial Technology Parks Association",
 };
 
 export function pageTitle(page: PageContent) {
-  return TITLE_OVERRIDES[page.route] ?? page.title.replace(/^Eng\./, "");
+  return TITLE_OVERRIDES[page.route] ?? page.title;
 }
 
 // The page whose card list links here (e.g. a park's "Хүнд үйлдвэрийн парк"), for the back link

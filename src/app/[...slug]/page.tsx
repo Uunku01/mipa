@@ -29,11 +29,11 @@ export default async function SubPage({ params }: Props) {
   if (!page) notFound();
 
   return (
-    <div lang={page.lang}>
-      {page.lang === "mn" && <script dangerouslySetInnerHTML={{ __html: PENDING_TRANSLATION_SCRIPT }} />}
-      <Header lang={page.lang} alternates={page.alternates} />
+    <>
+      <script dangerouslySetInnerHTML={{ __html: PENDING_TRANSLATION_SCRIPT }} />
+      <Header />
       <TildaPage page={page} />
-      {!page.hideFooter && <Footer lang={page.lang} />}
-    </div>
+      {!page.hideFooter && <Footer />}
+    </>
   );
 }

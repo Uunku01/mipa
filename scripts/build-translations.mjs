@@ -62,8 +62,7 @@ function textsInSource() {
 
 const routes = { "/": textsOf(fs.readFileSync(path.join(appDir, "index.html"), "utf8")) };
 for (const t of textsInSource()) routes["/"].add(t);
-for (const [route, page] of Object.entries(pages)) {
-  if (page.lang !== "mn") continue;
+for (const route of Object.keys(pages)) {
   const file = path.join(appDir, route.slice(1) + ".html");
   if (fs.existsSync(file)) routes[route] = textsOf(fs.readFileSync(file, "utf8"));
   else console.warn("not built:", route);

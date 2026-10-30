@@ -68,8 +68,7 @@ summary:focus-visible {
   align-items: center;
   gap: 2px;
 }
-.site-nav > a,
-.dropdown > a {
+.site-nav > a {
   padding: 8px;
   color: #fff;
   font-size: 13px;
@@ -87,45 +86,8 @@ summary:focus-visible {
   display: flex;
   margin-left: 14px;
 }
-.langs a {
-  padding: 8px;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-}
 .langs .lang-active {
   opacity: 0.55;
-}
-.dropdown {
-  position: relative;
-}
-.dropdown-menu {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  display: none;
-  min-width: 260px;
-  padding: 10px 0;
-  background: #fff;
-  border-radius: 8px;
-  box-shadow: 0 10px 28px #102d3a24;
-}
-.dropdown:hover .dropdown-menu,
-.dropdown:focus-within .dropdown-menu {
-  display: block;
-}
-.dropdown-menu a {
-  display: block;
-  padding: 8px 18px;
-  color: var(--ink);
-  font-size: 14px;
-  line-height: 1.4;
-  text-decoration: none;
-}
-.dropdown-menu a:hover {
-  background: var(--tint);
-  color: var(--green);
 }
 .burger {
   display: none;
@@ -171,21 +133,10 @@ summary:focus-visible {
   .site-nav.open {
     display: flex;
   }
-  .site-nav > a,
-  .dropdown > a {
+  .site-nav > a {
     display: block;
     padding: 9px 8px;
     font-size: 15px;
-  }
-  .dropdown-menu {
-    position: static;
-    display: block;
-    padding: 0 0 6px 14px;
-    background: none;
-    box-shadow: none;
-  }
-  .dropdown-menu a {
-    color: #c9d6dc;
   }
   .langs {
     margin: 10px 0 0;
@@ -1466,23 +1417,6 @@ summary:focus-visible {
   object-fit: cover;
 }
 
-/* Blocks with a background photo (English home): white text over a dark overlay */
-.tb-photo {
-  padding: 110px 28px;
-  background-position: center;
-  background-size: cover;
-  color: #fff;
-}
-.tb-photo .text {
-  color: #fff;
-}
-.tb-photo .tb-wrap > .text:first-child {
-  font-size: clamp(32px, 5vw, 64px);
-  font-weight: 700;
-  line-height: 1.05;
-  text-transform: uppercase;
-}
-
 /* Card grids: park lists and news lists */
 .tb-404 .tb-wrap {
   display: grid;
@@ -1625,14 +1559,14 @@ summary:focus-visible {
   font-weight: 700;
 }
 /* Free-layout blocks: a centred document heading (law title page) or a large diagram */
-.tb-396:not(.tb-photo) .tb-wrap {
+.tb-396 .tb-wrap {
   max-width: 900px;
   text-align: center;
 }
-.tb-396:not(.tb-photo) .tb-wrap > img {
+.tb-396 .tb-wrap > img {
   margin: 0 auto 20px;
 }
-.tb-396:not(.tb-photo) .text {
+.tb-396 .text {
   margin-bottom: 8px;
 }
 
@@ -1762,4 +1696,55 @@ html[data-view-pending] main.home {
 /* Hidden until the chosen language is applied (see lib/pendingView.ts) */
 html[data-translating] body {
   visibility: hidden;
+}
+
+/* 404 page */
+.not-found {
+  display: flex;
+  align-items: center;
+  min-height: 70vh;
+  padding: 140px 28px 80px;
+  background: #edf3ee;
+}
+.not-found > div {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: auto;
+}
+.not-found-code {
+  margin: 0;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.not-found h1 {
+  margin: 10px 0 14px;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+}
+.not-found p {
+  max-width: 560px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 18px;
+}
+.not-found nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.not-found nav a {
+  padding: 11px 18px;
+  background: #fff;
+  border: 1px solid #cbdccd;
+  border-radius: 7px;
+  color: #28563c;
+  font-size: 15px;
+  text-decoration: none;
+}
+.not-found nav a:first-child {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
 }
