@@ -1,5 +1,6 @@
 import type { FormSpec } from "@/components/TildaForm";
 import data from "./pages.json";
+import { parkDirectoryOf } from "./parks";
 
 // Every subpage of mipa.mn, converted from the original Tilda pages.
 export type Block =
@@ -39,6 +40,8 @@ export function pageTitle(page: PageContent) {
 // The page whose card list links here (e.g. a park's "Хүнд үйлдвэрийн парк"), for the back link
 let parents: Map<string, string> | undefined;
 export function parentOf(route: string): { route: string; title: string } | undefined {
+  const directory = parkDirectoryOf(route);
+  if (directory) return directory;
   if (!parents) {
     parents = new Map();
     for (const page of Object.values(pages)) {

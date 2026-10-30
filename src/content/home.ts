@@ -394,38 +394,3 @@ export const DOMESTIC_PARTNERS = {
     },
   ],
 };
-
-// All parks, shown in the "Паркууд" view (details on each park's own page)
-export const PARKS = {
-  groups: [
-    {
-      title: "Хүнд үйлдвэрийн паркууд",
-      href: "/mnhuinpark",
-      items: [
-        { name: "Бор-Өндөр ҮТП", place: "Хэнтий аймаг, Бор-Өндөр сум", focus: "Жонш баяжуулах, боловсруулах, химийн болон экспортын бүтээгдэхүүн", href: "/mnborondorutp", image: "/images/6138-6432-4739-b235-366261656462-65eee4e55ef4a1436915.jpg" },
-        { name: "Багануур ҮТП", place: "Улаанбаатар, Багануур дүүрэг", focus: "Нүүрс-хими: нүүрс хийжүүлж метанол, хийн түлш үйлдвэрлэх", href: "/mnbaganuurutp", image: "/images/3636-3638-4834-a261-303732323765-65eee205e0ef73792049.jpg" },
-        { name: "Хөтөл ҮТП", place: "Сэлэнгэ аймаг, Сайхан сум", focus: "Цемент, шохой, барилгын материал", href: "/mnkhotolutp", image: "/images/6630-3630-4366-b362-316134333830-65eee6a353b0a0132497.jpg" },
-        { name: "Дархан ҮТП", place: "Дархан-Уул аймаг, Дархан, Хонгор сум", focus: "Металлурги, цутгуур, ган бүтээгдэхүүн", href: "/mndarhanutp", image: "/images/6238-6337-4638-a461-623533363761-65eee01bdbfdb0017268.jpg" },
-        { name: "Тавантолгой ҮТП", place: "Өмнөговь аймаг", focus: "Нүүрс баяжуулах, кокс, эрчим хүч", href: "/mntavantolgoiutp", image: "/images/3138-6133-4335-a165-333466396631-65eede4a694573547936.jpg" },
-        { name: "Эрдэнэт ҮТП", place: "Орхон аймаг, Баян-Өндөр, Жаргалант сум", focus: "Металлурги, химийн үйлдвэрлэл, металл хийц, эрчим хүч", href: "/mnerdenetutp", image: "/images/3166-3932-4564-a234-633166383837-65eee2c6402310919662.jpg" },
-      ],
-    },
-    {
-      title: "Хөнгөн үйлдвэрийн паркууд",
-      href: "/mnlightindustrialpark",
-      items: [
-        { name: "Ховд ҮТП", place: "Ховд аймаг", focus: "Мал, малын гаралтай түүхий эдийг боловсруулах", href: "/mnkhovdutp", image: "/images/6663-3865-4139-a232-633066663739-Hovd_utp.png" },
-        { name: "Эмээлт эко аж үйлдвэрийн парк", place: "Улаанбаатар", focus: "Арьс шир, ноос ноолуур боловсруулах, хөнгөн үйлдвэр, логистик", href: "/mnemeeltpark", image: "/images/3039-3337-4730-b865-613631363461-Emeelt_eco_park.jpg" },
-        { name: "Багахангай ҮТП", place: "Улаанбаатар, Багахангай дүүрэг", focus: "Экспортын бүтээгдэхүүн, сэргээгдэх эрчим хүч, хөнгөн үйлдвэр", href: "/mnbagahangaiutp", image: "/images/3235-6163-4635-a337-366439373430-Bagahangai_UTP.jpg" },
-        { name: "Налайхын ҮТП", place: "Улаанбаатар, Налайх дүүрэг", focus: "Барилгын материалын үйлдвэрлэл", href: "/nalaihutp", image: "/images/6263-3239-4361-b232-306166303338-nalaih_utp.jpg" },
-      ],
-    },
-    {
-      title: "Гадны туршлага",
-      items: [
-        { name: "Amata Industrial Park", place: "Тайланд", focus: "1989 онд байгуулагдсан, аж үйлдвэрийн паркийн хөгжлийн туршлага", href: "/mnamatautp", image: "/images/3166-6137-4431-b265-313631336539-header-3f5c190a.jpeg" },
-      ],
-    },
-  ],
-  allLabel: "Бүгдийг үзэх →",
-};

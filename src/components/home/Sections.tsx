@@ -9,7 +9,6 @@ import {
   HERO,
   MANAGEMENT,
   MEMBERSHIP,
-  PARKS,
   POLICY,
   PURPOSE,
   SERVICES,
@@ -18,7 +17,9 @@ import {
   SYSTEMS,
   TAX,
 } from "@/content/home";
+import { AMATA, HEAVY_PARKS, LIGHT_PARKS, type Park } from "@/content/parks";
 import { SmartLink } from "@/components/SmartLink";
+import { ParkCard } from "@/components/parks/ParkDirectory";
 
 export function Hero() {
   return (
@@ -59,26 +60,36 @@ export function Shortcuts() {
   );
 }
 
+// The "Паркууд" view: parks with a photo from each directory, plus the foreign-experience page
+const PARK_GROUPS: { title: string; href: string; all: string; parks: Park[] }[] = [
+  {
+    title: HEAVY_PARKS.title,
+    href: "/mnhuinpark",
+    all: `Бүх ${HEAVY_PARKS.parks.length} паркийг үзэх →`,
+    parks: HEAVY_PARKS.parks.filter((p) => p.image),
+  },
+  { title: LIGHT_PARKS.title, href: "/mnlightindustrialpark", all: "Дэлгэрэнгүй →", parks: LIGHT_PARKS.parks },
+  {
+    title: "Гадны туршлага",
+    href: "/mnamatautp",
+    all: "Дэлгэрэнгүй →",
+    parks: [{ name: AMATA.title, place: "Тайланд · Вьетнам · Лаос · Мьянмар", text: AMATA.lead, image: AMATA.image, page: "/mnamatautp" }],
+  },
+];
+
 export function Parks() {
   return (
     <section className="parks">
       <div className="mp-wrap">
-        {PARKS.groups.map((g) => (
+        {PARK_GROUPS.map((g) => (
           <div key={g.title} className="parks-group">
             <div className="parks-head">
               <h2>{g.title}</h2>
-              {g.href && <SmartLink href={g.href}>{PARKS.allLabel}</SmartLink>}
+              <SmartLink href={g.href}>{g.all}</SmartLink>
             </div>
-            <div className="parks-grid">
-              {g.items.map((p) => (
-                <SmartLink key={p.href} href={p.href} className="park-card">
-                  <img src={p.image} alt="" loading="lazy" />
-                  <span className="park-body">
-                    <strong>{p.name}</strong>
-                    <small>{p.place}</small>
-                    <span>{p.focus}</span>
-                  </span>
-                </SmartLink>
+            <div className="pk-grid pk-grid-3">
+              {g.parks.map((p) => (
+                <ParkCard key={p.name} park={p} />
               ))}
             </div>
           </div>
