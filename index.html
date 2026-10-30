@@ -1,11 +1,328 @@
 <!doctype html>
-<html lang="en">
+<html lang="mn">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello World</title>
+  <title>Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо</title>
+  <meta name="description" content="Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо (MIPA). Нөөцийн стратеги — Үйлдвэрлэлийн стратеги — Зах зээлийн стратеги.">
+  <link rel="icon" href="assets/logo.png">
+  <style>
+    :root {
+      --header: #102d3a;
+      --footer: #103541;
+      --ink: #173b35;
+      --text: #4b5a5f;
+      --accent: #167765;
+      --accent-dark: #11604f;
+      --bg: #f4f6f4;
+      --tint: #f0f5f2;
+      --line: #dde5e1;
+      --muted: #9fb8c2;
+      --max: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+      background: var(--header);
+      height: 62px;
+    }
+    .header .wrap {
+      height: 100%; max-width: none; padding: 0 32px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo img { height: 50px; width: auto; display: block; }
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a { color: #fff; font-size: 13px; font-weight: 600; }
+    .nav a:hover { color: #8fd3c0; }
+    .nav .lang { color: #8a9ca4; }
+    .nav .lang.active { color: #8a9ca4; }
+    .nav .lang + .lang { color: #fff; }
+    .menu-btn {
+      display: none; background: none; border: 0; color: #fff;
+      font-size: 26px; cursor: pointer; padding: 4px 8px;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 720px;
+      padding: 62px 24px 0;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; color: #fff;
+      background:
+        linear-gradient(90deg, rgba(11,37,51,.95) 0%, rgba(11,37,51,.78) 55%, rgba(11,37,51,.38) 100%),
+        url("assets/hero.webp") center / cover no-repeat;
+    }
+    .hero-inner { max-width: 900px; }
+    .eyebrow {
+      font-size: 12px; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .hero .eyebrow { color: #c9d6dc; font-size: 13px; }
+    .hero h1 {
+      margin: 22px 0 28px;
+      font-size: clamp(28px, 4.6vw, 52px);
+      line-height: 1.18; font-weight: 700; text-transform: uppercase;
+    }
+    .hero .sub { font-size: clamp(15px, 2vw, 19px); color: #e4ecef; margin: 0 0 32px; }
+    .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 14px;
+      padding: 0 22px; height: 54px; border-radius: 7px;
+      font-size: 15px; font-weight: 700;
+      transition: background .2s, border-color .2s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,.7); color: #fff; }
+    .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+    .hero .motto { margin-top: 32px; font-size: 12px; color: var(--muted); }
+
+    /* Park cards */
+    .cards {
+      max-width: none; padding: 30px 0;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+      background: #fff;
+    }
+    .card {
+      position: relative; display: block;
+      padding: 18px 18px 26px; border: 1px solid var(--line); border-radius: 8px;
+      background: #fff; transition: box-shadow .2s, border-color .2s;
+    }
+    .card:hover { border-color: var(--accent); box-shadow: 0 8px 24px rgba(16,45,58,.08); }
+    .card .tag { font-size: 11px; color: var(--accent); text-transform: uppercase; }
+    .card h3 { margin: 6px 0 10px; font-size: 18px; color: var(--ink); line-height: 1.35; max-width: 85%; }
+    .card p { margin: 0; font-size: 13px; max-width: 75%; }
+    .card .arrow { position: absolute; top: 24px; right: 22px; color: var(--accent); font-size: 18px; }
+
+    /* Sections */
+    .section { padding: 72px 0; }
+    .section.tint { background: var(--tint); }
+    .section.white { background: #fff; }
+    .section h2 { margin: 12px 0 0; font-size: clamp(20px, 2.4vw, 24px); color: var(--ink); }
+    .lead { margin: 22px 0 0; font-size: 15px; }
+
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 36px; }
+    .panel {
+      background: #fff; border: 1px solid var(--line); border-radius: 10px;
+      padding: 28px 24px 36px;
+    }
+    .panel h3 { margin: 0 0 18px; font-size: 20px; color: var(--ink); }
+    .panel p, .def p { margin: 0; font-size: 14px; line-height: 1.9; text-align: justify; }
+
+    .values-title { margin: 48px 0 22px !important; }
+    .values { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+    .value { border-top: 1px solid #cfd9d4; padding-top: 16px; }
+    .value h4 { margin: 0 0 12px; font-size: 14px; color: var(--ink); line-height: 1.4; }
+    .value p { margin: 0; font-size: 12px; line-height: 1.7; text-align: justify; }
+
+    .def { border-left: 2px solid var(--accent); padding: 4px 18px 26px; }
+    .def .eyebrow { font-size: 10px; }
+    .def h3 { margin: 10px 0 14px; font-size: 19px; color: var(--ink); line-height: 1.35; }
+
+    /* Footer / contact */
+    .contact { background: var(--footer); color: #fff; padding: 40px 0 36px; }
+    .contact .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; align-items: start; }
+    .contact h2 { margin: 6px 0 20px; font-size: 21px; }
+    .contact address { font-style: normal; font-size: 13px; line-height: 1.85; color: #e3ebee; }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 16px; max-width: 260px; }
+    .pill {
+      border: 1px solid rgba(255,255,255,.35); border-radius: 6px;
+      padding: 7px 12px; font-size: 12px;
+    }
+    .pill:hover { border-color: #fff; }
+    .maplink { font-size: 10px; font-weight: 700; }
+    .map {
+      width: 100%; height: 210px; border: 0; border-radius: 2px; display: block;
+      background: #0c2a34;
+    }
+    .copy { margin-top: 28px; font-size: 11px; color: var(--muted); }
+
+    @media (max-width: 960px) {
+      .nav {
+        display: none; position: absolute; top: 62px; left: 0; right: 0;
+        flex-direction: column; align-items: flex-start; gap: 0;
+        background: var(--header); padding: 8px 24px 16px;
+      }
+      .nav.open { display: flex; }
+      .nav a { padding: 10px 0; font-size: 14px; }
+      .menu-btn { display: block; }
+      .values { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .header .wrap { padding: 0 16px; }
+      .wrap { padding: 0 16px; }
+      .hero { min-height: 600px; padding: 90px 16px 40px; }
+      .cards { grid-template-columns: 1fr; padding: 24px 16px; }
+      .two, .contact .wrap { grid-template-columns: 1fr; }
+      .values { grid-template-columns: 1fr; }
+      .section { padding: 52px 0; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="#home" aria-label="МҮТП нүүр хуудас"><img src="assets/logo.png" alt="МҮТП лого"></a>
+      <button class="menu-btn" aria-label="Цэс" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="#mipa-about">Бидний тухай</a>
+        <a href="#mipa-structure">Гишүүнчлэл</a>
+        <a href="#mipa-forum">Форум</a>
+        <a href="#mipa-news">Мэдээ</a>
+        <a href="#mipa-parks">Паркууд</a>
+        <a href="#mipa-services">Үйлчилгээ</a>
+        <a href="#mipa-international-partners">Хамтын ажиллагаа</a>
+        <a class="lang active" href="/">MN</a>
+        <a class="lang" href="https://translate.google.com/translate?sl=mn&tl=en&u=https%3A%2F%2Fmipa.mn%2F">EN</a>
+        <a class="lang" href="https://translate.google.com/translate?sl=mn&tl=zh-CN&u=https%3A%2F%2Fmipa.mn%2F">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">MIPA / Үйлдвэрлэл • Технологи • Хамтын ажиллагаа</div>
+        <h1>Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо</h1>
+        <p class="sub">Нөөцийн стратеги — Үйлдвэрлэлийн стратеги — Зах зээлийн стратеги</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#mipa-parks">Паркуудтай танилцах <span>↗</span></a>
+          <a class="btn btn-ghost" href="#mipa-about">Бидний тухай <span>→</span></a>
+        </div>
+        <p class="motto">Хүний төлөө. Байгалийн төлөө. Хөгжлийн төлөө.</p>
+      </div>
+    </section>
+
+    <div id="mipa-parks" class="cards wrap">
+      <a class="card" href="https://mipa.mn/mnhuinpark">
+        <div class="tag">01 / Паркууд</div>
+        <h3>Хүнд үйлдвэрийн парк</h3>
+        <p>Паркуудын танилцуулга, хөгжлийн чиглэл</p>
+        <span class="arrow">↗</span>
+      </a>
+      <a class="card" href="https://mipa.mn/mnlightindustrialpark">
+        <div class="tag">02 / Паркууд</div>
+        <h3>Хөнгөн үйлдвэрийн парк</h3>
+        <p>Үйлдвэрлэл, технологийн паркуудын мэдээлэл</p>
+        <span class="arrow">↗</span>
+      </a>
+      <a class="card" href="https://mipa.mn/mnuih64togtool">
+        <div class="tag">03 / Байршлын зураглал</div>
+        <h3>ҮТП-н байршлын зураглал</h3>
+        <p>Паркуудын байршил, бүсчилсэн хөгжлийн тойм</p>
+        <span class="arrow">↗</span>
+      </a>
+    </div>
+
+    <section id="mipa-about" class="section tint">
+      <div class="wrap">
+        <div class="eyebrow">Бидний чиг баримжаа</div>
+        <h2>Хүний төлөө. Байгалийн төлөө. Хөгжлийн төлөө.</h2>
+
+        <div class="two">
+          <div class="panel">
+            <h3>Алсын хараа</h3>
+            <p>Үйлдвэрлэл, технологийн парк болон бүс нутгийн тогтвортой хөгжлийг судалгаа, мэдлэг, технологиор дэмждэг Монгол Улсын мэдлэг, хамтын ажиллагааны тэргүүлэх платформ болно.</p>
+          </div>
+          <div class="panel">
+            <h3>Эрхэм зорилго</h3>
+            <p>Нөөц, үйлдвэрлэл, зах зээлийн стратегийг уялдуулж, төр, хувийн хэвшил, судалгааны байгууллагын хамтын ажиллагаанд тулгуурлан үйлдвэрлэлийн гинжин хэлхээ, кластерын хөгжлийг дэмжинэ.</p>
+          </div>
+        </div>
+
+        <h2 class="values-title">Бидний үнэт зүйлс</h2>
+        <div class="values">
+          <div class="value">
+            <h4>Мэдлэг, мэргэжлийн чадвар</h4>
+            <p>Судалгаа, нотолгоо, мэргэшсэн багийн мэдлэгт тулгуурлана.</p>
+          </div>
+          <div class="value">
+            <h4>Технологи, шинэ санаа</h4>
+            <p>Технологийн дэвшлийг үйлдвэрлэлийн бодит хэрэгцээнд нийцүүлнэ.</p>
+          </div>
+          <div class="value">
+            <h4>Хамтын ажиллагаа</h4>
+            <p>Салбар, байгууллага, бүс нутгийн оролцоог уялдуулна.</p>
+          </div>
+          <div class="value">
+            <h4>Хариуцлагатай манлайлал</h4>
+            <p>Хүний хөгжил, байгаль орчныг төлөвлөлтийн төвд тавина.</p>
+          </div>
+          <div class="value">
+            <h4>Тэгш, шударга оролцоо</h4>
+            <p>Түншүүдийн оролцоо, харилцан итгэлцэл, ил тод байдлыг эрхэмлэнэ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white">
+      <div class="wrap">
+        <div class="eyebrow">Үйлдвэрлэл, технологийн парк</div>
+        <h2>Паркийг бид хэрхэн ойлгодог вэ?</h2>
+        <p class="lead">Холбооны хөгжлийн концепцийн хоёр тодорхойлолт</p>
+
+        <div class="two">
+          <div class="def">
+            <div class="eyebrow">01 / Үйлдвэрлэлийн платформ</div>
+            <h3>Дэд бүтэц ба бизнесийн орчин</h3>
+            <p>Үйлдвэрлэл, технологийн парк нь татвар, эрх зүйн таатай орчин, иж бүрэн инженерийн дэд бүтэц бүхий үйлдвэрлэлийн платформ бөгөөд орчин үеийн хот төлөвлөлттэй уялдсан цогцолбор юм.</p>
+          </div>
+          <div class="def">
+            <div class="eyebrow">02 / Амьд систем</div>
+            <h3>Хүн, байгаль, үйлдвэрлэлийн уялдаа</h3>
+            <p>Үйлдвэрлэл, технологийн парк нь эрдэс баялаг, хөдөө аж ахуйн нөөцөд тулгуурласан үйлдвэрлэлийн гинжин хэлхээ, хүний хөгжил, байгалийн засаглалыг бүхэлд нь агуулсан амьд систем юм.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Бидэнтэй холбогдох</h2>
+        <address>
+          Сүхбаатар дүүрэг, 1-р хороо,<br>
+          Юнион бюлдинг оффис, В блок 401 тоот
+        </address>
+        <div class="pills">
+          <a class="pill" href="tel:+97699001718">+976 9900 1718</a>
+          <a class="pill" href="mailto:info@mipa.mn">info@mipa.mn</a>
+          <a class="pill" href="https://www.facebook.com/mongolia.techpark.association" target="_blank" rel="noopener">Facebook ↗</a>
+        </div>
+        <a class="maplink" href="https://maps.app.goo.gl/B634a3o35ijUJt2QA" target="_blank" rel="noopener">Google Maps дээр нээх ↗</a>
+        <p class="copy">© <span id="year">2026</span> Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо</p>
+      </div>
+      <iframe class="map" title="МҮТП байршил"
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1253.6346528700415!2d106.930286!3d47.9088988!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5d96923174c0fe0f%3A0x706fdd24e878373c!2sShimiin%20ohi%20brand!5e1!3m2!1smn!2smn!4v1790850182558!5m2!1smn!2smn"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector(".menu-btn");
+    const nav = document.querySelector(".nav");
+    btn.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    });
+    nav.addEventListener("click", (e) => {
+      if (e.target.tagName === "A") nav.classList.remove("open");
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
