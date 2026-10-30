@@ -15,7 +15,9 @@ const TYPES = {
 
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent(req.url.split("?")[0]);
-  const file = path.join(__dirname, urlPath === "/" ? "index.html" : urlPath);
+  let file = path.join(__dirname, urlPath === "/" ? "index.html" : urlPath);
+  // Clean URLs like Vercel: /mnitp-2025 -> mnitp-2025.html
+  if (!path.extname(file)) file += ".html";
 
   if (!file.startsWith(__dirname)) {
     res.writeHead(403);
@@ -24,8 +26,9 @@ const server = http.createServer((req, res) => {
 
   fs.readFile(file, (err, data) => {
     if (err) {
-      res.writeHead(404);
-      return res.end("Not found");
+      // Pages not copied here still live on the original site
+      res.writeHead(302, { Location: "https://mipa.mn" + req.url });
+      return res.end();
     }
     res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "application/octet-stream" });
     res.end(data);

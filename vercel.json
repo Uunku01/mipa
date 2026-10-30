@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path((?!custom\\.css|mnitp-2025|index).+)",
+      "destination": "https://mipa.mn/:path",
+      "permanent": false
+    }
+  ]
+}
