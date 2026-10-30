@@ -3,19 +3,23 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { LANG_MN, LOGO, NAV_EN, NAV_MN, type NavItem } from "@/content/site";
+import { LANG_MN, LOGO, NAV_EN, NAV_MN, VIEW_MENU, type NavItem } from "@/content/site";
+import { useHash } from "@/lib/useHash";
 
-export function Header({ alternates }: { alternates?: Record<string, string> }) {
+export function Header({ lang = "mn", alternates }: { lang?: "mn" | "en"; alternates?: Record<string, string> }) {
   const pathname = usePathname();
-  const isEn = /^\/(en|eng)/.test(pathname) || pathname === "/onapprovalofproceduresextensionoftaxpaymentperiod";
+  const hash = useHash();
+  const isEn = lang === "en";
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
 
-  // On the home page the menu switches views by hash; elsewhere it links back to them.
-  const href = (h: string) => (h.startsWith("#") && pathname !== "/" ? `/${h}` : h);
+  // Home page views (#mipa-…) live on "/", so other pages link back there.
+  // Other hashes, like #contact, point at the current page.
+  const href = (h: string) => (h.startsWith("#mipa-") && pathname !== "/" ? `/${h}` : h);
+  const active = pathname === "/" ? VIEW_MENU[hash] : undefined;
   const nav: NavItem[] = isEn ? NAV_EN : NAV_MN;
   const langs = isEn
     ? [
@@ -39,7 +43,9 @@ export function Header({ alternates }: { alternates?: Record<string, string> }) 
           {nav.map((item) =>
             item.children ? (
               <div key={item.label} className="dropdown">
-                <Link href={item.href}>{item.label}</Link>
+                <Link href={item.href} aria-current={pathname === item.href ? "page" : undefined}>
+                  {item.label}
+                </Link>
                 <div className="dropdown-menu">
                   {item.children.map((c) => (
                     <Link key={c.label} href={c.href}>
@@ -49,7 +55,7 @@ export function Header({ alternates }: { alternates?: Record<string, string> }) 
                 </div>
               </div>
             ) : (
-              <a key={item.label} href={href(item.href)}>
+              <a key={item.label} href={href(item.href)} aria-current={active === item.href || pathname === item.href ? "page" : undefined}>
                 {item.label}
               </a>
             )

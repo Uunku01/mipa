@@ -1419,6 +1419,7 @@ summary:focus-visible {
 .tb-404 .item a {
   display: block;
   height: 100%;
+  padding: 0 20px 20px;
   overflow: hidden;
   background: #fff;
   border: 1px solid var(--line);
@@ -1434,21 +1435,14 @@ summary:focus-visible {
   transform: translateY(-3px);
   box-shadow: 0 10px 28px #102d3a14;
 }
+/* The card text is a bare text node, so the image bleeds out of the padding instead */
 .tb-404 .item img {
-  width: 100%;
+  width: calc(100% + 40px);
+  max-width: none;
   aspect-ratio: 4 / 3;
-  margin: 0 0 14px;
+  margin: 0 -20px 14px;
   object-fit: cover;
   border-radius: 0;
-}
-.tb-404 .item a {
-  padding-bottom: 20px;
-}
-.tb-404 .item a > :not(img) {
-  padding: 0 20px;
-}
-.tb-404 .item a {
-  text-indent: 0;
 }
 .tb-594 .tb-wrap {
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1644,11 +1638,6 @@ summary:focus-visible {
 .tb-wrap .text {
   overflow-wrap: anywhere;
 }
-@media (max-width: 640px) {
-  .tb-wrap [style*="font-size"] {
-    font-size: clamp(18px, 7vw, 40px) !important;
-  }
-}
 
 /* Forum cover: banner image, logo and title */
 .tb-415 .tb-wrap > img:first-child {
@@ -1665,4 +1654,9 @@ summary:focus-visible {
   .tilda-page {
     padding-top: 76px;
   }
+}
+
+/* Hidden until the view from the URL is shown (see lib/pendingView.ts) */
+html[data-view-pending] main.home {
+  visibility: hidden;
 }

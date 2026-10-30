@@ -21,6 +21,7 @@ import {
   Tax,
 } from "./Sections";
 import { News } from "./News";
+import { useHash } from "@/lib/useHash";
 
 // The home page works like the original: each menu item shows its own "view" via the URL hash.
 type Tab = { id: string; label: string };
@@ -80,43 +81,44 @@ const VIEWS: Record<string, View> = {
 
 const SITE_TITLE = "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо";
 
-function currentView() {
-  return typeof window === "undefined" ? "" : decodeURIComponent(window.location.hash.slice(1));
-}
+const isContact = (h: string) => h === "contact" || h === "mipa-contact";
 
 export function HomeViews() {
-  const [hash, setHash] = useState("");
+  const hash = useHash();
+  // "#contact" scrolls to the footer and keeps whatever view is open
+  const [viewKey, setViewKey] = useState("");
 
   useEffect(() => {
-    const sync = () => {
-      const h = currentView();
-      if (h === "mipa-contact" || h === "contact") {
-        document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
-        return;
-      }
-      setHash(h in VIEWS ? h : "");
-    };
-    sync();
-    window.addEventListener("hashchange", sync);
-    return () => window.removeEventListener("hashchange", sync);
-  }, []);
+    if (isContact(hash)) {
+      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    setViewKey(hash in VIEWS ? hash : "");
+  }, [hash]);
 
-  const view = VIEWS[hash];
+  const view = VIEWS[viewKey];
 
   // Every view starts at the top, like switching pages
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
-  }, [hash]);
+  }, [viewKey]);
+
+  // Next.js applies the page's metadata title after hydration, so keep re-asserting the view's title
+  useEffect(() => {
+    const title = view ? `${view.title} | МҮТПНХ` : SITE_TITLE;
+    document.title = title;
+    const head = document.querySelector("head");
+    if (!head) return;
+    const observer = new MutationObserver(() => {
+      if (document.title !== title) document.title = title;
+    });
+    observer.observe(head, { subtree: true, childList: true, characterData: true });
+    return () => observer.disconnect();
+  }, [view]);
 
   useEffect(() => {
-    document.title = view ? `${view.title} | МҮТПНХ` : SITE_TITLE;
-    document.querySelectorAll<HTMLAnchorElement>(".site-nav a").forEach((a) => {
-      const target = a.getAttribute("href")?.replace(/^\/?#/, "");
-      const active = !!view && !!target && (target === hash || (view.tabs?.some((t) => t.id === target) && view.tabs?.some((t) => t.id === hash)));
-      if (active) a.setAttribute("aria-current", "page");
-      else a.removeAttribute("aria-current");
-    });
-  }, [hash, view]);
+    if (isContact(hash) || viewKey === (hash in VIEWS ? hash : "")) document.documentElement.removeAttribute("data-view-pending");
+  }, [hash, viewKey]);
 
   if (!view) {
     return (
@@ -140,7 +142,7 @@ export function HomeViews() {
           {view.tabs && (
             <nav>
               {view.tabs.map((t) => (
-                <a key={t.id} href={`#${t.id}`} aria-current={t.id === hash ? "page" : undefined}>
+                <a key={t.id} href={`#${t.id}`} aria-current={t.id === viewKey ? "page" : undefined}>
                   {t.label}
                 </a>
               ))}

@@ -25,6 +25,24 @@ export const NAV_MN: NavItem[] = [
   { label: "Хамтын ажиллагаа", href: "#mipa-international-partners" },
 ];
 
+// Which top menu item is highlighted for each home page view
+export const VIEW_MENU: Record<string, string> = {
+  "mipa-about": "#mipa-about",
+  "mipa-management": "#mipa-about",
+  "mipa-policy": "#mipa-about",
+  "mipa-tax": "#mipa-about",
+  "mipa-structure": "#mipa-structure",
+  "mipa-forum": "#mipa-forum",
+  "mipa-news": "#mipa-news",
+  "mipa-parks": "#mipa-parks",
+  "mipa-services": "#mipa-services",
+  "mipa-systems": "#mipa-services",
+  "mipa-agri-cooperation": "#mipa-services",
+  "mipa-benefits": "#mipa-services",
+  "mipa-international-partners": "#mipa-international-partners",
+  "mipa-domestic-partners": "#mipa-international-partners",
+};
+
 export const LANG_MN = [
   { label: "MN", href: "/" },
   { label: "EN", href: "https://translate.google.com/translate?sl=mn&tl=en&u=https%3A%2F%2Fmipa.mn%2F" },

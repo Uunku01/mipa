@@ -29,7 +29,7 @@ export default async function SubPage({ params }: Props) {
 
   return (
     <div lang={page.lang}>
-      <Header alternates={page.alternates} />
+      <Header lang={page.lang} alternates={page.alternates} />
       <TildaPage page={page} />
       {!page.hideFooter && <Footer lang={page.lang} />}
     </div>
