@@ -11,7 +11,7 @@ import { HAS_CYRILLIC, dictionaryFile, translateTexts, type Lang } from "@/lib/t
 export type { Lang };
 
 const STORAGE_KEY = "mipa-lang";
-const CACHE_KEY = (lang: Lang) => `mipa-tr2-${lang}`;
+const CACHE_KEY = (lang: Lang) => `mipa-tr3-${lang}`;
 // While a chosen language is being applied on load the page is hidden (see PENDING_TRANSLATION_SCRIPT);
 // this is the longest we keep it hidden waiting for live translations.
 const REVEAL_AFTER_MS = 1200;
@@ -83,7 +83,8 @@ function loadDictionary(lang: Lang, file: string) {
         .then((r) => (r.ok ? r.json() : {}))
         .then((dict: Record<string, string>) => {
           const cache = cacheFor(lang);
-          for (const [k, v] of Object.entries(dict)) if (!cache.has(k)) cache.set(k, v);
+          // The site's dictionaries (partly hand-reviewed) win over anything translated live earlier
+          for (const [k, v] of Object.entries(dict)) cache.set(k, v);
         })
         .catch(() => {})
     );

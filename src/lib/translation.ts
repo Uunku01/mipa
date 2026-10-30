@@ -20,11 +20,13 @@ const LATIN: Record<string, string> = {
 };
 
 export function transliterate(text: string) {
-  return text.replace(/[А-ЯЁӨҮа-яёөү]/g, (ch) => {
+  const latin = text.replace(/[А-ЯЁӨҮа-яёөү]/g, (ch) => {
     const lower = ch.toLowerCase();
-    const latin = LATIN[lower] ?? ch;
-    return ch === lower ? latin : latin.charAt(0).toUpperCase() + latin.slice(1);
+    const l = LATIN[lower] ?? ch;
+    return ch === lower ? l : l.charAt(0).toUpperCase() + l.slice(1);
   });
+  // A name written in capitals ("ХОВД") stays in capitals ("KHOVD", not "KhOVD")
+  return /[А-ЯЁӨҮ]{2}/.test(text) && text === text.toUpperCase() ? latin.toUpperCase() : latin;
 }
 
 // Names that are transliterated wherever they appear, even at the start of a sentence
@@ -44,7 +46,8 @@ const TRANSLATE_ANYWAY = new Set([
 ]);
 
 const WORD = "[А-ЯЁӨҮ][а-яёөү]+(?:-[А-ЯЁӨҮа-яёөү][а-яёөү]*)?";
-const PLACE_RE = new RegExp(`(^|[^А-ЯЁӨҮа-яёөү-])((?:${PLACE_NAMES.join("|")})[а-яёөү]*)`, "g");
+// Case-insensitive so headings in capitals ("ХОВД ҮТП") are caught too
+const PLACE_RE = new RegExp(`(^|[^А-ЯЁӨҮа-яёөү-])((?:${PLACE_NAMES.join("|")})[А-ЯЁӨҮа-яёөү]*)`, "gi");
 const INITIAL_NAME_RE = /\b([А-ЯЁӨҮ]\.\s?[А-ЯЁӨҮ][а-яёөү]+)/g; // С.Ганбаатар
 const QUOTED_RE = /([“"«])([А-ЯЁӨҮ][^“”"«»]{1,40}?)([”"»])/g; // “Эрдэнэс Монгол”
 const MID_SENTENCE_RE = new RegExp(`([^.!?:;\\n(\\s]\\s+)((?:${WORD})(?:\\s+${WORD})*)`, "g");
@@ -66,8 +69,12 @@ function prepare(text: string) {
   return protectNames(text).replace(/ҮТП/g, "ITP");
 }
 
-function finish(lang: Lang, text: string) {
-  return lang === "en" ? text.replace(/\bUTP\b/g, "ITP") : text;
+// Fixes to recurring machine-translation mistakes in this site's vocabulary
+export function finish(lang: Lang, text: string) {
+  if (lang === "en") return text.replace(/\bUTP\b/g, "ITP");
+  // "Парк" here is an industrial park (园区), not a public park (公园); ҮТП is 工业技术园区
+  if (lang === "zh-CN") return text.replace(/公园/g, "园区").replace(/\b[UI]TP\b/g, "工业技术园区");
+  return text;
 }
 
 // Translates texts in batches sent in parallel. onBatch gets each batch's results as soon as it

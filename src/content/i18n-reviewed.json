@@ -1,0 +1,3206 @@
+{
+ "\"Багануур ҮТП\" ХК-ийн Гүйцэтгэх захирал": {
+  "en": "Executive Director, \"Baganuur ITP\" JSC",
+  "zh-CN": "\"Baganuur ITP\"股份公司执行董事"
+ },
+ "\"Түншүүд\"": {
+  "en": "\"Partners\"",
+  "zh-CN": "“合作伙伴”"
+ },
+ "\"Эрдэнэс Монгол нэгдлийн үйлдвэрлэл, технологийн паркийн стратеги\"": {
+  "en": "\"Industrial and technology park strategy of the Erdenes Mongol group\"",
+  "zh-CN": "“Erdenes Mongol集团工业技术园区战略”"
+ },
+ "\"Эрдэнэс Монгол\" ХХК Гүйцэтгэх захирал": {
+  "en": "Executive Director, \"Erdenes Mongol\" LLC",
+  "zh-CN": "“Erdenes Mongol”有限责任公司执行董事"
+ },
+ "\"Эрдэнэс ҮТП\" ХХК Гүйцэтгэх захирал": {
+  "en": "Executive Director, \"Erdenes ITP\" LLC",
+  "zh-CN": "“Erdenes ITP”有限责任公司执行董事"
+ },
+ "\"ҮТП-ийн хөгжийн стратеги ба чиг хандлага\"": {
+  "en": "\"ITP development strategy and trends\"",
+  "zh-CN": "“工业技术园区发展战略与趋势”"
+ },
+ "\"ҮТП-ийн өнөөгийн байдал, шийдвэрлэх асуудлууд\"": {
+  "en": "\"Current state of ITPs and issues to be resolved\"",
+  "zh-CN": "“工业技术园区现状及待解决问题”"
+ },
+ "\"Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай хуулийн хэрэгжилт, хөрш туршлага\"": {
+  "en": "\"Implementation of the Law on the Legal Status of Industrial and Technology Parks, and neighbouring countries' experience\"",
+  "zh-CN": "“《工业技术园区法律地位法》的实施及邻国经验”"
+ },
+ "#эрдэнэс_монгол": {
+  "en": "#erdenes_mongol",
+  "zh-CN": "#erdenes_mongol"
+ },
+ "${p.name} лого": {
+  "en": "${p.name} logo",
+  "zh-CN": "${p.name} 标志"
+ },
+ "${view.title} | МҮТПНХ": {
+  "en": "${view.title} | MIPA",
+  "zh-CN": "${view.title} | MIPA"
+ },
+ "(Энэ хэсэг Засгийн газрын 2025 оны 79 дүгээр тогтоолоор нэмсэн)": {
+  "en": "(This part was added by Government Resolution No. 79 of 2025)",
+  "zh-CN": "（本部分由2025年第79号政府决议增补）"
+ },
+ "- Сэлэнгэ аймгийн Орхон, Сайхан сумдын нутаг дэвсгэрт байгуулагдах Хөтөл үйлдвэрлэл, технологийн паркийн “Барилгын материал, үйлдвэрлэлийн цогцолбор”;": {
+  "en": "- The \"Building Materials and Industrial Complex\" of the Khutul industrial and technology park, to be established in Orkhon and Saikhan soums of Selenge province;",
+  "zh-CN": "- 将在色楞格省Orkhon、Saikhan苏木境内建立的Khutul工业技术园区“建材与工业综合体”；"
+ },
+ "-Арьс ширний үйлдвэрийн цэвэрлэх байгууламж нь жилд 1.000.000 /нэг сая/ арьс, шир боловсруулах үйлдвэрийн хоногт 500-700 м": {
+  "en": "- The tannery's wastewater treatment plant: for a facility processing 1,000,000 (one million) hides and skins a year, 500–700 m",
+  "zh-CN": "- 制革厂污水处理设施：年加工1,000,000（一百万）张皮革的工厂，日处理500–700立方"
+ },
+ "-Одоо байгаа 35 кВ-ын Мянгад – Ховд чиглэлийн 2 хэлхээт ЦДАШ-ын тулгуураас салбарлан авч шинээр 35 кВ-ын хүчдэлтэй ЦДАШ 2x6300 кВА дэд станц баригдана.": {
+  "en": "- A new 35 kV line and 2×6300 kVA substation will be built, branching from the existing double-circuit 35 kV Myangad–Khovd overhead line.",
+  "zh-CN": "- 将从现有Myangad–Khovd 35千伏双回路架空线路分接，新建35千伏线路及2×6300千伏安变电站。"
+ },
+ "-Парк байрших үйлдвэр аж ахуйн нэгжүүдийг өндөр хурдны шилэн кабелиар интернэтээр хангах ажил хийгдэнэ.": {
+  "en": "- High-speed fibre-optic internet will be provided to the companies located in the park.",
+  "zh-CN": "- 将为园区内企业提供高速光纤互联网。"
+ },
+ "-Паркийн авто замын хувьд нийт 5000 м урт хүнд даацын бетон 3.5 метрийн өргөнтэй, явган зам, гэрэлтүүлэг, ногоон байгууламж, авто зогсоолын хамт шийдвэрлэсэн.": {
+  "en": "- The park's roads total 5,000 m of 3.5 m wide heavy-duty concrete, with pavements, street lighting, landscaping and parking.",
+  "zh-CN": "- 园区道路共5000米，为3.5米宽重载混凝土路面，配有人行道、照明、绿化和停车场。"
+ },
+ "-Шугам сүлжээ парк доторх цэвэр ус, саарал усны насосын барилга, гадна дулаан хангамж, ус хангамжийн шугам, ариутгах татуургын шугам далангийн ажил хийгдэнэ.": {
+  "en": "- Utility networks will be built inside the park: clean water and grey water pump houses, external heating, water supply lines and sewerage.",
+  "zh-CN": "- 园区内将建设管网：清水及中水泵房、室外供热、给水管线和排污管线。"
+ },
+ "/Шинэчилсэн найруулга/": {
+  "en": "/Revised edition/",
+  "zh-CN": "／修订版／"
+ },
+ "01 / ПАРКУУД": {
+  "en": "01 / PARKS",
+  "zh-CN": "01 / 园区"
+ },
+ "01 / ҮЙЛДВЭРЛЭЛИЙН ПЛАТФОРМ": {
+  "en": "01 / INDUSTRIAL PLATFORM",
+  "zh-CN": "01 / 产业平台"
+ },
+ "02 / АМЬД СИСТЕМ": {
+  "en": "02 / LIVING SYSTEM",
+  "zh-CN": "02 / 有机系统"
+ },
+ "02 / ПАРКУУД": {
+  "en": "02 / PARKS",
+  "zh-CN": "02 / 园区"
+ },
+ "03 / БАЙРШЛЫН ЗУРАГЛАЛ": {
+  "en": "03 / LOCATION MAP",
+  "zh-CN": "03 / 布局图"
+ },
+ "1 дүгээр зүйл.Хуулийн зорилт": {
+  "en": "Article 1. Purpose of the law",
+  "zh-CN": "第一条 立法目的"
+ },
+ "1. “Түмэн Шир” ХХК /Арьс шир боловсруулах, технологийн хаягдал завод ноос, ноолуурыг боловсруулах мөн гадаад худалдааны чиглэлээр хамтран ажиллаж байна/": {
+  "en": "1. \"Tumen Shir\" LLC (cooperating on hide and leather processing, processing of wool and cashmere factory waste, and foreign trade)",
+  "zh-CN": "1. “Tumen Shir”有限责任公司（在皮革加工、毛绒工厂废料加工及对外贸易方面开展合作）"
+ },
+ "1.Бизнес инкубатор, үйлдвэр сургалтын төв": {
+  "en": "1. Business incubator and industrial training centre",
+  "zh-CN": "1. 企业孵化器及产业培训中心"
+ },
+ "1.“Пийс Стийл Групп” ХХК /Налайхын ҮТП ХК-тай Ширэм болон ган боловсруулах үйлдвэр байгуулах төсөл дээр хамтран ажиллаж байна/": {
+  "en": "1. \"Peace Steel Group\" LLC (working with Nalaikh ITP JSC on a project to build a pig iron and steel processing plant)",
+  "zh-CN": "1. “Peace Steel Group”有限责任公司（与Nalaikh工业技术园区股份公司合作建设生铁及钢材加工厂项目）"
+ },
+ "10 дугаар зүйл.Аймаг, нийслэлийн Засаг даргын бүрэн эрх": {
+  "en": "Article 10. Powers of the governors of provinces and the capital city",
+  "zh-CN": "第十条 省、首都行政长官的职权"
+ },
+ "10.1.1.паркийн үйл ажиллагааны улмаас байгаль орчинд үзүүлэх сөрөг нөлөөлөлд хяналт тавих;": {
+  "en": "10.1.1. monitor the negative environmental impact of the park's operations;",
+  "zh-CN": "10.1.1. 监督园区运营对环境造成的不利影响；"
+ },
+ "10.1.2.холбогдох эрх бүхий этгээдийн шийдвэрийг үндэслэн паркийн удирдлагад газар эзэмшүүлэх, ашиглуулах асуудлыг шийдвэрлэн, гэрээ байгуулах;": {
+  "en": "10.1.2. on the basis of decisions by the competent authorities, grant the park management company possession and use of land, and conclude contracts;",
+  "zh-CN": "10.1.2. 依据有权机关的决定，解决园区管理机构土地占有、使用问题并签订合同；"
+ },
+ "10.1.3.энэ хуулийн 5.2.3, 5.2.4-т заасан паркийн газрыг эзэмшүүлж, ашиглуулах асуудлыг Газрын тухай хуульд заасны дагуу шийдвэрлэх;": {
+  "en": "10.1.3. decide on the possession and use of park land under Articles 5.2.3 and 5.2.4 of this law in accordance with the Law on Land;",
+  "zh-CN": "10.1.3. 依照《土地法》解决本法第5.2.3、5.2.4条所述园区土地的占有和使用问题；"
+ },
+ "10.1.4.харьяалах нутаг дэвсгэртээ үйлдвэрлэл, технологийн парк байгуулахад дэмжлэг үзүүлэх;": {
+  "en": "10.1.4. support the establishment of industrial and technology parks in their territory;",
+  "zh-CN": "10.1.4. 支持在其辖区内建立工业技术园区；"
+ },
+ "10.1.5.харьяалах нутаг дэвсгэртээ үйлдвэрлэл, технологийн паркийн асуудлаар гарсан шийдвэр, хэрэгжүүлж байгаа төслийн талаар тухай бүр олон нийтэд мэдээлэх;": {
+  "en": "10.1.5. inform the public of decisions made and projects under way concerning industrial and technology parks in their territory;",
+  "zh-CN": "10.1.5. 及时向公众通报其辖区内有关工业技术园区的决定和实施中的项目；"
+ },
+ "10.1.6.хуульд заасан бусад бүрэн эрх.": {
+  "en": "10.1.6. other powers provided by law.",
+  "zh-CN": "10.1.6. 法律规定的其他职权。"
+ },
+ "10.1.Аймаг, нийслэлийн Засаг дарга паркийн талаар дараах бүрэн эрхийг хэрэгжүүлнэ:": {
+  "en": "10.1. Governors of provinces and the capital city shall exercise the following powers regarding parks:",
+  "zh-CN": "10.1. 省、首都行政长官对园区行使下列职权："
+ },
+ "11 дүгээр зүйл.Паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрөл олгох, сунгах": {
+  "en": "Article 11. Granting and extending the special licence to operate a park",
+  "zh-CN": "第十一条 园区经营特别许可的颁发与延期"
+ },
+ "11.1.1.Монгол Улсын хууль тогтоомжийн дагуу байгуулсан байх;": {
+  "en": "11.1.1. be established under the laws of Mongolia;",
+  "zh-CN": "11.1.1. 依蒙古国法律设立；"
+ },
+ "11.1.2.Монгол Улсад татвар төлөгч байх;": {
+  "en": "11.1.2. be a taxpayer in Mongolia;",
+  "zh-CN": "11.1.2. 为蒙古国纳税人；"
+ },
+ "11.1.3.паркийн хөгжлийн төлөвлөгөөг хэрэгжүүлэх санхүү, эдийн засаг, техник, технологи, менежментийн чадавхтай нэгжтэй байх;": {
+  "en": "11.1.3. have a unit with the financial, economic, technical, technological and management capacity to implement the park development plan;",
+  "zh-CN": "11.1.3. 具备实施园区发展规划所需的财务、经济、技术、工艺及管理能力的部门；"
+ },
+ "11.1.4.энэ хуулийн 5.2.1-д заасан паркийн үйл ажиллагаа явуулах этгээд нь төрийн өмчит хуулийн этгээд байх.": {
+  "en": "11.1.4. the entity operating a park under Article 5.2.1 of this law shall be a state-owned legal entity.",
+  "zh-CN": "11.1.4. 依本法第5.2.1条经营园区的主体须为国有法人。"
+ },
+ "11.1.Дараах шаардлагыг хангасан хуулийн этгээд парк байгуулах тухай хүсэлтээ төрийн захиргааны төв байгууллагад хүргүүлнэ:": {
+  "en": "11.1. A legal entity meeting the following requirements shall submit its request to establish a park to the central state administrative body:",
+  "zh-CN": "11.1. 符合下列条件的法人，向中央国家行政机关提交设立园区的申请："
+ },
+ "11.10.Засгийн газар энэ хуулийн 11.8-д заасан асуудлыг ажлын 15 өдөрт багтаан хэлэлцэж, шийдвэр гаргана.": {
+  "en": "11.10. The Government shall discuss and decide on the matter under Article 11.8 of this law within 15 working days.",
+  "zh-CN": "11.10. 政府应在15个工作日内审议并决定本法第11.8条所述事项。"
+ },
+ "11.2.1.паркийн нэгжийн техник, эдийн засгийн үндэслэл;": {
+  "en": "11.2.1. feasibility study of the park tenant;",
+  "zh-CN": "11.2.1. 园区入驻单位的可行性研究；"
+ },
+ "11.2.2.паркийн хөгжлийн төлөвлөгөө;": {
+  "en": "11.2.2. park development plan;",
+  "zh-CN": "11.2.2. 园区发展规划；"
+ },
+ "11.2.3.паркийн нэгжийн техник, технологийн түвшний үнэлгээ;": {
+  "en": "11.2.3. assessment of the park tenant's technical and technological level;",
+  "zh-CN": "11.2.3. 园区入驻单位技术及工艺水平评估；"
+ },
+ "11.2.4.байгаль орчинд нөлөөлөх байдлын үнэлгээ;": {
+  "en": "11.2.4. environmental impact assessment;",
+  "zh-CN": "11.2.4. 环境影响评估；"
+ },
+ "11.2.5.гэрээ байгуулах паркийн нэгжийн жагсаалт;": {
+  "en": "11.2.5. list of park tenants to be contracted;",
+  "zh-CN": "11.2.5. 拟签约园区入驻单位名单；"
+ },
+ "11.2.6.тухайн аймаг, нийслэлийн иргэдийн Төлөөлөгчдийн Хурлын санал.": {
+  "en": "11.2.6. the opinion of the Citizens' Representative Khural of the province or capital city concerned.",
+  "zh-CN": "11.2.6. 相关省、首都公民代表呼拉尔的意见。"
+ },
+ "11.2.Тусгай зөвшөөрөл хүсэгч Зөвшөөрлийн тухай хуулийн 5.1 дүгээр зүйлийн 3 дахь хэсэгт заасан баримт бичгээс гадна доор дурдсан баримт бичгийг холбогдох төрийн захиргааны төв байгууллагад ирүүлнэ:": {
+  "en": "11.2. In addition to the documents specified in Article 5.1(3) of the Law on Permits, the applicant for a special licence shall submit the following documents to the relevant central state administrative body:",
+  "zh-CN": "11.2. 特别许可申请人除提交《许可法》第5.1条第3款规定的文件外，还应向有关中央国家行政机关提交下列文件："
+ },
+ "11.3.Энэ хуулийн 7.1.2-т заасан тусгай зөвшөөрлийг 15 хүртэл жилийн хугацаатайгаар олгоно.": {
+  "en": "11.3. The special licence under Article 7.1.2 of this law shall be granted for up to 15 years.",
+  "zh-CN": "11.3. 本法第7.1.2条所述特别许可的有效期最长为15年。"
+ },
+ "11.4.Тусгай зөвшөөрлийг үндэслэн төрийн захиргааны төв байгууллага паркийн удирдлагатай тусгай зөвшөөрлийн хугацаагаар гэрээ байгуулна.": {
+  "en": "11.4. On the basis of the special licence, the central state administrative body shall conclude a contract with the park management company for the term of the licence.",
+  "zh-CN": "11.4. 中央国家行政机关依据特别许可，与园区管理机构签订与许可期限相同的合同。"
+ },
+ "11.5.Төрийн захиргааны төв байгууллага энэ хуулийн 11.4-т заасан гэрээг жил бүр дүгнэж, Засгийн газарт танилцуулна.": {
+  "en": "11.5. The central state administrative body shall review the contract under Article 11.4 of this law annually and report to the Government.",
+  "zh-CN": "11.5. 中央国家行政机关每年对本法第11.4条所述合同进行评估，并向政府报告。"
+ },
+ "11.8.Паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрлийн хугацааг нэг удаа 15 жилээр сунгана.": {
+  "en": "11.8. The term of the special licence to operate a park may be extended once, by 15 years.",
+  "zh-CN": "11.8. 园区经营特别许可可延期一次，延期15年。"
+ },
+ "12 дугаар зүйл.Тусгай зөвшөөрлийг түдгэлзүүлэх, сэргээх, хүчингүй болгох": {
+  "en": "Article 12. Suspending, restoring and revoking the special licence",
+  "zh-CN": "第十二条 特别许可的暂停、恢复与撤销"
+ },
+ "12.1.1.паркийн хөгжлийн төлөвлөгөөний дагуу үйл ажиллагаа эрхлээгүй болон төлөвлөгөөнд зааснаас өөр үйл ажиллагаа эрхэлсэн;": {
+  "en": "12.1.1. has not operated according to the park development plan, or has carried out activities other than those in the plan;",
+  "zh-CN": "12.1.1. 未按园区发展规划开展经营，或从事规划以外的活动；"
+ },
+ "12.1.2.төрөөс үзүүлсэн дэмжлэгийг зориулалтын бусаар ашигласан;": {
+  "en": "12.1.2. has used state support for purposes other than intended;",
+  "zh-CN": "12.1.2. 将国家扶持挪作他用；"
+ },
+ "12.1.3.гэрээнд заасан хугацаанд хүндэтгэн үзэх шалтгаангүйгээр үйл ажиллагаа эхлээгүй;": {
+  "en": "12.1.3. has not started operations within the contractual period without a valid reason;",
+  "zh-CN": "12.1.3. 无正当理由未在合同规定期限内开始经营；"
+ },
+ "12.1.4.хууль болон гэрээнд заасан бусад тохиолдолд.": {
+  "en": "12.1.4. in other cases provided by law and contract.",
+  "zh-CN": "12.1.4. 法律及合同规定的其他情形。"
+ },
+ "12.2.Энэ хуулийн 12.1 дэх хэсэг, эсхүл Зөвшөөрлийн тухай хуулийн 6.1 дүгээр зүйлд заасныг үндэслэн энэ хуулийн 7.1.2-т заасны дагуу тусгай зөвшөөрлийг түдгэлзүүлнэ.": {
+  "en": "12.2. On the grounds of Article 12.1 of this law or Article 6.1 of the Law on Permits, the special licence shall be suspended in accordance with Article 7.1.2 of this law.",
+  "zh-CN": "12.2. 依据本法第12.1条或《许可法》第6.1条，按本法第7.1.2条规定暂停特别许可。"
+ },
+ "12.3.Энэ хуулийн 17 дугаар зүйл, эсхүл Зөвшөөрлийн тухай хуулийн 6.2 дугаар зүйлд заасан үндэслэлээр паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрлийг энэ хуулийн 7.1.2-т заасны дагуу хүчингүй болгоно.": {
+  "en": "12.3. On the grounds set out in Article 17 of this law or Article 6.2 of the Law on Permits, the special licence to operate a park shall be revoked in accordance with Article 7.1.2 of this law.",
+  "zh-CN": "12.3. 依据本法第十七条或《许可法》第6.2条规定的理由，按本法第7.1.2条撤销园区经营特别许可。"
+ },
+ "12.4.Энэ хуулийн 12.2-т заасан түдгэлзүүлсэн нөхцөл байдал арилсан бол тусгай зөвшөөрлийн хугацааг энэ хуулийн 7.1.2-т заасны дагуу сэргээнэ.": {
+  "en": "12.4. Once the circumstances of suspension under Article 12.2 of this law have been remedied, the special licence shall be restored in accordance with Article 7.1.2 of this law.",
+  "zh-CN": "12.4. 本法第12.2条所述暂停情形消除后，按本法第7.1.2条恢复特别许可。"
+ },
+ "12.6.Засгийн газар энэ хуулийн 12.5-д заасан асуудлыг ажлын 15 өдөрт багтаан хэлэлцэж, шийдвэр гаргана.": {
+  "en": "12.6. The Government shall discuss and decide on the matter under Article 12.5 of this law within 15 working days.",
+  "zh-CN": "12.6. 政府应在15个工作日内审议并决定本法第12.5条所述事项。"
+ },
+ "13 дугаар зүйл.Паркийн удирдлага, нэгж түүний эрх, үүрэг": {
+  "en": "Article 13. Park management company and park tenants: rights and duties",
+  "zh-CN": "第十三条 园区管理机构、入驻单位及其权利与义务"
+ },
+ "13.1.Паркийн удирдлага нь Компанийн тухай хуулийн дагуу үүсгэн байгуулагдсан компанийн хэлбэртэй байна.": {
+  "en": "13.1. The park management company shall be a company established under the Company Law.",
+  "zh-CN": "13.1. 园区管理机构应为依《公司法》设立的公司。"
+ },
+ "13.2.Паркийн удирдлагын зохион байгуулалт, засаглал, хяналт, үйл ажиллагаатай холбоотой бусад харилцааг Компанийн тухай хуулиар зохицуулна.": {
+  "en": "13.2. The organisation, governance, oversight and other matters related to the operations of the park management company shall be governed by the Company Law.",
+  "zh-CN": "13.2. 园区管理机构的组织、治理、监督及与其运营相关的其他关系由《公司法》调整。"
+ },
+ "13.3.1.төрийн захиргааны төв байгууллагатай гэрээ байгуулж, хэрэгжилтийг хангах;": {
+  "en": "13.3.1. conclude a contract with the central state administrative body and ensure its implementation;",
+  "zh-CN": "13.3.1. 与中央国家行政机关签订合同并保证其执行；"
+ },
+ "13.3.2.паркийн нэгжтэй техник, эдийн засгийн үндэслэл, техник, технологийн түвшний болон байгаль орчинд нөлөөлөх байдлын үнэлгээг үндэслэн гэрээ байгуулах, хэрэгжилтийг хангуулах;": {
+  "en": "13.3.2. conclude contracts with park tenants on the basis of feasibility studies, technical and technological level assessments and environmental impact assessments, and ensure their implementation;",
+  "zh-CN": "13.3.2. 依据可行性研究、技术工艺水平评估及环境影响评估，与园区入驻单位签订合同并保证其执行；"
+ },
+ "13.3.3.энэ хуулийн 13.3.2-т заасны дагуу гэрээ байгуулснаар паркийн нэгжид үйлчилгээ үзүүлсний хураамж авах;": {
+  "en": "13.3.3. charge park tenants a service fee under contracts concluded pursuant to Article 13.3.2 of this law;",
+  "zh-CN": "13.3.3. 依本法第13.3.2条签订合同，向园区入驻单位收取服务费；"
+ },
+ "13.3.4.паркийн хөгжлийн төлөвлөгөөг хэрэгжүүлэх, шаардагдах дэд бүтцийг барьж байгуулах, эзэмших, түүний хэвийн үйл ажиллагааг хангах;": {
+  "en": "13.3.4. implement the park development plan, build and own the necessary infrastructure, and keep it in normal operation;",
+  "zh-CN": "13.3.4. 实施园区发展规划，建设并拥有所需基础设施，保障其正常运行；"
+ },
+ "13.3.5.паркийн зориулалтаар олгогдсон тусгай хэрэгцээний газрыг зориулалтын дагуу эзэмших, ашиглах, паркийн нэгжид газрыг гэрээний үндсэн дээр ашиглуулах;": {
+  "en": "13.3.5. possess and use land granted for special needs for the park in line with its purpose, and let park tenants use land under contract;",
+  "zh-CN": "13.3.5. 按用途占有、使用为园区划拨的特殊需要用地，并依合同将土地交由入驻单位使用；"
+ },
+ "13.3.6.энэ хуулийн 8.1.2-т заасан мэдээллийн санд паркийн үйл ажиллагаатай холбоотой мэдээлэл өгөх, авах;": {
+  "en": "13.3.6. provide and obtain information on park operations in the database under Article 8.1.2 of this law;",
+  "zh-CN": "13.3.6. 向本法第8.1.2条所述数据库提供并获取与园区运营有关的信息；"
+ },
+ "13.3.7.энэ хуулийн дагуу үзүүлэх дэмжлэгийг авах;": {
+  "en": "13.3.7. receive the support provided under this law;",
+  "zh-CN": "13.3.7. 获得本法规定的扶持；"
+ },
+ "13.3.Паркийн удирдлага дараах эрх эдэлж, үүрэг хүлээнэ:": {
+  "en": "13.3. The park management company shall have the following rights and duties:",
+  "zh-CN": "13.3. 园区管理机构享有下列权利，承担下列义务："
+ },
+ "13.4.1.паркийн удирдлагатай энэ хуулийн 13.3.2, 13.3.5-д заасан гэрээ байгуулж, паркийн удирдлагыг гэрээгээр хүлээсэн үүргээ биелүүлэхийг шаардах;": {
+  "en": "13.4.1. conclude the contracts under Articles 13.3.2 and 13.3.5 of this law with the park management company and require it to fulfil its contractual obligations;",
+  "zh-CN": "13.4.1. 与园区管理机构签订本法第13.3.2、13.3.5条所述合同，并要求其履行合同义务；"
+ },
+ "13.4.2.энэ хуулийн дагуу үзүүлэх дэмжлэгийг авах;": {
+  "en": "13.4.2. receive the support provided under this law;",
+  "zh-CN": "13.4.2. 获得本法规定的扶持；"
+ },
+ "13.4.3.энэ хуулийн 8.1.2-т заасан мэдээллийн санд паркийн нэгжийн үйл ажиллагаатай холбоотой мэдээлэл өгөх, авах;": {
+  "en": "13.4.3. provide and obtain information on the park tenant's operations in the database under Article 8.1.2 of this law;",
+  "zh-CN": "13.4.3. 向本法第8.1.2条所述数据库提供并获取与入驻单位运营有关的信息；"
+ },
+ "13.4.4.энэ хуулийн 13.3.3-т заасан гэрээний дагуу холбогдох хураамжийг төлөх;": {
+  "en": "13.4.4. pay the relevant fees under the contract specified in Article 13.3.3 of this law;",
+  "zh-CN": "13.4.4. 按本法第13.3.3条所述合同缴纳相关费用；"
+ },
+ "13.4.5.паркийн удирдлагатай байгуулсан гэрээний хэрэгжилтийг ханган ажиллах;": {
+  "en": "13.4.5. ensure implementation of the contract concluded with the park management company;",
+  "zh-CN": "13.4.5. 保证与园区管理机构所签合同的执行；"
+ },
+ "13.4.6.паркийн дэд бүтцийг тэгш эрхтэй ашиглах.": {
+  "en": "13.4.6. use the park infrastructure on equal terms.",
+  "zh-CN": "13.4.6. 平等使用园区基础设施。"
+ },
+ "13.4.Паркийн нэгж дараах эрх эдэлж, үүрэг хүлээнэ:": {
+  "en": "13.4. A park tenant shall have the following rights and duties:",
+  "zh-CN": "13.4. 园区入驻单位享有下列权利，承担下列义务："
+ },
+ "13.5.Энэ хуулийн 13.3.5-д заасан гэрээнд ашиглуулах газрын хэмжээ, байршил, хугацааг тусгасан байна.": {
+  "en": "13.5. The contract under Article 13.3.5 of this law shall specify the size, location and term of the land to be used.",
+  "zh-CN": "13.5. 本法第13.3.5条所述合同应载明所用土地的面积、位置和期限。"
+ },
+ "13.6.Паркийн нэгжээс паркийн удирдлагад төлөх хураамжийн хэмжээ, төлөх журмыг Засгийн газар тогтооно.": {
+  "en": "13.6. The amount and procedure of the fee payable by park tenants to the park management company shall be set by the Government.",
+  "zh-CN": "13.6. 园区入驻单位向园区管理机构缴纳费用的数额和程序由政府规定。"
+ },
+ "14 дүгээр зүйл.Паркийн удирдлагын үйл ажиллагааны орлого": {
+  "en": "Article 14. Operating income of the park management company",
+  "zh-CN": "第十四条 园区管理机构的运营收入"
+ },
+ "14.1.1.өөрийн үйл ажиллагааны орлого;": {
+  "en": "14.1.1. income from its own operations;",
+  "zh-CN": "14.1.1. 自身经营收入；"
+ },
+ "14.1.2.паркийн нэгжид үйлчилгээ үзүүлсний хураамж;": {
+  "en": "14.1.2. service fees from park tenants;",
+  "zh-CN": "14.1.2. 向园区入驻单位收取的服务费；"
+ },
+ "14.1.3.хуулиар зөвшөөрсөн бусад.": {
+  "en": "14.1.3. other sources permitted by law.",
+  "zh-CN": "14.1.3. 法律允许的其他来源。"
+ },
+ "14.1.Паркийн удирдлагын үйл ажиллагаа нь дараах орлогоос санхүүжинэ:": {
+  "en": "14.1. The operations of the park management company shall be financed from the following income:",
+  "zh-CN": "14.1. 园区管理机构的运营资金来源于下列收入："
+ },
+ "15 дугаар зүйл.Паркт тавигдах шаардлага": {
+  "en": "Article 15. Requirements for parks",
+  "zh-CN": "第十五条 对园区的要求"
+ },
+ "15.1.1.бизнесийг дэмжих зорилгоор нээлттэй, ил тод, шударга өрсөлдөөнд суурилсан байх;": {
+  "en": "15.1.1. be open, transparent and based on fair competition so as to support business;",
+  "zh-CN": "15.1.1. 为支持企业发展，坚持开放、透明和公平竞争；"
+ },
+ "15.1.2.хот байгуулалтын норм, дүрэм, стандартыг хангасан байх;": {
+  "en": "15.1.2. meet urban planning norms, rules and standards;",
+  "zh-CN": "15.1.2. 符合城市建设规范、规则和标准；"
+ },
+ "15.1.3.паркийн нутаг дэвсгэрт үйл ажиллагаа явуулах этгээдэд хөрөнгө оруулалт татах, үйл ажиллагаа явуулах таатай, тогтвортой орчныг бүрдүүлсэн байх;": {
+  "en": "15.1.3. provide a favourable and stable environment for entities operating in the park to attract investment and do business;",
+  "zh-CN": "15.1.3. 为在园区内经营的主体营造吸引投资、开展经营的良好稳定环境；"
+ },
+ "15.1.4.байгаль орчинд сөрөг нөлөөлөлгүй байх;": {
+  "en": "15.1.4. have no negative impact on the environment;",
+  "zh-CN": "15.1.4. 不对环境造成不利影响；"
+ },
+ "15.1.5.төр, хувийн хэвшлийн түншлэл, хөрөнгө оруулалтыг дэмжих, харилцан хамгаалах;": {
+  "en": "15.1.5. support and mutually protect public-private partnership and investment;",
+  "zh-CN": "15.1.5. 支持并相互保护政府与社会资本合作及投资；"
+ },
+ "15.1.6.паркийн нутаг дэвсгэр нь авто болон төмөр зам зэрэг шаардлагатай дэд бүтэцтэй байх буюу эдгээр дэд бүтцийг хөгжүүлэх боломжтой байх;": {
+  "en": "15.1.6. the park area has, or can develop, the necessary infrastructure such as roads and railways;",
+  "zh-CN": "15.1.6. 园区具备或可发展公路、铁路等必要基础设施；"
+ },
+ "15.1.7.паркийн нутаг дэвсгэрт хэрэгжих төсөл хөтөлбөр, түүний дэд бүтэц, бүтээн байгуулалтад шаардлагатай усан хангамж, эрчим хүчний найдвартай эх үүсвэрээр хангагдсан байх;": {
+  "en": "15.1.7. have reliable water and energy supply for the projects, programmes, infrastructure and construction to be carried out in the park;",
+  "zh-CN": "15.1.7. 园区内实施的项目、规划及其基础设施和建设具备可靠的供水和能源保障；"
+ },
+ "15.1.8.улс, орон нутгийн тогтвортой хөгжил, эдийн засгийг дэмжих, ажилгүйдлийг бууруулах, мэргэжлийн ажилтныг бэлтгэх нарийвчилсан төлөвлөгөөтэй байх;": {
+  "en": "15.1.8. have a detailed plan to support national and local sustainable development and the economy, reduce unemployment and train skilled workers;",
+  "zh-CN": "15.1.8. 制定支持国家和地方可持续发展与经济、减少失业、培养专业人才的详细计划；"
+ },
+ "15.1.9.хуульд заасан бусад.": {
+  "en": "15.1.9. other requirements provided by law.",
+  "zh-CN": "15.1.9. 法律规定的其他要求。"
+ },
+ "15.1.Парк нь дараах шаардлагыг хангасан байна:": {
+  "en": "15.1. A park shall meet the following requirements:",
+  "zh-CN": "15.1. 园区应满足下列要求："
+ },
+ "15.2.Парк нь сургалт, судалгаа хөгжлийн болон бизнес инкубаторын үйлчилгээ үзүүлдэг нэгжтэй байж болно.": {
+  "en": "15.2. A park may have a unit providing training, research and development, and business incubation services.",
+  "zh-CN": "15.2. 园区可设立提供培训、研发及企业孵化服务的单位。"
+ },
+ "16 дугаар зүйл.Паркийн үйл ажиллагаанд төрөөс үзүүлэх дэмжлэг": {
+  "en": "Article 16. State support for park operations",
+  "zh-CN": "第十六条 国家对园区运营的扶持"
+ },
+ "16.1.1.паркийн удирдлага, нэгжийн үйл ажиллагаанд татварын дэмжлэг үзүүлэх;": {
+  "en": "16.1.1. provide tax support to the operations of the park management company and tenants;",
+  "zh-CN": "16.1.1. 对园区管理机构及入驻单位的经营给予税收扶持；"
+ },
+ "16.1.10.хуульд заасан бусад дэмжлэг.": {
+  "en": "16.1.10. other support provided by law.",
+  "zh-CN": "16.1.10. 法律规定的其他扶持。"
+ },
+ "16.1.2.паркийн үйл ажиллагааг төрөөс дэмжихэд шаардагдах санхүүжилтийн эх үүсвэрийг бүрдүүлэх зорилгоор үнэт цаас гаргах, гадаадын хөнгөлөлттэй зээлд хөрөнгийн баталгаа гаргах;": {
+  "en": "16.1.2. issue securities and provide sovereign guarantees for concessional foreign loans to raise the funding needed for state support of parks;",
+  "zh-CN": "16.1.2. 为筹集国家扶持园区所需资金，发行有价证券，并为外国优惠贷款提供担保；"
+ },
+ "16.1.3.паркийн дэд бүтэц, барилга байгууламжийг барихад төр, хувийн хэвшлийн түншлэл, хувийн хэвшлийн хөрөнгө оруулалт, оролцоог дэмжих;": {
+  "en": "16.1.3. support public-private partnership, private investment and participation in building park infrastructure and facilities;",
+  "zh-CN": "16.1.3. 支持政府与社会资本合作、私人投资及参与园区基础设施和建筑物建设；"
+ },
+ "16.1.4.паркийн дэд бүтцийн бүтээн байгуулалтыг улс, орон нутгийн төсөв, Засгийн газрын бонд болон холбогдох бусад эх үүсвэрээс санхүүжүүлэх;": {
+  "en": "16.1.4. finance construction of park infrastructure from the national and local budgets, government bonds and other relevant sources;",
+  "zh-CN": "16.1.4. 以国家和地方预算、政府债券及其他相关来源为园区基础设施建设提供资金；"
+ },
+ "16.1.5.паркийн нутаг дэвсгэрт гаалийн тусгай бүс, гаалийн баталгаат үйлдвэр байгуулах;": {
+  "en": "16.1.5. establish special customs zones and bonded factories in the park area;",
+  "zh-CN": "16.1.5. 在园区内设立海关特殊区域和保税工厂；"
+ },
+ "16.1.6.төсөл, хөтөлбөртэй холбоотойгоор шаардлагатай зөвшөөрөл авахад дэмжлэг үзүүлэх;": {
+  "en": "16.1.6. assist in obtaining the permits needed for projects and programmes;",
+  "zh-CN": "16.1.6. 协助办理项目、规划所需的许可；"
+ },
+ "16.1.7.гадаадаас авах ажиллах хүч, мэргэжилтний тоо, хэмжээг нэмэгдүүлэх, холбогдох зөвшөөрлийг хөнгөвчилсөн горимоор олгох;": {
+  "en": "16.1.7. increase the number of foreign workers and specialists allowed, and issue the related permits under a simplified procedure;",
+  "zh-CN": "16.1.7. 增加外籍劳务和专家的数量与规模，并以简化程序颁发相关许可；"
+ },
+ "16.1.8.паркийн удирдлага, нэгж үйлдвэрлэлийн ажилчдыг сургах, дадлагажуулах зорилгоор гадаадын иргэнийг ажлын байраар хангаж, орлого бүхий ажил, үйлчилгээ үзүүлсэн бол ажлын байрны төлбөрөөс чөлөөлөх;": {
+  "en": "16.1.8. exempt from the workplace fee foreign nationals employed to train park management and tenant staff, where they perform paid work or services;",
+  "zh-CN": "16.1.8. 为培训园区管理机构及入驻单位员工而聘用的外国公民从事有偿工作或服务的，免缴岗位费；"
+ },
+ "16.1.9.Хөрөнгө оруулалтын тухай хуулийн дагуу тогтворжуулах гэрчилгээ олгох, хөрөнгө оруулалтын гэрээ байгуулах;": {
+  "en": "16.1.9. issue stabilisation certificates and conclude investment agreements under the Investment Law;",
+  "zh-CN": "16.1.9. 依《投资法》颁发稳定证书、签订投资协议；"
+ },
+ "16.1.Паркийн үйл ажиллагаанд төрөөс дараах төрлийн дэмжлэгийг үзүүлж болно:": {
+  "en": "16.1. The state may provide the following types of support to park operations:",
+  "zh-CN": "16.1. 国家可对园区运营给予下列扶持："
+ },
+ "16.2.Энэ хуулийн 16.1-д заасан дэмжлэг нь зөвхөн паркийн нутаг дэвсгэрт эрхлэх үйл ажиллагаанд хамаарна.": {
+  "en": "16.2. The support under Article 16.1 of this law applies only to activities carried out within the park area.",
+  "zh-CN": "16.2. 本法第16.1条所述扶持仅适用于在园区内开展的经营活动。"
+ },
+ "16.3.Энэ хуулийн 16.1-д заасан дэмжлэгийг холбогдох хууль тогтоомжийн дагуу үзүүлнэ.": {
+  "en": "16.3. The support under Article 16.1 of this law shall be provided in accordance with the relevant legislation.",
+  "zh-CN": "16.3. 本法第16.1条所述扶持依相关法律法规提供。"
+ },
+ "16.4.1.паркийн тусгай зөвшөөрлийн хугацаа дуусгавар болохоос өмнө дампуурснаас бусад шалтгаанаар татан буугдсан бол;": {
+  "en": "16.4.1. the park is liquidated for reasons other than bankruptcy before its special licence expires;",
+  "zh-CN": "16.4.1. 园区在特别许可期满前因破产以外的原因解散的；"
+ },
+ "16.4.2.паркийн нэгж нь гэрээ байгуулсан өдрөөс хойш 12 сарын хугацаанд үйл ажиллагаа эхлүүлээгүй бол;": {
+  "en": "16.4.2. the park tenant has not started operations within 12 months of signing its contract;",
+  "zh-CN": "16.4.2. 园区入驻单位自签订合同之日起12个月内未开始经营的；"
+ },
+ "16.4.3.паркийн нэгж нь үйл ажиллагаагаа эхлүүлсэн боловч дараалсан 24 сараас дээш хугацаагаар үйл ажиллагаа нь тасалдсан, зогссон бол;": {
+  "en": "16.4.3. the park tenant started operations but they were interrupted or stopped for more than 24 consecutive months;",
+  "zh-CN": "16.4.3. 园区入驻单位开始经营后连续24个月以上中断或停止经营的；"
+ },
+ "16.4.4.энэ хуулийн 12.3-т заасны дагуу тусгай зөвшөөрлийг хүчингүй болгосон бол.": {
+  "en": "16.4.4. the special licence was revoked under Article 12.3 of this law.",
+  "zh-CN": "16.4.4. 依本法第12.3条撤销特别许可的。"
+ },
+ "16.4.Доор дурдсан тохиолдолд паркийн нэгжид төрөөс үзүүлсэн дэмжлэгийг цуцалж, төсөвт бий болсон татварын зарлагыг тухайн нөхцөл байдал тогтоогдсон өдрөөс хойш 30 хоногийн дотор буцаан төлүүлнэ:": {
+  "en": "16.4. In the following cases, state support to a park tenant shall be withdrawn and the resulting tax expenditure repaid within 30 days of the circumstances being established:",
+  "zh-CN": "16.4. 有下列情形之一的，取消对园区入驻单位的国家扶持，并自情形确认之日起30日内追缴由此产生的税收支出："
+ },
+ "16.5.Энэ хуулийн 16.4.1, 16.4.2, 16.4.3, 16.4.4-т заасан нөхцөл байдал нь гэнэтийн болон давагдашгүй хүчин зүйлээс шалтгаалан бий болсон бол паркийн нэгж нь татварын зарлагыг буцаан төлөхгүй.": {
+  "en": "16.5. If the circumstances under Articles 16.4.1, 16.4.2, 16.4.3 and 16.4.4 of this law arose from sudden or force majeure events, the park tenant shall not repay the tax expenditure.",
+  "zh-CN": "16.5. 本法第16.4.1、16.4.2、16.4.3、16.4.4条所述情形系因突发或不可抗力原因造成的，园区入驻单位不予退还税收支出。"
+ },
+ "17 дугаар зүйл.Паркийн үйл ажиллагаанд хориглох зүйл": {
+  "en": "Article 17. Activities prohibited in parks",
+  "zh-CN": "第十七条 园区内禁止的活动"
+ },
+ "17.1.1.согтууруулах ундааны үйлдвэрлэл;": {
+  "en": "17.1.1. production of alcoholic beverages;",
+  "zh-CN": "17.1.1. 酒精饮料生产；"
+ },
+ "17.1.2.тамхины үйлдвэрлэл;": {
+  "en": "17.1.2. tobacco production;",
+  "zh-CN": "17.1.2. 烟草生产；"
+ },
+ "17.1.3.мансууруулах эм, сэтгэцэд нөлөөт бодисын үйлдвэрлэл;": {
+  "en": "17.1.3. production of narcotic drugs and psychotropic substances;",
+  "zh-CN": "17.1.3. 麻醉药品和精神药物生产；"
+ },
+ "17.1.4.хуулиар хориглосон химийн хорт, цацраг идэвхт бодис ашиглах үйлдвэрлэл;": {
+  "en": "17.1.4. production using toxic chemicals or radioactive substances prohibited by law;",
+  "zh-CN": "17.1.4. 使用法律禁止的有毒化学品或放射性物质的生产；"
+ },
+ "17.1.5.байгаль орчинд үзүүлэх сөрөг нөлөөллийг бууруулах, нөхөн сэргээх боломжгүй үйл ажиллагаа;": {
+  "en": "17.1.5. activities whose negative environmental impact cannot be reduced or remedied;",
+  "zh-CN": "17.1.5. 无法减轻或修复其对环境不利影响的活动；"
+ },
+ "17.1.6.хуулиар хориглосон бусад үйл ажиллагаа.": {
+  "en": "17.1.6. other activities prohibited by law.",
+  "zh-CN": "17.1.6. 法律禁止的其他活动。"
+ },
+ "17.1.Паркт дараах үйл ажиллагаа эрхлэхийг хориглоно:": {
+  "en": "17.1. The following activities are prohibited in parks:",
+  "zh-CN": "17.1. 园区内禁止从事下列活动："
+ },
+ "17.2.Паркийн удирдлага паркийн нэгжтэй ижил төрлийн үйл ажиллагаа эрхлэхийг хориглоно.": {
+  "en": "17.2. The park management company is prohibited from carrying out the same type of activity as a park tenant.",
+  "zh-CN": "17.2. 禁止园区管理机构从事与园区入驻单位同类的经营活动。"
+ },
+ "18 дугаар зүйл.Хууль зөрчигчид хүлээлгэх хариуцлага": {
+  "en": "Article 18. Liability of offenders",
+  "zh-CN": "第十八条 违法责任"
+ },
+ "18.1.Энэ хуулийг зөрчсөн хүн, хуулийн этгээдэд Эрүүгийн хууль, эсхүл Зөрчлийн тухай хуульд заасан хариуцлага хүлээлгэнэ.": {
+  "en": "18.1. Individuals and legal entities that violate this law shall be held liable under the Criminal Code or the Law on Infringements.",
+  "zh-CN": "18.1. 违反本法的个人和法人，依《刑法》或《违法行为法》追究责任。"
+ },
+ "19 дүгээр зүйл.Хууль хүчин төгөлдөр болох": {
+  "en": "Article 19. Entry into force",
+  "zh-CN": "第十九条 法律生效"
+ },
+ "19.1.Энэ хуулийг 2022 оны 08 дугаар сарын 01-ний өдрөөс эхлэн дагаж мөрдөнө.": {
+  "en": "19.1. This law shall apply from 1 August 2022.",
+  "zh-CN": "19.1. 本法自2022年8月1日起施行。"
+ },
+ "2 дугаар зүйл.Үйлдвэрлэл, технологийн паркийнэрх зүйн байдлын хууль тогтоомж": {
+  "en": "Article 2. Legislation on the legal status of industrial and technology parks",
+  "zh-CN": "第二条 工业技术园区法律地位相关法律法规"
+ },
+ "2 сарын ачаалал хэсэгчлэн төлөх": {
+  "en": "Paying the 2-month load in instalments",
+  "zh-CN": "分期缴纳2个月的税负"
+ },
+ "2.1.2.татвараас авсан сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөхтэй холбоотой хууль тогтоомжийн дагуу шаардсан нэмэлт мэдээлэл, баримт бичгийг тухай бүр гаргаж өгөх;": {
+  "en": "2.1.2. promptly submit the additional information and documents requested under the legislation on tax deferral, payment in instalments and tax exemption;",
+  "zh-CN": "2.1.2. 及时提交有关延期、分期缴税及免税的法律法规所要求的补充信息和文件；"
+ },
+ "2.1.3.гэрээнд барааг гаалийн хуулийн дагуу үнэн зөв мэдүүлж, гаалийн хилээр өгөх;": {
+  "en": "2.1.3. declare the goods in the contract truthfully under the customs law and present them at the customs border;",
+  "zh-CN": "2.1.3. 按海关法如实申报合同货物，并在海关边境提交；"
+ },
+ "2.1.6.аудитын байгууллагаар баталгаасан санхүүгийн тайланг устгаад жил бүр хүргүүлэх;": {
+  "en": "2.1.6. submit its financial statements, verified by an audit firm, every year;",
+  "zh-CN": "2.1.6. 每年提交经审计机构审定的财务报表；"
+ },
+ "2.1.7.гэрээнд оруулаад ногдуулсан татварыг гаалийн анхны бүрдүүлэлт хийсэн нэмэлт өөрчлөлтийг зогсоох, татварын өр үүсгэх;": {
+  "en": "2.1.7. stop amendments to the tax assessed under the contract at the initial customs clearance, and not create tax arrears;",
+  "zh-CN": "2.1.7. 停止对合同项下初次报关时核定税款的变更，不产生欠税；"
+ },
+ "2.1.8.Нэмэгдсэн өртгийн албан татварын тухай хуулийн 4.1.21-д заасан хэрэглэгчийн системтэй байх;": {
+  "en": "2.1.8. have the customer system specified in Article 4.1.21 of the Law on Value Added Tax;",
+  "zh-CN": "2.1.8. 具备《增值税法》第4.1.21条规定的用户系统；"
+ },
+ "2.1.9.Татварын ерөнхий хуулийн 6.1.18-д заасан татварын схем зохион байгуулахгүй байх.": {
+  "en": "2.1.9. not organise a tax scheme as defined in Article 6.1.18 of the General Tax Law.",
+  "zh-CN": "2.1.9. 不得组织《税收总法》第6.1.18条所定义的税收筹划方案。"
+ },
+ "2.1.Татвар төлөгч нь татварын зардлыг нэмэгдүүлэх, хэсэгчлэн төлөх, татвараас чөлөөлөх харилцаанд дараах байдлаар оролцоно:": {
+  "en": "2.1. The taxpayer shall take part in tax deferral, payment in instalments and tax exemption as follows:",
+  "zh-CN": "2.1. 纳税人按下列方式参与延期缴税、分期缴税及免税事务："
+ },
+ "2.1.Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын хууль тогтоомж нь Монгол Улсын Үндсэн хууль, энэ хууль болон эдгээр хуультай нийцүүлэн гаргасан хууль тогтоомжийн бусад актаас бүрдэнэ.": {
+  "en": "2.1. The legislation on the legal status of industrial and technology parks consists of the Constitution of Mongolia, this law and other legislative acts issued in conformity with them.",
+  "zh-CN": "2.1. 工业技术园区法律地位相关法律法规由《蒙古国宪法》、本法及与之相符的其他法律法规构成。"
+ },
+ "2.14.Засгийн засвар үйлчилгээ энэ журам болон гэрээнд заасны дагуу барааг гаалийн хилээр нэвтрүүлээгүй тохиолдолд түүнийг гадагшлуулах зардал, татварын асуудал хариуцах;": {
+  "en": "2.14. If goods are not brought across the customs border as provided in this procedure and the contract, bear the cost of their removal and the related taxes;",
+  "zh-CN": "2.14. 未按本规程及合同规定将货物通过海关边境的，承担其运出费用及相关税务；"
+ },
+ "2.2.1.татвар төлөгчийг татвараас нэмэгдүүлэх, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх үйл ажиллагааны талаар мэдээлэл авах;": {
+  "en": "2.2.1. obtain information from the taxpayer on tax deferral, payment in instalments and tax exemption;",
+  "zh-CN": "2.2.1. 从纳税人处获取有关延期缴税、分期缴税及免税的信息；"
+ },
+ "2.2.10.татвараас авсан зардлыг сунгасан, татвараас чөлөөлсөн барааг татвар төлөгч үндсэн хөрөнгөөр ​​бүртгэж, зориулалтын дагуу ашиглах боломжтой байгаа гэрээнд заасны дагуу хяналт тавих;": {
+  "en": "2.2.10. monitor, under the contract, that goods for which tax was deferred or exempted are recorded by the taxpayer as fixed assets and used for their intended purpose;",
+  "zh-CN": "2.2.10. 依合同监督纳税人将已延期或免税的货物登记为固定资产并按用途使用；"
+ },
+ "2.2.11.татвар төлөгчид Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай хуулийн 16.4-т зохицуулалтын нөхцөл байдлын талаар энэ талаарх мэдээллийг гаргах;": {
+  "en": "2.2.11. provide information to the taxpayer on the circumstances set out in Article 16.4 of the Law on the Legal Status of Industrial and Technology Parks;",
+  "zh-CN": "2.2.11. 向纳税人提供有关《工业技术园区法律地位法》第16.4条所述情形的信息；"
+ },
+ "2.2.12.татвараас гаргаж авсан сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх устгах баримт бичгийн бүрдэл, үнэн зөв байдлыг хянах, хариуцах.": {
+  "en": "2.2.12. check and be responsible for the completeness and accuracy of the documents on tax deferral, payment in instalments and tax exemption.",
+  "zh-CN": "2.2.12. 审查并负责延期缴税、分期缴税及免税文件的完整性和真实性。"
+ },
+ "2.2.2.татвараас гаргаж авах, хэсэгчилсэн үйлдвэрлэлийн хүсэлтийг судлан үзэх, татварын өсөлтийг хангах, хэсэгчлэн төлүүлэхээр хангах, гаргах;": {
+  "en": "2.2.2. examine requests for tax deferral and payment in instalments, and grant deferral or instalments;",
+  "zh-CN": "2.2.2. 审查延期及分期缴税申请，并批准延期或分期缴纳；"
+ },
+ "2.2.3.импортоор оруулах барааны жагсаалтыг Барааг тодорхойлох, кодлох уялдуулсан систем (цаашид \"БТКУС\" гэх)-ийн дагуу гаалийн байгууллагаар баталгаажуулах;": {
+  "en": "2.2.3. have the customs authority certify the list of imported goods under the Harmonised Commodity Description and Coding System (\"HS\");",
+  "zh-CN": "2.2.3. 由海关依据《商品名称及编码协调制度》（“HS”）核定进口货物清单；"
+ },
+ "2.2.5.татвар авахаас хамгаалах, хэсэгчилсэн хэрэгцээтэй холбоотой нэмэлт мэдээлэл, баримт бичгийг татвар төлөгчөөс шаардах;": {
+  "en": "2.2.5. request additional information and documents on tax deferral and instalments from the taxpayer;",
+  "zh-CN": "2.2.5. 要求纳税人提供与延期及分期缴税有关的补充信息和文件；"
+ },
+ "2.2.6.энэ журмын 2.2.2-т үзэхээр татварын төлбөрийн хүсэлтийг хүлээн авахаас татгалзсан бол холбогдох үндэслэлийг баталгаажуулахыг хориглох татвар төлөгчид албан бичгээр мэдэгдэл;": {
+  "en": "2.2.6. if a request for tax payment under Article 2.2.2 of this procedure is refused, notify the taxpayer in writing with the reasons;",
+  "zh-CN": "2.2.6. 依本规程第2.2.2条拒绝缴税申请的，书面通知纳税人并说明理由；"
+ },
+ "2.2.7.татвар нөөцийг сунгах, хэсэгчилсэн байдлаар шийдвэрлэх асуудал эрхэлсэн Засгийн газрын асуудлыг шийдвэрлэх хүсэлтийг санхүү, асуудал эрхэлсэн төрийн захиргааны төв байгууллагад илгээх;": {
+  "en": "2.2.7. send the request to decide on tax deferral and instalments to the central state administrative body in charge of finance, for decision by the Government;",
+  "zh-CN": "2.2.7. 将延期及分期缴税申请提交主管财政的中央国家行政机关，由政府作出决定；"
+ },
+ "2.2.9.татвар төлөгчийн үйл ажиллагаа, хяналт, хөрөнгө оруулалт хийх, ашиглалтад оруулах, зөрчил илэрсэн тохиолдолд татвар төлөгчтэй нийлүүлэх, гүйцэтгэлийг түдгэлзүүлэх санал гаргах;": {
+  "en": "2.2.9. propose suspending performance if violations are found in the taxpayer's operations, investment or commissioning;",
+  "zh-CN": "2.2.9. 发现纳税人在经营、投资或投产中存在违规的，提出暂停履约的建议；"
+ },
+ "2.2.Монгол Улсын нэгдэн орсон олон улсын гэрээнд энэ хуульд зааснаас өөрөөр заасан бол олон улсын гэрээний заалтыг дагаж мөрдөнө.": {
+  "en": "2.2. Where an international treaty to which Mongolia is party provides otherwise than this law, the provisions of the international treaty shall prevail.",
+  "zh-CN": "2.2. 蒙古国加入的国际条约与本法规定不一致的，适用国际条约的规定。"
+ },
+ "2.2.Салбарын асуудалд холбогдох төрийн захиргааны төв байгууллагын эрх нь татварын зардлыг сунгах, хэсэгчлэн төлөх, татвараас чөлөөлөх харилцаанд дараах байдлаар оролцоно:": {
+  "en": "2.2. The central state administrative body in charge of the sector shall take part in tax deferral, payment in instalments and tax exemption as follows:",
+  "zh-CN": "2.2. 主管行业的中央国家行政机关按下列方式参与延期缴税、分期缴税及免税事务："
+ },
+ "2.2.импортоор оруулах бараа нь шууд үйлдвэрлэлээс хэрэгжүүлэх боломжийг тодорхойлох;": {
+  "en": "2.2. determine whether the imported goods can be used directly in production;",
+  "zh-CN": "2.2. 确定进口货物能否直接用于生产；"
+ },
+ "2.3.2.татвараас үүдэлтэй сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх асуудалтай холбоотой нэмэлт мэдээлэл, баримт бичгийг салбарын асуудал эрхэлсэн төрийн захиргааны төвөөс хамгаалах;": {
+  "en": "2.3.2. obtain from the central state administrative body in charge of the sector additional information and documents on tax deferral, instalments and exemption;",
+  "zh-CN": "2.3.2. 从主管行业的中央国家行政机关获取有关延期、分期缴税及免税的补充信息和文件；"
+ },
+ "2.3.4.энэ журмын 2.3.1-д заасны дагуу гарсан Засгийн газрын шийдвэрт мөн журмын 4.1.5-д заасан гэрээ байгуулах ажлыг зохион байгуулах": {
+  "en": "2.3.4. organise the conclusion of the contract under Article 4.1.5 of this procedure following the Government decision under Article 2.3.1",
+  "zh-CN": "2.3.4. 依本规程第2.3.1条作出的政府决定，组织签订第4.1.5条所述合同"
+ },
+ "2.3.Санхүү, байгууллагын асуудал эрхэлсэн төрийн захиргааны төв нь татварын зардлыг сунгах, хэсэгчлэн төлөх, татвараас чөлөөлөх харилцаанд дараах байдлаар оролцоно:": {
+  "en": "2.3. The central state administrative body in charge of finance shall take part in tax deferral, payment in instalments and tax exemption as follows:",
+  "zh-CN": "2.3. 主管财政的中央国家行政机关按下列方式参与延期缴税、分期缴税及免税事务："
+ },
+ "2.Хөнгөн үйлдвэр": {
+  "en": "2. Light industry",
+  "zh-CN": "2. 轻工业"
+ },
+ "2.“Хөгжил Комплекс” ХХК /Барилгын материал үйлдвэрлэлийн чиглэлээр хамтран ажиллаж байна. Бүтээгдээхүүний хувьд цагаан замаск, гадна эмульс, дотор эмульс, чулуун эмульс үйлдвэрлэж байна/": {
+  "en": "2. \"Khugjil Complex\" LLC (cooperating in building materials production; makes white putty and exterior, interior and stone emulsion paints)",
+  "zh-CN": "2. “Khugjil Complex”有限责任公司（在建材生产方面开展合作，生产白色腻子及外墙、内墙、石材乳胶漆）"
+ },
+ "2022 ОН": {
+  "en": "2022",
+  "zh-CN": "2022年"
+ },
+ "2022 оны 07 сарын 05 өдөр": {
+  "en": "5 July 2022",
+  "zh-CN": "2022年7月5日"
+ },
+ "2025 оны 6 сарын 10 нд": {
+  "en": "10 June 2025",
+  "zh-CN": "2025年6月10日"
+ },
+ "3 дугаар зүйл.Хуулийн үйлчлэх хүрээ": {
+  "en": "Article 3. Scope of the law",
+  "zh-CN": "第三条 适用范围"
+ },
+ "3. “Булигаар” ХК /Арьс, ширийг дэвшилтэт технологиор дахин боловсруулаж үйлдвэрлэх чиглэлээр хамтран ажиллаж байна/": {
+  "en": "3. \"Buligaar\" JSC (cooperating on reprocessing hides and leather with advanced technology)",
+  "zh-CN": "3. “Buligaar”股份公司（在以先进技术再加工皮革方面开展合作）"
+ },
+ "3.1.Энэ хууль нь үйлдвэрлэл, технологийн парк байгуулах, түүний удирдлага, нэгжийн үйл ажиллагааны зохион байгуулалтын эрх зүйн үндсийг тогтоохтой холбогдсон харилцааг зохицуулна.": {
+  "en": "3.1. This law governs relations concerning the legal basis for establishing industrial and technology parks and organising the operations of their management companies and tenants.",
+  "zh-CN": "3.1. 本法调整与工业技术园区的设立及其管理机构、入驻单位经营组织法律基础有关的关系。"
+ },
+ "3.1.Үйлдвэрлэл, технологийн паркийн удирдлага, нэгжийн төслийн хөрөнгө оруулалтын хэмжээ нь 20.0 (хорин) тэрбум төгрөг болон түүнээс дээш байна.": {
+  "en": "3.1. The project investment of the industrial and technology park management company or tenant shall be MNT 20.0 (twenty) billion or more.",
+  "zh-CN": "3.1. 工业技术园区管理机构或入驻单位的项目投资额应在200亿（二百亿）图格里克及以上。"
+ },
+ "3.2.Үйлдвэрлэл, технологийн паркийн хот байгуулалт, дэд бүтэц, барилга байгууламжийг барьж байгуулахтай холбогдсон харилцааг холбогдох хуулиар зохицуулна.": {
+  "en": "3.2. Relations concerning the urban planning, infrastructure and construction of industrial and technology parks shall be governed by the relevant laws.",
+  "zh-CN": "3.2. 与工业技术园区城市建设、基础设施及建筑物建设有关的关系由相关法律调整。"
+ },
+ "3.Төсөл, хөтөлбөр хэрэгжүүлэх": {
+  "en": "3. Project and programme implementation",
+  "zh-CN": "3. 项目与规划实施"
+ },
+ "3.“Ногоон цагираг” ХХК /Байгалийн чулуу боловсруулах үйлдвэрийн чиглэлээр хамтран ажиллаж байна/": {
+  "en": "3. \"Nogoon Tsagirag\" LLC (cooperating on natural stone processing)",
+  "zh-CN": "3. “Nogoon Tsagirag”有限责任公司（在天然石材加工方面开展合作）"
+ },
+ "4 дүгээр зүйл.Хуулийн нэр томьёоны тодорхойлолт": {
+  "en": "Article 4. Definitions",
+  "zh-CN": "第四条 术语定义"
+ },
+ "4 улсын паркын туршлага": {
+  "en": "Park experience from 4 countries",
+  "zh-CN": "4国园区经验"
+ },
+ "4. “Арилдий” ХХК /Арьс, ширийг дахин боловсруулж олон улсын стандартад нийцсэн бүтээгдэхүүн үйлдвэрлэж экспортлох чиглэлээр хамтран ажиллаж байна/": {
+  "en": "4. \"Arildii\" LLC (cooperating on reprocessing hides and leather into export products meeting international standards)",
+  "zh-CN": "4. “Arildii”有限责任公司（在将皮革再加工为符合国际标准的出口产品方面开展合作）"
+ },
+ "4.1.1.1.эрчим хүчний төсөл хэрэгжүүлэгч аж ахуйн нэгжийн тухайд одоо ажиллаж байгаа эх үүсвэрийн тоног төхөөрөмж, хүчин зүйлд өргөтгөхөд шаардлагатай нотлох баримт бичиг;": {
+  "en": "4.1.1.1. for an energy project company, documents proving the need to expand existing generating equipment and capacity;",
+  "zh-CN": "4.1.1.1. 能源项目实施企业须提交扩建现有电源设备及产能所需的证明文件；"
+ },
+ "4.1.1.2.импортоор оруулах барааны жагсаалт, тоо хэмжээ, нэгжийн үнэ зэрэгтэй мэдээллийг бүрэн хангасан бараа нийлүүлэгчтэй хүчин чадлыг нь илрүүлсэн;": {
+  "en": "4.1.1.2. a contract with a supplier of proven capacity, with full details of the list, quantity and unit price of the goods to be imported;",
+  "zh-CN": "4.1.1.2. 与具备相应能力的供应商签订的、完整载明进口货物清单、数量及单价的合同；"
+ },
+ "4.1.1.3.барааг импортоор оруулах үе шат, хугацаа, татвар авах, эсхүл хэсэгчилсэн үйлдвэрлэлийн хувцаслалтын санал;": {
+  "en": "4.1.1.3. a proposal on the stages and timing of imports, and on tax deferral or payment in instalments;",
+  "zh-CN": "4.1.1.3. 关于进口阶段与期限、延期或分期缴税的建议；"
+ },
+ "4.1.1.4.татвар төлөгчийн татварын эрсдэлийн үнэлгээ;": {
+  "en": "4.1.1.4. the taxpayer's tax risk assessment;",
+  "zh-CN": "4.1.1.4. 纳税人税务风险评估；"
+ },
+ "4.1.1.5.аудитын байгууллагаар баталгаажуулсан татвар төлөгчийн өмнөх болон сүүлийн тайлант санхүүгийн тайлан;": {
+  "en": "4.1.1.5. the taxpayer's previous and latest audited financial statements;",
+  "zh-CN": "4.1.1.5. 经审计机构审定的纳税人上期及最近一期财务报表；"
+ },
+ "4.1.1.6.холбогдох бусад баримт бичиг.": {
+  "en": "4.1.1.6. other relevant documents.",
+  "zh-CN": "4.1.1.6. 其他相关文件。"
+ },
+ "4.1.2.\"паркийн удирдлага\" гэж паркийн үйл ажиллагааг зохион байгуулах, хөгжүүлэх чиг үүрэг бүхий тусгай зөвшөөрөл эзэмшигч хуулийн этгээдийг;": {
+  "en": "4.1.2. \"park management company\" means the licensed legal entity responsible for organising and developing the park's operations;",
+  "zh-CN": "4.1.2. “园区管理机构”是指负责组织和发展园区经营、持有特别许可的法人；"
+ },
+ "4.1.2.1.энэ журмын 4.1.1-д заасан баримт бичгийг холбогдох тусгай зөвшөөрлийг бүрдүүлсэн баримт бичигтэй тулган нягталж, баримт бичгийн үнэн зөвийг хянан баталгаажуулах;": {
+  "en": "4.1.2.1. check the documents under Article 4.1.1 of this procedure against the documents making up the relevant special licence, and certify their accuracy;",
+  "zh-CN": "4.1.2.1. 将本规程第4.1.1条所述文件与相关特别许可文件进行核对，审核并确认其真实性；"
+ },
+ "4.1.2.2.төслийн нийгэм, эдийн засгийг сайжруулах үр нөлөөллийг тодорхойлох, боловсруулах, гаргах, төслийн хөрөнгө оруулалтын хэмжээг энэ журмын 3.1-д ашигласан хяналтыг тогтоох;": {
+  "en": "4.1.2.2. determine the project's social and economic benefits, and verify the project investment amount against Article 3.1 of this procedure;",
+  "zh-CN": "4.1.2.2. 确定项目的社会经济效益，并按本规程第3.1条核查项目投资额；"
+ },
+ "4.1.2.3.татвар төлөгчийн санхүүгийн байдалд дүн шинжилгээ хийх, түүний санхүүгийн чадавхыг үр дүнтэй болгох, эсхүл хэсэгчлэн төлөх татварын хэмжээг тогтоох;": {
+  "en": "4.1.2.3. analyse the taxpayer's financial position and capacity, and set the amount of tax to be deferred or paid in instalments;",
+  "zh-CN": "4.1.2.3. 分析纳税人的财务状况和能力，确定延期或分期缴纳的税额；"
+ },
+ "4.1.2.4.төслийн онцлог, үр өгөөж, хэрэгжих хугацааг засварласан үндсэн дээр татвар төлөх, хэсэгчлэн төлөх хугацаа, хуваарийн төсөл боловсруулах;": {
+  "en": "4.1.2.4. draft the tax payment, instalment period and schedule based on the project's features, benefits and implementation period;",
+  "zh-CN": "4.1.2.4. 根据项目特点、效益及实施期限，拟定缴税、分期期限及计划表；"
+ },
+ "4.1.2.5.импортоор оруулах бараа нь үйлдвэрлэлээс ашиглах боломжийг тодорхойлох.": {
+  "en": "4.1.2.5. determine whether the imported goods can be used in production.",
+  "zh-CN": "4.1.2.5. 确定进口货物能否用于生产。"
+ },
+ "4.1.3.1.татвар үүсгэж болох өргөтгөл, хэсэгчилсэн төлөвлөлтийн салбарын асуудал эрхэлсэн Засгийн газрын гишүүний энэ журмын 4.1.2-т санал, шийдвэр, тодорхойлолт;": {
+  "en": "4.1.3.1. the proposal, decision and opinion under Article 4.1.2 of this procedure from the member of the Government in charge of the sector;",
+  "zh-CN": "4.1.3.1. 主管行业的政府成员依本规程第4.1.2条出具的建议、决定及意见；"
+ },
+ "4.1.3.2.энэ журмын 4.1.1-д заасан баримт бичгийн бүрдэл;": {
+  "en": "4.1.3.2. the documents under Article 4.1.1 of this procedure;",
+  "zh-CN": "4.1.3.2. 本规程第4.1.1条所述文件；"
+ },
+ "4.1.3.4.эрх бүхий л хяналтыг баталгаажуулсан байгаль орчны хяналтын үнэлгээ;": {
+  "en": "4.1.3.4. an environmental assessment approved by the competent authority;",
+  "zh-CN": "4.1.3.4. 经有权机关批准的环境评估；"
+ },
+ "4.1.3.5.барилга байгууламж барих бол эрх бүхий ажиллах зураг төсөл;": {
+  "en": "4.1.3.5. for construction, the approved working design;",
+  "zh-CN": "4.1.3.5. 涉及建设的，须提交经批准的施工图设计；"
+ },
+ "4.1.3.7.үйлдвэрлэл, технологийн паркийн удирдлагын тухайд удирдлагатай гэрээ байгуулах паркийн нэгжийн жагсаалт;": {
+  "en": "4.1.3.7. for an industrial and technology park management company, the list of park tenants to be contracted;",
+  "zh-CN": "4.1.3.7. 工业技术园区管理机构须提交拟签约入驻单位名单；"
+ },
+ "4.1.3.9.холбогдох бусад баримт бичиг.": {
+  "en": "4.1.3.9. other relevant documents.",
+  "zh-CN": "4.1.3.9. 其他相关文件。"
+ },
+ "4.1.4.4.Хүүхдийн байгууллагын асуудал эрхэлсэн төрийн захиргааны төв энэ ажил.": {
+  "en": "4.1.4.4. The central state administrative body in charge of the matter (this task).",
+  "zh-CN": "4.1.4.4. 主管相关事务的中央国家行政机关（本项工作）。"
+ },
+ "4.1.5.\"паркийн дэд бүтэц\" гэж паркийн нутаг дэвсгэрт эрчим хүч, дулааны эх үүсвэр, шугам сүлжээ, цэвэр усан хангамж, ариутгах, цэвэрлэх байгууламж, авто зам, төмөр зам бүхий цогцолборыг;": {
+  "en": "4.1.5. \"park infrastructure\" means the complex of energy and heat sources, utility networks, water supply, sewerage and treatment facilities, roads and railways within the park area;",
+  "zh-CN": "4.1.5. “园区基础设施”是指园区范围内的电力和热源、管网、供水、排水及污水处理设施、公路和铁路等综合设施；"
+ },
+ "4.1.Татвараар үйлдвэрлэх сунгах, хэсэгчлэн төлөх, татвараас чөлөөлөх үйл ажиллагааны ашиглалтыг дор дурдсан дагуу хэрэгжүүлнэ:": {
+  "en": "4.1. Tax deferral, payment in instalments and tax exemption shall be carried out as follows:",
+  "zh-CN": "4.1. 延期缴税、分期缴税及免税按下列程序实施："
+ },
+ "4.1.Энэ хуульд хэрэглэсэн дараах нэр томьёог доор дурдсан утгаар ойлгоно:": {
+  "en": "4.1. The following terms used in this law have the meanings given below:",
+  "zh-CN": "4.1. 本法所用下列术语含义如下："
+ },
+ "4.Тээвэр логистик": {
+  "en": "4. Transport and logistics",
+  "zh-CN": "4. 运输物流"
+ },
+ "5 дугаар зүйл.Паркийн зорилго, хэлбэр, зарчим": {
+  "en": "Article 5. Purpose, forms and principles of parks",
+  "zh-CN": "第五条 园区的宗旨、形式与原则"
+ },
+ "5.1.2.байгаль орчинд ээлтэй, шинэ, дэвшилтэт болон өндөр технологи дамжуулах, нэвтрүүлэх, нутагшуулах;": {
+  "en": "5.1.2. transfer, introduce and localise environmentally friendly, new, advanced and high technologies;",
+  "zh-CN": "5.1.2. 转移、引进和本地化环保、新型、先进及高新技术；"
+ },
+ "5.1.3.байгаль орчинд сөрөг нөлөөлөлгүй үйлдвэрлэлийг хөгжүүлэх;": {
+  "en": "5.1.3. develop production without negative environmental impact;",
+  "zh-CN": "5.1.3. 发展对环境无不利影响的生产；"
+ },
+ "5.1.4.улсын болон бүс нутгийн нийгэм, эдийн засгийн хөгжлийг дэмжих;": {
+  "en": "5.1.4. support national and regional social and economic development;",
+  "zh-CN": "5.1.4. 支持国家及区域社会经济发展；"
+ },
+ "5.1.5.жижиг, дунд үйлдвэрлэл, үйлчилгээ хөгжих орчныг бүрдүүлэх, ажлын байр бий болгох;": {
+  "en": "5.1.5. create an environment for small and medium-sized businesses and services to grow, and create jobs;",
+  "zh-CN": "5.1.5. 营造中小企业和服务业发展的环境，创造就业；"
+ },
+ "5.1.6.хог хаягдлыг ангилан ялгах, дахин боловсруулах, сэргээн ашиглах, устгах, булшлах үйлдвэрлэлийг хөгжүүлэх.": {
+  "en": "5.1.6. develop waste sorting, recycling, recovery, disposal and landfill industries.",
+  "zh-CN": "5.1.6. 发展垃圾分类、回收利用、再生、处置和填埋产业。"
+ },
+ "5.1.Засгийн газрын асуудал эрхэлсэн төрийн захиргааны төв байгууллага нь Засгийн газрын татвар хураамжийг нэмэгдүүлсэн татвар төлөгчийн үйл ажиллагааг таслан зогсоох хяналтыг ажиллана.": {
+  "en": "5.1. The central state administrative body in charge of government affairs shall monitor and stop taxpayer activities that increase government taxes and fees.",
+  "zh-CN": "5.1. 主管政府事务的中央国家行政机关负责监督并制止增加政府税费的纳税人行为。"
+ },
+ "5.1.Паркийг дараах зорилгоор байгуулна:": {
+  "en": "5.1. Parks shall be established for the following purposes:",
+  "zh-CN": "5.1. 设立园区的宗旨如下："
+ },
+ "5.2.1.төрийн өмчит;": {
+  "en": "5.2.1. state-owned;",
+  "zh-CN": "5.2.1. 国有；"
+ },
+ "5.2.2.орон нутгийн өмчит;": {
+  "en": "5.2.2. locally owned;",
+  "zh-CN": "5.2.2. 地方所有；"
+ },
+ "5.2.3.хувийн өмчит;": {
+  "en": "5.2.3. privately owned;",
+  "zh-CN": "5.2.3. 私有；"
+ },
+ "5.2.4.бусад.": {
+  "en": "5.2.4. other.",
+  "zh-CN": "5.2.4. 其他。"
+ },
+ "5.2.Паркийн удирдлага өмчлөлийн хувьд дараах хэлбэртэй байна:": {
+  "en": "5.2. By ownership, the park management company shall take the following forms:",
+  "zh-CN": "5.2. 按所有制，园区管理机构分为下列形式："
+ },
+ "5.3.1.өрсөлдөөнийг хязгаарлахгүй байх;": {
+  "en": "5.3.1. not restrict competition;",
+  "zh-CN": "5.3.1. 不限制竞争；"
+ },
+ "5.3.2.ашиг сонирхлоос ангид байх;": {
+  "en": "5.3.2. be free of conflicts of interest;",
+  "zh-CN": "5.3.2. 避免利益冲突；"
+ },
+ "5.3.3.үр ашигтай байх;": {
+  "en": "5.3.3. be efficient;",
+  "zh-CN": "5.3.3. 讲求效益；"
+ },
+ "5.3.4.ил тод, нээлттэй байх;": {
+  "en": "5.3.4. be transparent and open;",
+  "zh-CN": "5.3.4. 公开透明；"
+ },
+ "5.3.5.тогтвортой, тасралтгүй байх.": {
+  "en": "5.3.5. be stable and continuous.",
+  "zh-CN": "5.3.5. 稳定持续。"
+ },
+ "5.3.Парк үйл ажиллагаандаа дараах зарчмыг баримтална:": {
+  "en": "5.3. A park shall follow these principles in its operations:",
+  "zh-CN": "5.3. 园区经营应遵循下列原则："
+ },
+ "5.4.Гаалийн байгууллага болон татварын алба энэ журмын 5.2-т хамтарсан хяналтыг үр дүнгийн санхүү, төрийн хяналт болон салбарын асуудал эрхэлсэн удирдлагын төвөөс эрхэлсэн ажил.": {
+  "en": "5.4. Joint monitoring under Article 5.2 of this procedure by the customs authority and the tax administration (work carried out by the finance, state control and sector management centres).",
+  "zh-CN": "5.4. 海关与税务机关依本规程第5.2条实施联合监管（由财政、国家监察及行业主管部门开展）。"
+ },
+ "5.Агуулахын аж ахуй": {
+  "en": "5. Warehousing",
+  "zh-CN": "5. 仓储"
+ },
+ "5.“Айвуун Аргалант” ХХК /Барилгын материалын хөнгөн блок, замаск, цавуу, эмульс үйлдвэрлэлийн чиглэлээр хамтран ажиллаж байна/": {
+  "en": "5. \"Aivuun Argalant\" LLC (cooperating on lightweight building blocks, putty, adhesives and emulsion paints)",
+  "zh-CN": "5. “Aivuun Argalant”有限责任公司（在轻质建材砌块、腻子、胶粘剂及乳胶漆生产方面开展合作）"
+ },
+ "6 дугаар зүйл.Улсын Их Хурлын бүрэн эрх": {
+  "en": "Article 6. Powers of the State Great Khural",
+  "zh-CN": "第六条 国家大呼拉尔的职权"
+ },
+ "6.1.Татвар төлөгч нь гэрээнд заасан байгаа ногдуулсан татварыг гаалийн анхны бүрдэлт хийсэн дараа дараагийн гэрээнд заасан хуваарийн дагуу Засгийн газрыг хамгаалах системийг бүрэн төлнө.": {
+  "en": "6.1. After the initial customs clearance, the taxpayer shall pay the tax assessed under the contract in full, according to the schedule set in the contract.",
+  "zh-CN": "6.1. 纳税人在初次报关后，应按合同约定的计划表全额缴纳合同项下核定的税款。"
+ },
+ "6.1.Улсын Их Хурал үйлдвэрлэл, технологийн паркийн болон түүнтэй холбогдох бусад хууль тогтоомжийг батлах, тэдгээрийн биелэлтийг хянан шалгана.": {
+  "en": "6.1. The State Great Khural shall adopt legislation on industrial and technology parks and related matters, and oversee its implementation.",
+  "zh-CN": "6.1. 国家大呼拉尔通过工业技术园区及相关法律法规，并监督其执行。"
+ },
+ "6.4.Татварын өр, авлагыг өөр татвар төлөгчид шилжүүлэхгүй.": {
+  "en": "6.4. Tax debts and receivables shall not be transferred to another taxpayer.",
+  "zh-CN": "6.4. 税务债务和应收款不得转让给其他纳税人。"
+ },
+ "6.Газар тариалан, ойн аж ахуй": {
+  "en": "6. Crop farming and forestry",
+  "zh-CN": "6. 种植业与林业"
+ },
+ "6.“Эко Минерал” ХХК /Газрын хэвлийн нөхөн сэргээлт, мониторинг, үр үржүүлэг, үрийн нөөцийн сан бүрдүүлэх, дахин боловсруулах үйлдвэрлэлийн чиглэлээр хамтран ажиллаж байна/": {
+  "en": "6. \"Eco Mineral\" LLC (cooperating on land reclamation, monitoring, seed breeding, seed bank and recycling)",
+  "zh-CN": "6. “Eco Mineral”有限责任公司（在土地复垦、监测、育种、种子库建设及回收利用方面开展合作）"
+ },
+ "7 дугаар зүйл.Засгийн газрын бүрэн эрх": {
+  "en": "Article 7. Powers of the Government",
+  "zh-CN": "第七条 政府的职权"
+ },
+ "7.1.1.паркийн талаар баримтлах төрийн бодлогыг хэрэгжүүлэх, хууль тогтоомжийн биелэлтийг зохион байгуулах;": {
+  "en": "7.1.1. implement state policy on parks and organise the implementation of legislation;",
+  "zh-CN": "7.1.1. 实施国家园区政策，组织法律法规的执行；"
+ },
+ "7.1.2.паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрлийг холбогдох төрийн захиргааны төв байгууллагын саналыг үндэслэн олгох, сунгах, түдгэлзүүлэх, сэргээх, хүчингүй болгох;": {
+  "en": "7.1.2. grant, extend, suspend, restore and revoke special licences to operate parks on the proposal of the relevant central state administrative body;",
+  "zh-CN": "7.1.2. 根据有关中央国家行政机关的建议，颁发、延期、暂停、恢复和撤销园区经营特别许可；"
+ },
+ "7.1.3.энэ хуулийн 5.2.1-д заасан паркийн удирдлагыг байгуулах, дүрмийг батлах;": {
+  "en": "7.1.3. establish the park management company under Article 5.2.1 of this law and approve its charter;",
+  "zh-CN": "7.1.3. 设立本法第5.2.1条所述园区管理机构并批准其章程；"
+ },
+ "7.1.4.паркийн үйл ажиллагаанд дэмжлэг үзүүлэх, хяналт тавих асуудлаар холбогдох дүрэм, журам, заавар баталж мөрдүүлэх;": {
+  "en": "7.1.4. approve and enforce rules, procedures and instructions on supporting and monitoring park operations;",
+  "zh-CN": "7.1.4. 批准并实施有关扶持和监督园区运营的规则、程序和指南；"
+ },
+ "7.1.5.Газрын тухай хуулийн 16.1.16-д заасан зориулалтаар газрыг улсын тусгай хэрэгцээнд авах, гаргах;": {
+  "en": "7.1.5. take and release land for special state needs for the purpose set out in Article 16.1.16 of the Law on Land;",
+  "zh-CN": "7.1.5. 按《土地法》第16.1.16条规定的用途，征收和划拨国家特殊需要用地；"
+ },
+ "7.1.7.паркт үйлдвэрлэсэн бүтээгдэхүүнийг гадаад зах зээлд сурталчлах, борлуулахад дэмжлэг үзүүлэх, худалдаа, эдийн засаг, шинжлэх ухаан, техникийн хамтын ажиллагааг хөгжүүлэх;": {
+  "en": "7.1.7. support the promotion and sale of park products on foreign markets, and develop trade, economic, scientific and technical cooperation;",
+  "zh-CN": "7.1.7. 支持园区产品在国外市场的推广与销售，发展贸易、经济、科技合作；"
+ },
+ "7.1.8.хуульд заасан бусад бүрэн эрх.": {
+  "en": "7.1.8. other powers provided by law.",
+  "zh-CN": "7.1.8. 法律规定的其他职权。"
+ },
+ "7.1.Гаалийн тариф, гаалийн татварын тухай хуулийн 40 дүгээр сарын 40.1 дэх хэсэгт заасны дагуу татварын зардлыг 2 сар хүртэл сунгах, эсхүл 2 сарын бүтээмжийг хэсэгчлэн төлж болно.": {
+  "en": "7.1. Under Article 40.1 of the Law on Customs Tariffs and Customs Duties, tax may be deferred for up to 2 months, or 2 months' liability may be paid in instalments.",
+  "zh-CN": "7.1. 依《海关税则及关税法》第40.1条，税款可延期至多2个月，或分期缴纳2个月的应纳税额。"
+ },
+ "7.1.Засгийн газар паркийн талаар дараах бүрэн эрхийг хэрэгжүүлнэ:": {
+  "en": "7.1. The Government shall exercise the following powers regarding parks:",
+  "zh-CN": "7.1. 政府对园区行使下列职权："
+ },
+ "7.2.1.импортоор оруулах барааны жагсаалт, тоо хэмжээ, нэгжийн үнэ зэрэгтэй мэдээллийг бүрэн хангасан бараа нийлүүлэгчтэй хүчинтэй хүчин чадалтай;": {
+  "en": "7.2.1. a contract with a supplier of proven capacity, with full details of the list, quantity and unit price of the goods to be imported;",
+  "zh-CN": "7.2.1. 与具备相应能力的供应商签订的、完整载明进口货物清单、数量及单价的合同；"
+ },
+ "7.2.2.барааг импортоор оруулах үе шат, хугацаа, татвар хураах, эсхүл хэсэгчилсэн үйлдвэрлэлийн хувцасаар санал;": {
+  "en": "7.2.2. a proposal on the stages and timing of imports, and on tax deferral or payment in instalments;",
+  "zh-CN": "7.2.2. 关于进口阶段与期限、延期或分期缴税的建议；"
+ },
+ "7.2.3.аудитын байгууллагаар баталгаажуулсан татвар төлөгчийн өмнөх болон сүүлийн тайлант санхүүгийн тайлан;": {
+  "en": "7.2.3. the taxpayer's previous and latest audited financial statements;",
+  "zh-CN": "7.2.3. 经审计机构审定的纳税人上期及最近一期财务报表；"
+ },
+ "7.2.4.татварын өргүй татварын тухай, гаалийн байгууллагын тодорхойлолт;": {
+  "en": "7.2.4. a certificate from the tax and customs authorities that there are no tax arrears;",
+  "zh-CN": "7.2.4. 税务及海关机关出具的无欠税证明；"
+ },
+ "7.2.5.холбогдох бусад баримт бичиг.": {
+  "en": "7.2.5. other relevant documents.",
+  "zh-CN": "7.2.5. 其他相关文件。"
+ },
+ "7.3.Салбарын асуудал эрхэлсэн төрийн захиргааны төв эрх бүхий байгууллага, эсхүл эрхэлсэн төрийн захиргааны төв эрхэлсэн ажил.": {
+  "en": "7.3. Work carried out by the central state administrative body in charge of the sector, or the authorised body.",
+  "zh-CN": "7.3. 由主管行业的中央国家行政机关或其授权机构开展的工作。"
+ },
+ "7.4.Санхүү, байгууллагын асуудал эрхэлсэн төрийн захиргааны төв журмын 7.4.Санхүү эрх зүйн зохицуулалтын баримт бичиг.": {
+  "en": "7.4. The central state administrative body in charge of finance: legal and regulatory documents of the procedure.",
+  "zh-CN": "7.4. 主管财政的中央国家行政机关：本规程的法律法规文件。"
+ },
+ "7.6.Засгийн газрын шийдвэр, энэ журмын 7.5-д гэрээ байгуулах тогтоолын дагуу улсын хилээр нэвтрүүлэг.": {
+  "en": "7.6. Import across the state border under the Government decision and the contract resolution under Article 7.5 of this procedure.",
+  "zh-CN": "7.6. 依政府决定及本规程第7.5条的合同决议，经国境进口。"
+ },
+ "7.“Сайхан Улаан Оргил” ХХК /Хаягдал дугуй дахин боловсруулах чиглэлээр хамтран ажиллаж байна/": {
+  "en": "7. \"Saikhan Ulaan Orgil\" LLC (cooperating on recycling scrap tyres)",
+  "zh-CN": "7. “Saikhan Ulaan Orgil”有限责任公司（在废旧轮胎回收利用方面开展合作）"
+ },
+ "8 дугаар зүйл.Төрийн захиргааны төв байгууллагын бүрэн эрх": {
+  "en": "Article 8. Powers of the central state administrative body",
+  "zh-CN": "第八条 中央国家行政机关的职权"
+ },
+ "8.1.1.харьяалах асуудлаар паркийн тухай хууль тогтоомжийг хэрэгжүүлэх, биелэлтийг хангуулах, хяналт тавих;": {
+  "en": "8.1.1. implement and enforce park legislation within its remit, and monitor compliance;",
+  "zh-CN": "8.1.1. 在职责范围内执行园区法律法规，保障其实施并进行监督；"
+ },
+ "8.1.3.паркийн нийгэм, эдийн засагт үзүүлэх нөлөөллийг судлах, үнэлэх, дүгнэлт гаргах;": {
+  "en": "8.1.3. study and assess the park's social and economic impact, and issue conclusions;",
+  "zh-CN": "8.1.3. 研究、评估园区的社会经济影响并作出结论；"
+ },
+ "8.1.4.паркт шаардлагатай хүний нөөцийг бүрдүүлэх, бэлтгэх, давтан сургах чиглэлээр холбогдох байгууллагатай хамтран ажиллах;": {
+  "en": "8.1.4. work with relevant organisations to recruit, train and retrain the human resources parks need;",
+  "zh-CN": "8.1.4. 与有关机构合作，配备、培养和再培训园区所需人力资源；"
+ },
+ "8.1.5.паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрөл /цаашид \"тусгай зөвшөөрөл\" гэх/ олгох, сунгах, түдгэлзүүлэх, сэргээх, хүчингүй болгох талаар санал боловсруулж, Засгийн газраар шийдвэрлүүлэх;": {
+  "en": "8.1.5. prepare proposals on granting, extending, suspending, restoring and revoking the special licence to operate a park (\"special licence\") for decision by the Government;",
+  "zh-CN": "8.1.5. 拟定颁发、延期、暂停、恢复和撤销园区经营特别许可（以下简称“特别许可”）的建议，提交政府决定；"
+ },
+ "8.1.6.паркийн удирдлагатай гэрээ байгуулах, хэрэгжилтийг хангуулах, биелэлтэд хяналт тавих, дүгнэх;": {
+  "en": "8.1.6. conclude contracts with park management companies, ensure and monitor their implementation, and evaluate them;",
+  "zh-CN": "8.1.6. 与园区管理机构签订合同，保障执行、监督履行并进行评估；"
+ },
+ "8.1.7.паркийн хөгжлийн төлөвлөгөө болон нэгжийн техник, эдийн засгийн үндэслэлд дүгнэлт өгөх, зөвлөмж гаргах үүрэг бүхий орон тооны бус зөвлөл байгуулах, дүрмийг батлах;": {
+  "en": "8.1.7. establish a non-staff council to give opinions and recommendations on park development plans and tenants' feasibility studies, and approve its rules;",
+  "zh-CN": "8.1.7. 设立对园区发展规划及入驻单位可行性研究出具意见和建议的非编制委员会，并批准其章程；"
+ },
+ "8.1.9.хуульд заасан бусад бүрэн эрх.": {
+  "en": "8.1.9. other powers provided by law.",
+  "zh-CN": "8.1.9. 法律规定的其他职权。"
+ },
+ "9 дүгээр зүйл.Аймаг, нийслэлийн иргэдийн Төлөөлөгчдийн Хурлын бүрэн эрх": {
+  "en": "Article 9. Powers of the Citizens' Representative Khurals of provinces and the capital city",
+  "zh-CN": "第九条 省、首都公民代表呼拉尔的职权"
+ },
+ "9.1.1.энэ хуулийн 7.1.6-д заасан жагсаалтын дагуу паркийн нутаг дэвсгэр, байршлыг тогтоох;": {
+  "en": "9.1.1. set the park's area and location according to the list under Article 7.1.6 of this law;",
+  "zh-CN": "9.1.1. 依本法第7.1.6条所述名单确定园区范围和位置；"
+ },
+ "9.1.2.Газрын тухай хуулийн 16.1.16-д заасан зориулалтаар газрыг орон нутгийн тусгай хэрэгцээнд авах, гаргах;": {
+  "en": "9.1.2. take and release land for special local needs for the purpose set out in Article 16.1.16 of the Law on Land;",
+  "zh-CN": "9.1.2. 按《土地法》第16.1.16条规定的用途，征收和划拨地方特殊需要用地；"
+ },
+ "9.1.3.паркийн дэд бүтцийг барьж байгуулах асуудлыг үнэт цаас гаргах, төр, хувийн хэвшлийн оролцоог дэмжих болон бусад хэлбэрээр шийдвэрлэх;": {
+  "en": "9.1.3. decide how park infrastructure is built, by issuing securities, supporting public and private participation, or in other ways;",
+  "zh-CN": "9.1.3. 通过发行有价证券、支持政府与社会资本参与等方式，解决园区基础设施建设问题；"
+ },
+ "9.1.4.хуульд заасан бусад бүрэн эрх.": {
+  "en": "9.1.4. other powers provided by law.",
+  "zh-CN": "9.1.4. 法律规定的其他职权。"
+ },
+ "9.1.Аймаг, нийслэлийн иргэдийн Төлөөлөгчдийн Хурал паркийн талаар дараах бүрэн эрхийг хэрэгжүүлнэ:": {
+  "en": "9.1. The Citizens' Representative Khurals of provinces and the capital city shall exercise the following powers regarding parks:",
+  "zh-CN": "9.1. 省、首都公民代表呼拉尔对园区行使下列职权："
+ },
+ "AMATA нь үйлдвэрлэлийн талбайг дэд бүтэц, үйлчилгээ, байгаль орчны менежмент болон хот төлөвлөлттэй уялдуулдаг жишээг харуулдаг.": {
+  "en": "AMATA shows how industrial land can be planned together with infrastructure, services, environmental management and urban planning.",
+  "zh-CN": "AMATA展示了将工业用地与基础设施、服务、环境管理和城市规划统筹结合的范例。"
+ },
+ "AMATA-ийн албан ёсны вебсайт ↗": {
+  "en": "AMATA official website ↗",
+  "zh-CN": "AMATA官方网站 ↗"
+ },
+ "Chonburi ба Rayong": {
+  "en": "Chonburi and Rayong",
+  "zh-CN": "Chonburi与Rayong"
+ },
+ "Eрөнхий зохион байгуулагч Mонголын Үйлдвэр Технологийн Паркуудын Холбоо": {
+  "en": "General organiser: Mongolian Industrial Technology Parks Association",
+  "zh-CN": "总主办方：蒙古工业技术园区联合会"
+ },
+ "Facebook хуудсаар үзэх ↗": {
+  "en": "View on Facebook ↗",
+  "zh-CN": "在Facebook上查看 ↗"
+ },
+ "Google Maps дээр нээх ↗": {
+  "en": "Open in Google Maps ↗",
+  "zh-CN": "在Google地图中打开 ↗"
+ },
+ "ITP ФОРУМ-2025 БОЛЖ ӨНГӨРЛӨӨ": {
+  "en": "ITP FORUM 2025 HAS TAKEN PLACE",
+  "zh-CN": "ITP论坛2025圆满举行"
+ },
+ "MIPA / ҮЙЛДВЭРЛЭЛ • ТЕХНОЛОГИ • ХАМТЫН АЖИЛЛАГАА": {
+  "en": "MIPA / INDUSTRY • TECHNOLOGY • COOPERATION",
+  "zh-CN": "MIPA / 产业 • 技术 • 合作"
+ },
+ "Mонголын Үйлдвэрлэл Технологийн Нэгдсэн Холбооны Тэргүүн": {
+  "en": "President, Mongolian Industrial Technology Parks Association",
+  "zh-CN": "蒙古工业技术园区联合会会长"
+ },
+ "Nateuy ба Namor": {
+  "en": "Nateuy and Namor",
+  "zh-CN": "Nateuy与Namor"
+ },
+ "PDAC-2026 чуулга уулзалт": {
+  "en": "PDAC-2026 convention",
+  "zh-CN": "PDAC-2026大会"
+ },
+ "YouTube дээр үзэх ↗": {
+  "en": "Watch on YouTube ↗",
+  "zh-CN": "在YouTube上观看 ↗"
+ },
+ "«Шинэ Ховд» корпорацийн паркийн мэдээлэл, бүс нутгийн хөгжлийн төслүүд.": {
+  "en": "Park information from the «Shine Khovd» corporation and regional development projects.",
+  "zh-CN": "«Shine Khovd»公司的园区信息及区域发展项目。"
+ },
+ "·Багш, оюутны дотуур байр": {
+  "en": "·Dormitories for teachers and students",
+  "zh-CN": "·师生宿舍"
+ },
+ "·Барилгын материалын туршилт, чанарын сорилтын лаборатори, эрдэм шинжилгээ, зохион бүтээх болон инновацийн төвийн цогцолбор г.м": {
+  "en": "·Complex with a building materials testing and quality laboratory, research, design and innovation centre, etc.",
+  "zh-CN": "·建材检测与质量试验室、科研、设计及创新中心综合体等"
+ },
+ "·Бетон зуурмаг": {
+  "en": "·Ready-mixed concrete",
+  "zh-CN": "·预拌混凝土"
+ },
+ "·Бүх төрлийн шил": {
+  "en": "·All kinds of glass",
+  "zh-CN": "·各类玻璃"
+ },
+ "·Ган болон нийлэг мяндсан туйван": {
+  "en": "·Steel and synthetic-fibre reinforced rope",
+  "zh-CN": "·钢丝及合成纤维绳索"
+ },
+ "·Ган туйвангийн үйлдвэр": {
+  "en": "·Steel rope factory",
+  "zh-CN": "·钢丝绳厂"
+ },
+ "·Давтмал ган бөмбөлөг, цильпебс": {
+  "en": "·Forged steel balls and cylpebs",
+  "zh-CN": "·锻造钢球及钢锻"
+ },
+ "·Дулаан тусгаарлах хийц, эдлэл": {
+  "en": "·Thermal insulation structures and products",
+  "zh-CN": "·保温结构及制品"
+ },
+ "·Дулааны станц": {
+  "en": "·Heating plant",
+  "zh-CN": "·热电站"
+ },
+ "·Инженерийн байгууламжийн төмөр бетон эдлэл": {
+  "en": "·Reinforced concrete products for engineering structures",
+  "zh-CN": "·工程构筑物用钢筋混凝土制品"
+ },
+ "·Инженерийн байгууламжийн төмөр бетон эдлэлийн үйлдвэр г.м": {
+  "en": "·Factory for reinforced concrete products for engineering structures, etc.",
+  "zh-CN": "·工程构筑物钢筋混凝土制品厂等"
+ },
+ "·Керамзит, керамзит бетон эдлэл": {
+  "en": "·Expanded clay and expanded-clay concrete products",
+  "zh-CN": "·陶粒及陶粒混凝土制品"
+ },
+ "·Керамик эдлэл": {
+  "en": "·Ceramic products",
+  "zh-CN": "·陶瓷制品"
+ },
+ "·Ландшафт, архитектурын бетон эдлэл": {
+  "en": "·Landscape and architectural concrete products",
+  "zh-CN": "·景观及建筑混凝土制品"
+ },
+ "·Логистик г.м": {
+  "en": "·Logistics, etc.",
+  "zh-CN": "·物流等"
+ },
+ "·Магнийн хавтан": {
+  "en": "·Magnesium boards",
+  "zh-CN": "·镁板"
+ },
+ "·Металл хийц, эдлэлийн үйлдвэр": {
+  "en": "·Metal structures and products factory",
+  "zh-CN": "·金属结构及制品厂"
+ },
+ "·Оффис": {
+  "en": "·Offices",
+  "zh-CN": "·办公楼"
+ },
+ "·Судалгаа шинжилгээ инновацийн төв": {
+  "en": "·Research and innovation centre",
+  "zh-CN": "·科研创新中心"
+ },
+ "·Сэндвич хавтанг, төмөр хийц эдлэл": {
+  "en": "·Sandwich panels, steel structures and products",
+  "zh-CN": "·夹芯板、钢结构及制品"
+ },
+ "·Угсармал бетон хийц эдлэл": {
+  "en": "·Precast concrete structures and products",
+  "zh-CN": "·预制混凝土构件及制品"
+ },
+ "·Ус дамжуулах, цэвэрлэх байгууламж": {
+  "en": "·Water supply and treatment facilities",
+  "zh-CN": "·输水及净水设施"
+ },
+ "·Хиймэл болон байгалийн чулуун хавтан": {
+  "en": "·Artificial and natural stone slabs",
+  "zh-CN": "·人造及天然石板"
+ },
+ "·Хими, будгийн материал": {
+  "en": "·Chemicals and paint materials",
+  "zh-CN": "·化工及涂料"
+ },
+ "·Хог хаягдал боловсруулалт": {
+  "en": "·Waste processing",
+  "zh-CN": "·废弃物处理"
+ },
+ "·Хог хаягдал дахин боловсруулах үйлдвэр": {
+  "en": "·Waste recycling plant",
+  "zh-CN": "·废弃物回收利用厂"
+ },
+ "·Холбоо, мэдээллийн технологийн сүлжээ": {
+  "en": "·Communications and IT network",
+  "zh-CN": "·通信及信息技术网络"
+ },
+ "·Хонины ноосон дулаалгын материалын үйлдвэр": {
+  "en": "·Sheep wool insulation materials factory",
+  "zh-CN": "·羊毛保温材料厂"
+ },
+ "·Хуванцар хаалга, цонхны үйлдвэр": {
+  "en": "·Plastic doors and windows factory",
+  "zh-CN": "·塑料门窗厂"
+ },
+ "·Худалдаа үйлчилгээ, зочид буудал, бизнесийн цогцолбор": {
+  "en": "·Trade and services, hotel and business complex",
+  "zh-CN": "·商业服务、酒店及商务综合体"
+ },
+ "·Цахилгаан станц": {
+  "en": "·Power plant",
+  "zh-CN": "·发电站"
+ },
+ "·Цэвэр бохир усны полимер хоолойн үйлдвэр г.м": {
+  "en": "·Polymer pipes for water supply and sewerage factory, etc.",
+  "zh-CN": "·给排水聚合物管道厂等"
+ },
+ "·Өнгөлгөөний тоосго": {
+  "en": "·Facing bricks",
+  "zh-CN": "·饰面砖"
+ },
+ "АЖ ҮЙЛДВЭРЖИЛТИЙН БОДЛОГЫН БАЙНГЫН ХОРООНЫ ГИШҮҮД АЖ ҮЙЛДВЭР, ЭРДЭС БАЯЛГИЙН ЯАМАНД АЖИЛЛАВ": {
+  "en": "MEMBERS OF THE STANDING COMMITTEE ON INDUSTRIALISATION POLICY WORKED AT THE MINISTRY OF INDUSTRY AND MINERAL RESOURCES",
+  "zh-CN": "工业化政策常设委员会成员赴工业与矿产资源部开展工作"
+ },
+ "АЖ ҮЙЛДВЭРЖИЛТИЙН БОДЛОГЫН БАЙНГЫН ХОРООНЫ ГИШҮҮД ХХААХҮЯ-НД АЖИЛЛАЖ БАЙНА": {
+  "en": "MEMBERS OF THE STANDING COMMITTEE ON INDUSTRIALISATION POLICY ARE WORKING AT THE MINISTRY OF FOOD, AGRICULTURE AND LIGHT INDUSTRY",
+  "zh-CN": "工业化政策常设委员会成员在食品、农牧业与轻工业部开展工作"
+ },
+ "АЛБАН ЁСНЫ ЭХ СУРВАЛЖ": {
+  "en": "OFFICIAL SOURCES",
+  "zh-CN": "官方来源"
+ },
+ "АРГА ХЭМЖЭЭ / ITP ФОРУМ 2025": {
+  "en": "EVENT / ITP FORUM 2025",
+  "zh-CN": "活动 / ITP论坛2025"
+ },
+ "Авилгын эсрэг ХХААХҮЯ": {
+  "en": "Ministry of Food, Agriculture and Light Industry against corruption",
+  "zh-CN": "食品、农牧业与轻工业部反腐倡廉"
+ },
+ "Адуунчулуун ҮТП": {
+  "en": "Aduunchuluun ITP",
+  "zh-CN": "Aduunchuluun工业技术园区"
+ },
+ "Аж үйлдвэр, ложистик, дэд бүтцийг уялдуулсан үйлдвэрлэлийн хотууд.": {
+  "en": "Industrial cities that bring together industry, logistics and infrastructure.",
+  "zh-CN": "融合产业、物流与基础设施的工业城市。"
+ },
+ "Аж үйлдвэр, эрдэс баялаг": {
+  "en": "Industry and mineral resources",
+  "zh-CN": "工业与矿产资源"
+ },
+ "Аж үйлдвэр, эрдэс баялгийн яам": {
+  "en": "Ministry of Industry and Mineral Resources",
+  "zh-CN": "工业与矿产资源部"
+ },
+ "Аж үйлдвэр, эрдэс баялгийн яам АЖ ҮЙЛДВЭРЖИЛТИЙН БОДЛОГЫН БАЙНГЫН ХОРООНЫ ГИШҮҮД АЖ ҮЙЛДВЭР, ЭРДЭС БАЯЛГИЙН ЯАМАНД АЖИЛЛАВ": {
+  "en": "Ministry of Industry and Mineral Resources: MEMBERS OF THE STANDING COMMITTEE ON INDUSTRIALISATION POLICY WORKED AT THE MINISTRY OF INDUSTRY AND MINERAL RESOURCES",
+  "zh-CN": "工业与矿产资源部：工业化政策常设委员会成员赴工业与矿产资源部开展工作"
+ },
+ "Аж үйлдвэр, эрдэс баялгийн яаманд зөвлөх үйлчилгээ үзүүллээ.": {
+  "en": "Advisory services provided to the Ministry of Industry and Mineral Resources.",
+  "zh-CN": "为工业与矿产资源部提供咨询服务。"
+ },
+ "Аж үйлдвэржилтийн бодлогын байнгын хорооны дарга": {
+  "en": "Chair of the Standing Committee on Industrialisation Policy",
+  "zh-CN": "工业化政策常设委员会主席"
+ },
+ "Аж үйлдвэрийн парк болон холбогдох бүс нутгийн хөгжлийн санаачлагыг дэмжих Монгол Улсын мэдлэгийн платформийг хөгжүүлнэ.": {
+  "en": "We will build Mongolia's knowledge platform supporting industrial parks and related regional development initiatives.",
+  "zh-CN": "建设支持工业园区及相关区域发展倡议的蒙古国知识平台。"
+ },
+ "Аж үйлдвэрийн паркийн хөгжлийн форум": {
+  "en": "Industrial Park Development Forum",
+  "zh-CN": "工业园区发展论坛"
+ },
+ "Аж үйлдвэрийн паркууд, локализаци, аж үйлдвэрийн зураг төсөл, барилгын чиглэлээрх мэргэжлийн шинэ, сонирхолтой материалуудыг бид үргэлж хүлээн авахад нээлттэй.": {
+  "en": "We are always open to new and interesting professional material on industrial parks, localisation, industrial design and construction.",
+  "zh-CN": "我们始终欢迎有关工业园区、本地化、工业设计及建设领域的新颖专业资料。"
+ },
+ "Аж үйлдвэрийн паркуудын салбарын мэдээ – тусгай эдийн засгийн бүс (СЭЗ), аж үйлдвэрийн паркууд, үйлдвэрлэлийн локализацийн талаарх хэвлэл мэдээллийн тойм;": {
+  "en": "Industrial park sector news: a media review on special economic zones (SEZs), industrial parks and localisation of production;",
+  "zh-CN": "工业园区行业资讯：关于经济特区、工业园区及生产本地化的媒体综述；"
+ },
+ "Аж үйлдвэрийн стратеги төлөвлөлт": {
+  "en": "Industrial strategic planning",
+  "zh-CN": "产业战略规划"
+ },
+ "Ажлын байр, сургалт, ханган нийлүүлэлт, хот төлөвлөлтийг хамтад нь хөгжүүлэх.": {
+  "en": "Developing jobs, training, supply chains and urban planning together.",
+  "zh-CN": "统筹发展就业、培训、供应链与城市规划。"
+ },
+ "Албан ёсны YouTube сувгийн нийтлэгдсэн бичлэгүүд автоматаар шинэчлэгдэнэ. Тоглуулагчийн жагсаалтаас бусад видеог сонгоно.": {
+  "en": "Videos published on the official YouTube channels update automatically. Choose other videos from the playlist.",
+  "zh-CN": "官方YouTube频道发布的视频自动更新。可从播放列表中选择其他视频。"
+ },
+ "Албан ёсны вебсайт ↗": {
+  "en": "Official website ↗",
+  "zh-CN": "官方网站 ↗"
+ },
+ "Албан ёсны сувгийн архив": {
+  "en": "Official channel archive",
+  "zh-CN": "官方频道存档"
+ },
+ "Албан ёсны сувгийн видео": {
+  "en": "Official channel video",
+  "zh-CN": "官方频道视频"
+ },
+ "Албан ёсны эхийг үзэх ↗": {
+  "en": "View the official text ↗",
+  "zh-CN": "查看官方原文 ↗"
+ },
+ "Алсын хараа": {
+  "en": "Vision",
+  "zh-CN": "愿景"
+ },
+ "Алтанширээт ҮТП": {
+  "en": "Altanshiree ITP",
+  "zh-CN": "Altanshiree工业技术园区"
+ },
+ "Амжилтад хүрсэн аж үйлдвэрийн паркуудын жишээ судалгаа": {
+  "en": "Case studies of successful industrial parks",
+  "zh-CN": "成功工业园区案例研究"
+ },
+ "Арга хэмжээ": {
+  "en": "Events",
+  "zh-CN": "活动"
+ },
+ "Арга хэмжээ болон аналитик төсөлд үнэ төлбөргүй оролцох боломж": {
+  "en": "Free participation in events and analytical projects",
+  "zh-CN": "免费参加活动及分析项目"
+ },
+ "Б.Бямбацэцэг": {
+  "en": "B. Byambatsetseg",
+  "zh-CN": "B. Byambatsetseg"
+ },
+ "Б.Уянга": {
+  "en": "B. Uyanga",
+  "zh-CN": "B. Uyanga"
+ },
+ "БАГАХАНГАЙ ҮТП ОНӨТҮГ": {
+  "en": "BAGAKHANGAI ITP (MUNICIPAL STATE-OWNED ENTERPRISE)",
+  "zh-CN": "BAGAKHANGAI工业技术园区（市属国有企业）"
+ },
+ "БАЙРШИЛ": {
+  "en": "LOCATION",
+  "zh-CN": "位置"
+ },
+ "БАЙРШЛЫН ЗУРАГЛАЛ": {
+  "en": "LOCATION MAP",
+  "zh-CN": "布局图"
+ },
+ "БАЙРШЛЫН СҮЛЖЭЭ": {
+  "en": "LOCATION NETWORK",
+  "zh-CN": "布局网络"
+ },
+ "БИДНИЙ ЧИГ БАРИМЖАА": {
+  "en": "OUR DIRECTION",
+  "zh-CN": "我们的方向"
+ },
+ "БОДЛОГЫН ҮНДЭС": {
+  "en": "POLICY BASIS",
+  "zh-CN": "政策依据"
+ },
+ "БУСАД ЗҮЙЛ": {
+  "en": "MISCELLANEOUS",
+  "zh-CN": "其他"
+ },
+ "Багануур ҮТП": {
+  "en": "Baganuur ITP",
+  "zh-CN": "Baganuur工业技术园区"
+ },
+ "Багануур ҮТП-ийн өнөөгийн нөхцөл байдал, тулгамдаж буй асуудлууд": {
+  "en": "Current situation and challenges of Baganuur ITP",
+  "zh-CN": "Baganuur工业技术园区现状与面临的问题"
+ },
+ "Багануурын хүрэн нүүрсний ордод түшиглэсэн нүүрс-химийн үйлдвэрлэлийн төсөл.": {
+  "en": "A coal-chemical production project based on the Baganuur brown coal deposit.",
+  "zh-CN": "依托Baganuur褐煤矿床的煤化工生产项目。"
+ },
+ "Багахангай ҮТП": {
+  "en": "Bagakhangai ITP",
+  "zh-CN": "Bagakhangai工业技术园区"
+ },
+ "Багахангайн ҮТП-ийн тулгамдсан асуудлууд": {
+  "en": "Pressing issues of Bagakhangai ITP",
+  "zh-CN": "Bagakhangai工业技术园区的紧迫问题"
+ },
+ "Багахангайн Үйлдвэрлэл, технологийн парк нь НИТХТэргүүлэгчдийн 2019.09.11-ны өдрийн 146 дугаар тогтоолоор байгуулагдсан.": {
+  "en": "The Bagakhangai Industrial and Technology Park was established by Resolution No. 146 of the Presidium of the Ulaanbaatar City Council of 11 September 2019.",
+  "zh-CN": "Bagakhangai工业技术园区依据乌兰巴托市议会主席团2019年9月11日第146号决议设立。"
+ },
+ "Байгаль орчин, уур амьсгалын өөрчлөлтийн яам": {
+  "en": "Ministry of Environment and Climate Change",
+  "zh-CN": "环境与气候变化部"
+ },
+ "Байгууллагуудын бусад мэдээ": {
+  "en": "Other news from organisations",
+  "zh-CN": "其他机构新闻"
+ },
+ "Байгууллагын нэр": {
+  "en": "Organisation name",
+  "zh-CN": "机构名称"
+ },
+ "Байгууллагын шинэ видеонууд": {
+  "en": "New videos from organisations",
+  "zh-CN": "机构最新视频"
+ },
+ "Байршил": {
+  "en": "Location",
+  "zh-CN": "位置"
+ },
+ "Байршлуудыг үзэх ↗": {
+  "en": "View locations ↗",
+  "zh-CN": "查看布局 ↗"
+ },
+ "Байршлыг үзэх ↗": {
+  "en": "View location ↗",
+  "zh-CN": "查看位置 ↗"
+ },
+ "Байршлын зураглал нь бүсчилсэн хөгжлийн бодлогын баримт бичгийг боловсруулах ажил, 2024.01.29-ний салбар хэлэлцүүлгийн санал болон холбогдох суурь судалгаанд тулгуурласан болно.": {
+  "en": "The location map is based on the work on the regional development policy document, proposals from the sector discussion of 29 January 2024 and related baseline studies.",
+  "zh-CN": "布局图依据区域发展政策文件编制工作、2024年1月29日行业研讨会意见及相关基础研究。"
+ },
+ "Барилгын материал, ногоон технологи, инженерийн дэд бүтцэд түшиглэсэн үйлдвэрлэлийн паркийн хөгжлийг хэрэгжүүлж байна.": {
+  "en": "Developing an industrial park based on building materials, green technology and engineering infrastructure.",
+  "zh-CN": "正在推进以建材、绿色技术和工程基础设施为依托的工业园区建设。"
+ },
+ "Барилгын материалын үйлдвэрлэлийн судалгаа": {
+  "en": "Study on building materials production",
+  "zh-CN": "建材生产研究"
+ },
+ "Баянхонгор": {
+  "en": "Bayankhongor",
+  "zh-CN": "Bayankhongor"
+ },
+ "Бид юу хийдэг вэ?": {
+  "en": "What do we do?",
+  "zh-CN": "我们做什么？"
+ },
+ "Бидний тухай": {
+  "en": "About us",
+  "zh-CN": "关于我们"
+ },
+ "Бидний чиглэл": {
+  "en": "Our focus",
+  "zh-CN": "我们的方向"
+ },
+ "Бидний үнэт зүйлс": {
+  "en": "Our values",
+  "zh-CN": "我们的价值观"
+ },
+ "Бидэнтэй холбогдох": {
+  "en": "Contact us",
+  "zh-CN": "联系我们"
+ },
+ "Бизнес аялал болон боловсролын төсөлд хөнгөлөлттэй оролцох боломж": {
+  "en": "Discounted participation in business trips and education projects",
+  "zh-CN": "以优惠条件参加商务考察及教育项目"
+ },
+ "Бодлогын болон салбарын уялдаа, хамтын ажиллагааны хэлбэрүүд": {
+  "en": "Policy and sector alignment, forms of cooperation",
+  "zh-CN": "政策与行业协调、合作形式"
+ },
+ "Бодлогын зөвлөх үйлчилгээ": {
+  "en": "Policy advisory services",
+  "zh-CN": "政策咨询服务"
+ },
+ "Бодлогын судалгаанаас төслийн төлөвлөлт хүртэл": {
+  "en": "From policy research to project planning",
+  "zh-CN": "从政策研究到项目规划"
+ },
+ "Бодлогын төлөөлөл": {
+  "en": "Policy representation",
+  "zh-CN": "政策代言"
+ },
+ "Бор-Өндөр ҮТП": {
+  "en": "Bor-Undur ITP",
+  "zh-CN": "Bor-Undur工业技术园区"
+ },
+ "Булган аймаг": {
+  "en": "Bulgan province",
+  "zh-CN": "Bulgan省"
+ },
+ "Бусад мэдээг үзэх ↓": {
+  "en": "Show more news ↓",
+  "zh-CN": "查看更多新闻 ↓"
+ },
+ "Бэлэн дэд бүтэц": {
+  "en": "Ready infrastructure",
+  "zh-CN": "现成基础设施"
+ },
+ "Бүртгэл": {
+  "en": "Registration",
+  "zh-CN": "注册"
+ },
+ "Бүртгүүлэх": {
+  "en": "Register",
+  "zh-CN": "报名"
+ },
+ "Бүс нутгийн стратеги төлөвлөлт": {
+  "en": "Regional strategic planning",
+  "zh-CN": "区域战略规划"
+ },
+ "Бүс нутгийн холболт, аж үйлдвэрийн суурь дэд бүтцийн жишээ.": {
+  "en": "An example of regional connectivity and basic industrial infrastructure.",
+  "zh-CN": "区域互联及工业基础设施的范例。"
+ },
+ "Бүс нутгийн үйлдвэрлэлийн төвүүд болон хөрөнгө оруулалтын орчин.": {
+  "en": "Regional industrial hubs and an investment environment.",
+  "zh-CN": "区域产业中心及投资环境。"
+ },
+ "Бүсийн хөгжил, хамтын ажиллагааны шинэ шатанд гарч байна.": {
+  "en": "Regional development and cooperation are entering a new stage.",
+  "zh-CN": "区域发展与合作迈入新阶段。"
+ },
+ "Бүсчилсэн хөгжил, стратеги төлөвлөлт": {
+  "en": "Regional development and strategic planning",
+  "zh-CN": "区域发展与战略规划"
+ },
+ "Бүсчилсэн хөгжлийн үзэл баримтлал": {
+  "en": "Regional development concept",
+  "zh-CN": "区域发展理念"
+ },
+ "Бүх ${HEAVY_PARKS.parks.length} паркийг үзэх →": {
+  "en": "View all ${HEAVY_PARKS.parks.length} parks →",
+  "zh-CN": "查看全部${HEAVY_PARKS.parks.length}个园区 →"
+ },
+ "Бөхмөрөн ҮТП": {
+  "en": "Bukhmurun ITP",
+  "zh-CN": "Bukhmurun工业技术园区"
+ },
+ "ВЬЕТНАМ": {
+  "en": "VIETNAM",
+  "zh-CN": "越南"
+ },
+ "Г.ЗАНДАНШАТАР": {
+  "en": "G. ZANDANSHATAR",
+  "zh-CN": "G. ZANDANSHATAR"
+ },
+ "ГИШҮҮНИЙ СҮЛЖЭЭ": {
+  "en": "MEMBER NETWORK",
+  "zh-CN": "会员网络"
+ },
+ "ГУРАВДУГААР БҮЛЭГ": {
+  "en": "CHAPTER THREE",
+  "zh-CN": "第三章"
+ },
+ "Гадаад түншүүд": {
+  "en": "Foreign partners",
+  "zh-CN": "国外合作伙伴"
+ },
+ "Гадаад хамтын ажиллагааны түнш байгууллагууд": {
+  "en": "International partner organisations",
+  "zh-CN": "国际合作伙伴机构"
+ },
+ "Гадаад хамтын ажиллагааны түншүүдтэй танилцах →": {
+  "en": "Meet our international partners →",
+  "zh-CN": "了解国际合作伙伴 →"
+ },
+ "Гадны туршлага": {
+  "en": "International experience",
+  "zh-CN": "国外经验"
+ },
+ "Газар тариалангийн бодлогын хэрэгжилтийг зохицуулах газрын дарга Д.Есөн-Эрдэнэ “Газар тариалан-Атрын IV” аян танилцуулга,": {
+  "en": "D. Yesun-Erdene, head of the Crop Farming Policy Implementation Department, presented the \"Crop Farming – Atar IV\" campaign,",
+  "zh-CN": "种植业政策执行协调局局长D. Yesun-Erdene介绍了“种植业——Atar IV”运动，"
+ },
+ "Газрын менежмент, дэд бүтэц, үйлчилгээний нэгдсэн удирдлага.": {
+  "en": "Integrated management of land, infrastructure and services.",
+  "zh-CN": "土地、基础设施及服务的一体化管理。"
+ },
+ "Ган хийц, хүнд үйлдвэрлэлийн бүс": {
+  "en": "Steel structures and heavy industry zone",
+  "zh-CN": "钢结构及重工业区"
+ },
+ "Гишүүдийн үйлчилгээ": {
+  "en": "Member services",
+  "zh-CN": "会员服务"
+ },
+ "Гишүүнчлэл": {
+  "en": "Membership",
+  "zh-CN": "会员"
+ },
+ "Говьсүмбэр": {
+  "en": "Govisumber",
+  "zh-CN": "Govisumber"
+ },
+ "Гоймон, жигнэмэг, хүнсний үйлдвэрлэлийн шугам": {
+  "en": "Noodle, biscuit and food production lines",
+  "zh-CN": "面条、饼干及食品生产线"
+ },
+ "Гурав. Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх хүсэлт": {
+  "en": "Three. Request to defer tax payment or pay in instalments",
+  "zh-CN": "三、延期或分期缴税申请"
+ },
+ "Гурвантэс ҮТП": {
+  "en": "Gurvantes ITP",
+  "zh-CN": "Gurvantes工业技术园区"
+ },
+ "Гэрэлт говь ҮТП": {
+  "en": "Gerelt Govi ITP",
+  "zh-CN": "Gerelt Govi工业技术园区"
+ },
+ "ДОТООДЫН ХАМТЫН АЖИЛЛАГАА": {
+  "en": "DOMESTIC COOPERATION",
+  "zh-CN": "国内合作"
+ },
+ "Дархан ҮТП": {
+  "en": "Darkhan ITP",
+  "zh-CN": "Darkhan工业技术园区"
+ },
+ "Дархан-Уул · Дархан, Хонгор": {
+  "en": "Darkhan-Uul · Darkhan, Khongor",
+  "zh-CN": "Darkhan-Uul · Darkhan、Khongor"
+ },
+ "Долоо.": {
+  "en": "Seven.",
+  "zh-CN": "七、"
+ },
+ "Дорноговь": {
+  "en": "Dornogovi",
+  "zh-CN": "Dornogovi"
+ },
+ "Дорноговь аймаг": {
+  "en": "Dornogovi province",
+  "zh-CN": "Dornogovi省"
+ },
+ "Дорнод": {
+  "en": "Dornod",
+  "zh-CN": "Dornod"
+ },
+ "Дорнын баялаг ҮТП": {
+  "en": "Dornyn Bayalag ITP",
+  "zh-CN": "Dornyn Bayalag工业技术园区"
+ },
+ "Дотоод хамтын ажиллагааны байгууллагууд": {
+  "en": "Domestic partner organisations",
+  "zh-CN": "国内合作机构"
+ },
+ "Дотоодын хамтын ажиллагаа": {
+  "en": "Domestic cooperation",
+  "zh-CN": "国内合作"
+ },
+ "Дэд бүтцийн хувьд дараах ажлуудыг гүйцэтгэнэ. Үүнд:": {
+  "en": "The following infrastructure works will be carried out:",
+  "zh-CN": "将开展下列基础设施工程："
+ },
+ "Дэд бүтцийн шаардлага ба хөгжил.": {
+  "en": "Infrastructure requirements and development.",
+  "zh-CN": "基础设施要求与发展。"
+ },
+ "Дэд бүтэц ба бизнесийн орчин": {
+  "en": "Infrastructure and business environment",
+  "zh-CN": "基础设施与营商环境"
+ },
+ "Дэлгэрэнгүй": {
+  "en": "More",
+  "zh-CN": "详情"
+ },
+ "Дэлгэрэнгүй мэдээллийг шинэчилж байна.": {
+  "en": "Details are being updated.",
+  "zh-CN": "详细信息正在更新。"
+ },
+ "Дэлгэрэнгүй мэдээлэл үзэх  →": {
+  "en": "Read more  →",
+  "zh-CN": "查看详情  →"
+ },
+ "Дэлгэрэнгүй үзэх →": {
+  "en": "Read more →",
+  "zh-CN": "查看详情 →"
+ },
+ "Дэлгэрэнгүй →": {
+  "en": "More →",
+  "zh-CN": "详情 →"
+ },
+ "ДӨРӨВДҮГЭЭР БҮЛЭГ": {
+  "en": "CHAPTER FOUR",
+  "zh-CN": "第四章"
+ },
+ "Дөрөв. Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх,": {
+  "en": "Four. Deferring tax payment and payment in instalments,",
+  "zh-CN": "四、延期缴税及分期缴税，"
+ },
+ "ЖУРАМ БАТЛАХ ТУХАЙ (Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх)": {
+  "en": "ON APPROVAL OF THE PROCEDURE (deferral of tax payment, payment in instalments, tax exemption)",
+  "zh-CN": "关于批准规程（延期缴税、分期缴税、免税）"
+ },
+ "Жижиг дунд үйлдвэрлэлийн бүс": {
+  "en": "Small and medium enterprise zone",
+  "zh-CN": "中小企业区"
+ },
+ "Жижиг, дунд үйлдвэрийн газрын дарга Я.Эрдэнэсайхан Жижиг, дунд үйлдвэрийн салбарт хэрэгжүүлэх арга хэмжээ-“Шинэ хоршоо” хөдөлгөөн танилцуулга,": {
+  "en": "Ya. Erdenesaikhan, head of the Small and Medium Enterprise Department, presented the measures for the SME sector – the \"New Cooperative\" movement,",
+  "zh-CN": "中小企业局局长Ya. Erdenesaikhan介绍了中小企业领域的举措——“新合作社”运动，"
+ },
+ "Жонш баяжуулах, боловсруулах болон химийн үйлдвэрлэлийн чиглэл.": {
+  "en": "Fluorspar beneficiation and processing, and chemical production.",
+  "zh-CN": "萤石选矿、加工及化工生产方向。"
+ },
+ "ЗУРГАДУГААР БҮЛЭГ": {
+  "en": "CHAPTER SIX",
+  "zh-CN": "第六章"
+ },
+ "Завхан аймаг": {
+  "en": "Zavkhan province",
+  "zh-CN": "Zavkhan省"
+ },
+ "Засгийн газрын Хэрэг эрхлэх газар": {
+  "en": "Cabinet Secretariat of the Government",
+  "zh-CN": "政府办公厅"
+ },
+ "Засгийн газрын албан ёсны мэдээ ↗": {
+  "en": "Official government news ↗",
+  "zh-CN": "政府官方新闻 ↗"
+ },
+ "Зах зээлийн стратеги": {
+  "en": "Market strategy",
+  "zh-CN": "市场战略"
+ },
+ "Захиргаа, олон нийтийн бүс": {
+  "en": "Administrative and public zone",
+  "zh-CN": "行政及公共区"
+ },
+ "Зургаа. Татвар төлөх": {
+  "en": "Six. Paying the tax",
+  "zh-CN": "六、缴纳税款"
+ },
+ "Зөвлөгөө манай оффист биечлэн эсвэл цахим шуудангаар авах боломжтой.": {
+  "en": "Advice is available in person at our office or by email.",
+  "zh-CN": "可在我们办公室当面或通过电子邮件获得咨询。"
+ },
+ "Зөвлөх үйлчилгээ": {
+  "en": "Advisory services",
+  "zh-CN": "咨询服务"
+ },
+ "Зөвлөх үйлчилгээ, инженерийн судалгаа, зураг төсөл, барилга угсралт болон тэргүүлэгч түнш байгууллагуудын бусад мэргэжлийн үйлчилгээ": {
+  "en": "Consulting, engineering surveys, design, construction and other professional services from leading partner organisations",
+  "zh-CN": "由领先合作机构提供的咨询、工程勘察、设计、施工及其他专业服务"
+ },
+ "Ийм үйл ажиллагааг зөвхөн оролцогчдын хөрөнгөөр санхүүжүүлж, гишүүдийн татварын орлогоос зарцуулдаггүй. Гэхдээ Холбооны гишүүд үргэлж хөнгөлөлт эдэлж, арга хэмжээнд нэн тэргүүнд оролцох эрхтэй байдаг.": {
+  "en": "Such activities are funded solely by the participants, not from members' fees. Association members always get discounts and priority places at events.",
+  "zh-CN": "此类活动完全由参与者出资，不动用会员会费。但联合会会员始终享受优惠并优先参加活动。"
+ },
+ "Илтгэгчид": {
+  "en": "Speakers",
+  "zh-CN": "演讲嘉宾"
+ },
+ "Инженеринг, үйлдвэрлэлийн дэд бүтэц": {
+  "en": "Engineering and industrial infrastructure",
+  "zh-CN": "工程及工业基础设施"
+ },
+ "Их Ундрах Талст ХХК": {
+  "en": "Ikh Undrakh Talst LLC",
+  "zh-CN": "Ikh Undrakh Talst有限责任公司"
+ },
+ "Кальцийн карбонат, барилгын материалын үйлдвэрлэлийн чиглэл.": {
+  "en": "Calcium carbonate and building materials production.",
+  "zh-CN": "碳酸钙及建材生产方向。"
+ },
+ "Кокс-хими, эрчим хүчний үйлдвэрлэлийн чиглэл.": {
+  "en": "Coke chemistry and energy production.",
+  "zh-CN": "焦化及能源生产方向。"
+ },
+ "Компаниуд": {
+  "en": "Companies",
+  "zh-CN": "企业"
+ },
+ "Корпорацийн вебсайт ↗": {
+  "en": "Corporate website ↗",
+  "zh-CN": "公司网站 ↗"
+ },
+ "ЛАОС": {
+  "en": "LAOS",
+  "zh-CN": "老挝"
+ },
+ "Логистик, инженерийн байгууламжийн бүс": {
+  "en": "Logistics and engineering facilities zone",
+  "zh-CN": "物流及工程设施区"
+ },
+ "МОНГОЛ УЛСЫН ИХ ХУРЛЫН ДАРГА": {
+  "en": "CHAIRMAN OF THE STATE GREAT KHURAL OF MONGOLIA",
+  "zh-CN": "蒙古国国家大呼拉尔主席"
+ },
+ "МОНГОЛ УЛСЫН ХУУЛЬ": {
+  "en": "LAW OF MONGOLIA",
+  "zh-CN": "蒙古国法律"
+ },
+ "МОНГОЛД ХЭРЭГЖҮҮЛЭХ САНАА": {
+  "en": "IDEAS FOR MONGOLIA",
+  "zh-CN": "可供蒙古借鉴的做法"
+ },
+ "МОНГОЛЫН ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРКУУДЫН НЭГДСЭН ХОЛБОО БОЛОН “МОНГОЛЫН ЛОГИСТИКИЙН ХОЛБОО” НҮТББ ХАМТРАН АЖИЛЛАХ САНАМЖ БИЧИГ БАЙГУУЛЛАА": {
+  "en": "THE MONGOLIAN INDUSTRIAL TECHNOLOGY PARKS ASSOCIATION AND THE \"MONGOLIAN LOGISTICS ASSOCIATION\" NGO SIGNED A MEMORANDUM OF COOPERATION",
+  "zh-CN": "蒙古工业技术园区联合会与“蒙古物流协会”非政府组织签署合作备忘录"
+ },
+ "МОНГОЛЫН ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРКУУДЫН НЭГДСЭН ХОЛБОО БОЛОН “МОНГОЛЫН ЛОГИСТИКИЙН ХОЛБОО” ХАМТРАН АЖИЛЛАХ САНАМЖ БИЧИГ БАЙГУУЛЛАА": {
+  "en": "THE MONGOLIAN INDUSTRIAL TECHNOLOGY PARKS ASSOCIATION AND THE \"MONGOLIAN LOGISTICS ASSOCIATION\" SIGNED A MEMORANDUM OF COOPERATION",
+  "zh-CN": "蒙古工业技术园区联合会与“蒙古物流协会”签署合作备忘录"
+ },
+ "МЬЯНМАР": {
+  "en": "MYANMAR",
+  "zh-CN": "缅甸"
+ },
+ "Мал аж ахуйн бодлогын хэрэгжилтийг зохицуулах газрын дарга Ц.Мөнхнасан “Мал аж ахуйн салбарт хэрэгжүүлэх арга хэмжээ” танилцуулга,": {
+  "en": "Ts. Munkhnasan, head of the Livestock Policy Implementation Department, presented \"Measures for the livestock sector\",",
+  "zh-CN": "畜牧业政策执行协调局局长Ts. Munkhnasan介绍了“畜牧业领域举措”，"
+ },
+ "Мал нядалгаа, мах боловсруулах тоног төхөөрөмж": {
+  "en": "Livestock slaughtering and meat processing equipment",
+  "zh-CN": "牲畜屠宰及肉类加工设备"
+ },
+ "Мал эмнэлгийн ерөнхий газрын дарга А.Нарантуяа Мал эмнэлгийн албаны өнөөгийн байдал, цаашдын зорилтоо танилцууллаа.": {
+  "en": "A. Narantuya, head of the General Authority for Veterinary Services, presented the current state and future goals of the veterinary service.",
+  "zh-CN": "兽医总局局长A. Narantuya介绍了兽医服务的现状及今后目标。"
+ },
+ "Мал, мах, түүхий эд бэлтгэл": {
+  "en": "Livestock, meat and raw material procurement",
+  "zh-CN": "牲畜、肉类及原料收购"
+ },
+ "Малчдын хоршоо, түүхий эд бэлтгэл, анхан шатны болон гүн боловсруулалт, хүйтэн хэлхээ, бүтээгдэхүүний борлуулалтыг холбоно.": {
+  "en": "Connects herders' cooperatives, raw material procurement, primary and advanced processing, the cold chain and product sales.",
+  "zh-CN": "衔接牧民合作社、原料收购、初加工与精深加工、冷链及产品销售。"
+ },
+ "Манай ажилтнуудаас авах нэг бүрийн зөвлөгөө;": {
+  "en": "One-to-one advice from our staff;",
+  "zh-CN": "我们员工提供的一对一咨询；"
+ },
+ "Манай багтай танилцана уу": {
+  "en": "Meet our team",
+  "zh-CN": "认识我们的团队"
+ },
+ "Манай мэдээг хамгийн түрүүнд хүлээж аваарай!": {
+  "en": "Be the first to get our news!",
+  "zh-CN": "第一时间获取我们的新闻！"
+ },
+ "Металлурги, хими, эрчим хүчний үйлдвэрлэлийн чиглэл.": {
+  "en": "Metallurgy, chemicals and energy production.",
+  "zh-CN": "冶金、化工及能源生产方向。"
+ },
+ "Металлурги, цутгуур, ган бүтээгдэхүүний үйлдвэрлэлийн чиглэл.": {
+  "en": "Metallurgy, casting and steel products.",
+  "zh-CN": "冶金、铸造及钢材产品生产方向。"
+ },
+ "Методологийн дэмжлэгт дараах зүйлс багтана:": {
+  "en": "Methodological support includes:",
+  "zh-CN": "方法支持包括："
+ },
+ "Могойн гол ҮТП": {
+  "en": "Mogoin Gol ITP",
+  "zh-CN": "Mogoin Gol工业技术园区"
+ },
+ "Монгол Улсын Аж үйлдвэржилтийн үндэсний хорооны Ажлын алба, Хятадын үндэсний химийн инженеринг, барилгын корпораци (CNCEC)-тай хамтын ажиллагааны санамж бичиг байгуулав.": {
+  "en": "The Secretariat of Mongolia's National Industrialisation Committee signed a memorandum of cooperation with the China National Chemical Engineering & Construction Corporation (CNCEC).",
+  "zh-CN": "蒙古国国家工业化委员会秘书处与中国化学工程集团有限公司（CNCEC）签署合作备忘录。"
+ },
+ "Монгол Улсын Засгийн газар": {
+  "en": "Government of Mongolia",
+  "zh-CN": "蒙古国政府"
+ },
+ "Монгол Улсын Засгийн газрын өнөөдөр /2025.07.30/-ийн хуралдаанаар “Газрыг улсын тусгай хэрэгцээнд авах тухай” тогтоолын төслийг хэлэлцэн баталлаа.": {
+  "en": "At today's meeting (30 July 2025), the Government of Mongolia discussed and approved the draft resolution \"On taking land for special state needs\".",
+  "zh-CN": "蒙古国政府在今天（2025年7月30日）的会议上审议并通过了《关于征收国家特殊需要用地》决议草案。"
+ },
+ "Монгол Улсын Их Хурал": {
+  "en": "State Great Khural of Mongolia",
+  "zh-CN": "蒙古国国家大呼拉尔"
+ },
+ "Монголын холбооны гишүүдэд зориулсан үйлчилгээ, давуу эрхүүд": {
+  "en": "Services and benefits for members of the Mongolian association",
+  "zh-CN": "蒙古联合会会员服务与权益"
+ },
+ "Монголын үйлдвэр, технологийн паркийн удирдлагууд хууль эрх зүйн орчныг бэхжүүлэх талаар ярилцлаа": {
+  "en": "Leaders of Mongolia's industrial and technology parks discussed strengthening the legal framework",
+  "zh-CN": "蒙古工业技术园区负责人就完善法律环境进行讨论"
+ },
+ "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо": {
+  "en": "Mongolian Industrial Technology Parks Association",
+  "zh-CN": "蒙古工业技术园区联合会"
+ },
+ "Монголын үйлдвэрлэл, технологийн паркуудын нэгдсэн холбоо нь паркуудын хөгжилд дэмжлэг үзүүлэх, гишүүдээ дэмжих зорилготойгоор 2016 онд байгуулагдсан.": {
+  "en": "The Mongolian Industrial Technology Parks Association was founded in 2016 to support the development of parks and its members.",
+  "zh-CN": "蒙古工业技术园区联合会成立于2016年，旨在支持园区发展并服务会员。"
+ },
+ "Мэдлэг ба судалгаа": {
+  "en": "Knowledge and research",
+  "zh-CN": "知识与研究"
+ },
+ "Мэдлэг, мэргэжлийн чадвар": {
+  "en": "Knowledge and professional expertise",
+  "zh-CN": "知识与专业能力"
+ },
+ "Мэдээ": {
+  "en": "News",
+  "zh-CN": "新闻"
+ },
+ "Мэдээ, арга хэмжээ": {
+  "en": "News and events",
+  "zh-CN": "新闻与活动"
+ },
+ "Мэдээ, мэдээлэл": {
+  "en": "News and information",
+  "zh-CN": "新闻资讯"
+ },
+ "Мэдээ, мэдээлэл ↗": {
+  "en": "News and information ↗",
+  "zh-CN": "新闻资讯 ↗"
+ },
+ "Мэдээллийн бүтээгдэхүүн ба мэдээллийн тараалт": {
+  "en": "Information products and newsletters",
+  "zh-CN": "信息产品与资讯推送"
+ },
+ "Мэдээлэл": {
+  "en": "Information",
+  "zh-CN": "资讯"
+ },
+ "Мэдээлэл, сургалт, туршлага солилцоо.": {
+  "en": "Information, training and exchange of experience.",
+  "zh-CN": "信息、培训与经验交流。"
+ },
+ "Мэргэжилтэн, технократууд, тэргүүлэх технологи, манлайлал, тэгш шударга байдлыг эрхэмлэн ажиллана.": {
+  "en": "We value specialists and technocrats, leading technology, leadership, equality and fairness.",
+  "zh-CN": "我们重视专家与技术人才、领先技术、领导力以及平等公正。"
+ },
+ "МҮТП": {
+  "en": "MIPA",
+  "zh-CN": "MIPA"
+ },
+ "МҮТПНХ • БИДНИЙ ТУХАЙ": {
+  "en": "MIPA • ABOUT US",
+  "zh-CN": "MIPA • 关于我们"
+ },
+ "МҮТПНХ-ны танилцуулга: төрийн дэмжлэг, үл хөдлөх эд хөрөнгийн албан татвар, газрын төлбөр, НӨАТ, гаалийн татварын дэмжлэг": {
+  "en": "MIPA presentation: state support, property tax, land fees, VAT and customs duty support",
+  "zh-CN": "MIPA介绍：国家扶持、不动产税、土地费、增值税及关税支持"
+ },
+ "Мөн ирэх 3 дугаар сард болох Аж үйлдвэрийн паркийн хөгжлийн форумд Налайхын үйлдвэр технологийн парк голлох үүрэгтэй оролцоно гэдгийг онцоллоо.": {
+  "en": "It was also noted that the Nalaikh industrial and technology park will play a leading role in the Industrial Park Development Forum to be held this coming March.",
+  "zh-CN": "会上还强调，Nalaikh工业技术园区将在今年3月举行的工业园区发展论坛中发挥主导作用。"
+ },
+ "Н.Мөнх-Идэр": {
+  "en": "N. Munkh-Ider",
+  "zh-CN": "N. Munkh-Ider"
+ },
+ "НАЛАЙХЫН ҮТП": {
+  "en": "NALAIKH ITP",
+  "zh-CN": "NALAIKH工业技术园区"
+ },
+ "НИЙТЛЭГ ҮНДЭСЛЭЛ": {
+  "en": "GENERAL PROVISIONS",
+  "zh-CN": "总则"
+ },
+ "НЭГДҮГЭЭР БҮЛЭГ": {
+  "en": "CHAPTER ONE",
+  "zh-CN": "第一章"
+ },
+ "Налайх ҮТП": {
+  "en": "Nalaikh ITP",
+  "zh-CN": "Nalaikh工业技术园区"
+ },
+ "Налайхын ҮТП": {
+  "en": "Nalaikh ITP",
+  "zh-CN": "Nalaikh工业技术园区"
+ },
+ "Налайхын Үйлдвэрлэл, Технологийн Парк ХК": {
+  "en": "Nalaikh Industrial and Technology Park JSC",
+  "zh-CN": "Nalaikh工业技术园区股份公司"
+ },
+ "Ногоо, жимс, хүнсний бүтээгдэхүүн боловсруулах": {
+  "en": "Vegetable, fruit and food processing",
+  "zh-CN": "蔬菜、水果及食品加工"
+ },
+ "Ногоон үйлдвэрлэл": {
+  "en": "Green production",
+  "zh-CN": "绿色生产"
+ },
+ "Нормэн": {
+  "en": "Normen",
+  "zh-CN": "Normen"
+ },
+ "Нэг. Нийтлэг үндэслэл": {
+  "en": "One. General provisions",
+  "zh-CN": "一、总则"
+ },
+ "Нэгдсэн оператор": {
+  "en": "Single operator",
+  "zh-CN": "统一运营商"
+ },
+ "Нэгдсэн хөгжлийн загвар": {
+  "en": "Integrated development model",
+  "zh-CN": "一体化发展模式"
+ },
+ "Нээлтийн үг": {
+  "en": "Opening remarks",
+  "zh-CN": "开幕致辞"
+ },
+ "Нүүр хуудас": {
+  "en": "Home",
+  "zh-CN": "首页"
+ },
+ "Нүүр хуудас / Паркууд": {
+  "en": "Home / Parks",
+  "zh-CN": "首页 / 园区"
+ },
+ "Нүүр хуудас / Паркууд / Гадны туршлага": {
+  "en": "Home / Parks / International experience",
+  "zh-CN": "首页 / 园区 / 国外经验"
+ },
+ "Нүүрс бэлтгэл, боловсруулалт, кокс, түлш, химийн бүтээгдэхүүний үйлдвэрлэлийг эрчим хүч, дагалдах бүтээгдэхүүний ашиглалттай уялдуулна.": {
+  "en": "Links coal preparation and processing, coke, fuel and chemical production with energy and by-product use.",
+  "zh-CN": "将煤炭洗选加工、焦炭、燃料及化工产品生产与能源及副产品利用相衔接。"
+ },
+ "Нүүрс, эрчим хүч, нүүрс хими": {
+  "en": "Coal, energy and coal chemistry",
+  "zh-CN": "煤炭、能源与煤化工"
+ },
+ "Нүүрс-хими, гүн боловсруулалт, шинэ материал болон дэвшилтэт технологийн судалгааг үйлдвэрлэл, технологийн паркуудын хөгжилтэй уялдуулах чиглэлээр санал солилцлоо.": {
+  "en": "Views were exchanged on linking research in coal chemistry, advanced processing, new materials and advanced technology with the development of industrial and technology parks.",
+  "zh-CN": "双方就将煤化工、精深加工、新材料及先进技术研究与工业技术园区发展相结合交换了意见。"
+ },
+ "Нөөц, хөрөнгө оруулалт, үйлдвэрлэл, зах зээлийн харилцан нөлөөллийг судалж, хөгжлийн хувилбаруудыг үнэлэх.": {
+  "en": "Studying how resources, investment, production and markets interact, and assessing development scenarios.",
+  "zh-CN": "研究资源、投资、生产与市场的相互影响，评估发展方案。"
+ },
+ "Нөөц, үйлдвэрлэл, зах зээлийг холбосон хөгжлийн төлөвлөлт": {
+  "en": "Development planning that connects resources, production and markets",
+  "zh-CN": "连接资源、生产与市场的发展规划"
+ },
+ "Нөөц, үйлдвэрлэл, зах зээлийн стратегийг уялдуулж, төр, хувийн хэвшил, судалгааны байгууллагын хамтын ажиллагаанд тулгуурлан үйлдвэрлэлийн гинжин хэлхээ, кластерын хөгжлийг дэмжинэ.": {
+  "en": "We align resource, production and market strategies and support the development of production chains and clusters through cooperation between government, the private sector and research institutions.",
+  "zh-CN": "协调资源、生产与市场战略，依托政府、私营部门和研究机构的合作，支持产业链和产业集群发展。"
+ },
+ "Нөөцийн стратеги": {
+  "en": "Resource strategy",
+  "zh-CN": "资源战略"
+ },
+ "Нөөцийн стратеги — Үйлдвэрлэлийн стратеги — Зах зээлийн стратеги": {
+  "en": "Resource strategy — Production strategy — Market strategy",
+  "zh-CN": "资源战略 — 生产战略 — 市场战略"
+ },
+ "Нөөцөөс бүтээгдэхүүн, бүтээгдэхүүнээс зах зээлд": {
+  "en": "From resources to products, from products to markets",
+  "zh-CN": "从资源到产品，从产品到市场"
+ },
+ "ОЛОН УЛСЫН ТУРШЛАГА": {
+  "en": "INTERNATIONAL EXPERIENCE",
+  "zh-CN": "国际经验"
+ },
+ "ОЛОН УЛСЫН ХАМТЫН АЖИЛЛАГАА": {
+  "en": "INTERNATIONAL COOPERATION",
+  "zh-CN": "国际合作"
+ },
+ "ОНЦЛОХ МЭДЭЭ": {
+  "en": "FEATURED NEWS",
+  "zh-CN": "要闻"
+ },
+ "Олон улсын итгэмжлэгдсэн лабораториудтай хамтран технологийн сонголт, горимыг оновчилж, бүтээгдэхүүний гарцыг нэмэгдүүлэх судалгааг хийнэ.": {
+  "en": "Research with internationally accredited laboratories to optimise technology choice and process, and increase product yield.",
+  "zh-CN": "与国际认可实验室合作开展研究，优化技术选型与工艺，提高产品产率。"
+ },
+ "Олон улсын стандартад нийцүүлэн технологийн горим, химийн хорт бодис, тэсрэх материалын аюулгүй ажиллагааг хангаж ажиллах нарийн мэргэжлийн боловсон хүчнийг бэлтгэнэ.": {
+  "en": "Train specialised staff to ensure process safety and the safe handling of toxic chemicals and explosives in line with international standards.",
+  "zh-CN": "培养专业人员，按国际标准保障工艺制度及有毒化学品、爆炸物的安全作业。"
+ },
+ "Оролцогч овог нэр": {
+  "en": "Participant's full name",
+  "zh-CN": "参会者姓名"
+ },
+ "Орон нутаг": {
+  "en": "Local governments",
+  "zh-CN": "地方政府"
+ },
+ "Орон нутгийн нөөц, үйлдвэрлэлийн хэрэгцээнд тохирсон технологийг сонгож, боловсруулах үйлдвэрлэлийн төслүүдтэй уялдуулан ажиллана.": {
+  "en": "We select technologies suited to local resources and production needs and align them with processing projects.",
+  "zh-CN": "选择适合当地资源和生产需求的技术，并与加工项目相衔接。"
+ },
+ "Орон нутгийн стратеги төлөвлөлт": {
+  "en": "Local strategic planning",
+  "zh-CN": "地方战略规划"
+ },
+ "Орон нутгийн уялдаа": {
+  "en": "Local alignment",
+  "zh-CN": "地方协同"
+ },
+ "Орхон · Баян-Өндөр, Жаргалант": {
+  "en": "Orkhon · Bayan-Undur, Jargalant",
+  "zh-CN": "Orkhon · Bayan-Undur、Jargalant"
+ },
+ "ПАРКИЙН ТАЛААР ТӨРИЙН БОЛОН НУТГИЙН ӨӨРӨӨ УДИРДАХ БАЙГУУЛЛАГЫН БҮРЭН ЭРХ": {
+  "en": "POWERS OF STATE AND LOCAL SELF-GOVERNING BODIES REGARDING PARKS",
+  "zh-CN": "国家及地方自治机关对园区的职权"
+ },
+ "ПАРКИЙН УДИРДЛАГА, НЭГЖ ТҮҮНИЙ ЭРХ, ҮҮРЭГ": {
+  "en": "PARK MANAGEMENT COMPANY, PARK TENANTS AND THEIR RIGHTS AND DUTIES",
+  "zh-CN": "园区管理机构、入驻单位及其权利与义务"
+ },
+ "ПАРКИЙН ХӨГЖЛИЙГ ДЭМЖИХ ЭРХ ЗҮЙН ОРЧИН": {
+  "en": "LEGAL FRAMEWORK SUPPORTING PARK DEVELOPMENT",
+  "zh-CN": "支持园区发展的法律环境"
+ },
+ "ПАРКИЙН ҮЙЛ АЖИЛЛАГАА ЭРХЛЭХ ТУСГАЙ ЗӨВШӨӨРӨЛ": {
+  "en": "SPECIAL LICENCE TO OPERATE A PARK",
+  "zh-CN": "园区经营特别许可"
+ },
+ "ПАРКТ ТАВИГДАХ ШААРДЛАГА, ТӨРӨӨС ҮЗҮҮЛЭХ ДЭМЖЛЭГ": {
+  "en": "REQUIREMENTS FOR PARKS AND STATE SUPPORT",
+  "zh-CN": "对园区的要求及国家扶持"
+ },
+ "ПАРКЫН ХӨГЖИЛ · ДЭД БҮТЭЦ": {
+  "en": "PARK DEVELOPMENT · INFRASTRUCTURE",
+  "zh-CN": "园区发展 · 基础设施"
+ },
+ "Парк байгуулагдсанаар Монгол Улсын барилгын материал үйлдвэрлэл 2 дахин өсч, Налайх дүүргийн үйлдвэрлэл 32 дахин өснө.": {
+  "en": "With the park in place, Mongolia's building materials production will double and Nalaikh district's production will grow 32-fold.",
+  "zh-CN": "园区建成后，蒙古国建材产量将翻一番，Nalaikh区产量将增长32倍。"
+ },
+ "Парк нь дараах чиглэлийн барилгын материалын үйлдвэрүүдийн төслийг хүлээн авч судлан, хамтран ажиллах гэрээ байгуулж ажиллана.": {
+  "en": "The park will receive and study projects for building materials plants in the following areas, and sign cooperation agreements.",
+  "zh-CN": "园区将接收并研究下列方向的建材工厂项目，并签订合作协议。"
+ },
+ "Паркийг бид хэрхэн ойлгодог вэ?": {
+  "en": "How do we understand a park?",
+  "zh-CN": "我们如何理解园区？"
+ },
+ "Паркийн концепци, хөгжлийн төлөвлөгөө болон ТЭЗҮ, байгаль орчны үнэлгээ, зураг төслийн ажлын уялдааг түнш байгууллагуудтай хангах.": {
+  "en": "Coordinating park concepts, development plans, feasibility studies, environmental assessments and design work with partner organisations.",
+  "zh-CN": "与合作机构协调园区概念、发展规划、可行性研究、环境评估及设计工作。"
+ },
+ "Паркийн нэгжүүд": {
+  "en": "Park tenants",
+  "zh-CN": "园区入驻单位"
+ },
+ "Паркийн нэгжүүд:": {
+  "en": "Park tenants:",
+  "zh-CN": "园区入驻单位："
+ },
+ "Паркийн системд оролцогч талуудын түншлэл, хамтын ажиллагааг кластерын тогтолцоогоор хөгжүүлэх чиглэлд бодлогын түвшинд хамтран ажилладаг.": {
+  "en": "We work at policy level to develop partnership and cooperation among park stakeholders through a cluster system.",
+  "zh-CN": "在政策层面开展合作，通过产业集群模式发展园区各方的伙伴关系与合作。"
+ },
+ "Паркийн системийн оролцогчдыг бодлого, судалгаа, технологи, хамтын ажиллагаагаар холбож, бодит шийдэлд хүргэнэ.": {
+  "en": "We connect park stakeholders through policy, research, technology and cooperation, and turn this into practical solutions.",
+  "zh-CN": "通过政策、研究、技术与合作连接园区各方，形成切实可行的解决方案。"
+ },
+ "Паркийн хөгжлийн төлөвлөлт": {
+  "en": "Park development planning",
+  "zh-CN": "园区发展规划"
+ },
+ "Паркийн үйл ажиллагаа, мэдээ, төслийн явц болон холбоо барих мэдээлэл.": {
+  "en": "The park's operations, news, project progress and contact details.",
+  "zh-CN": "园区运营、新闻、项目进展及联系方式。"
+ },
+ "Паркууд": {
+  "en": "Parks",
+  "zh-CN": "园区"
+ },
+ "Паркуудтай танилцах": {
+  "en": "Explore the parks",
+  "zh-CN": "了解园区"
+ },
+ "Паркуудын байршил, бүсчилсэн хөгжлийн тойм": {
+  "en": "Park locations and an overview of regional development",
+  "zh-CN": "园区布局及区域发展概况"
+ },
+ "Паркуудын танилцуулга, хөгжлийн чиглэл": {
+  "en": "Park profiles and development directions",
+  "zh-CN": "园区介绍及发展方向"
+ },
+ "Паркуудын хөгжлийн эрх зүйн орчинд оруулсан хувь нэмэр": {
+  "en": "Our contribution to the legal framework for park development",
+  "zh-CN": "为园区发展法律环境所作的贡献"
+ },
+ "Паркуудын үйл ажиллагаа, бүтээн байгуулалт болон хамтын ажиллагааны мэдээлэлтэй танилцана уу.": {
+  "en": "Learn about the parks' operations, construction and cooperation.",
+  "zh-CN": "了解各园区的运营、建设及合作情况。"
+ },
+ "Паркын хөгжилд авч хэрэгжүүлэх чиглэл": {
+  "en": "Approaches to apply in park development",
+  "zh-CN": "可应用于园区发展的方向"
+ },
+ "Паркын хөгжилд дэд бүтэц, эрчим хүч, газрын асуудлыг бодитоор шийдвэрлэх шаардлага болон холбогдох талуудын хэлэлцүүлгийн мэдээлэл.": {
+  "en": "The need to resolve infrastructure, energy and land issues for the park's development, and the discussion among the parties concerned.",
+  "zh-CN": "为园区发展切实解决基础设施、能源及土地问题的必要性，以及相关各方的讨论情况。"
+ },
+ "Р.Батгэрэл": {
+  "en": "R. Batgerel",
+  "zh-CN": "R. Batgerel"
+ },
+ "С.Ганбаатар": {
+  "en": "S. Ganbaatar",
+  "zh-CN": "S. Ganbaatar"
+ },
+ "С.Наранцогт": {
+  "en": "S. Narantsogt",
+  "zh-CN": "S. Narantsogt"
+ },
+ "САНХҮҮ ЭДИЙН ЗАСГИЙН ИХ СУРГУУЛЬ НҮТББ,": {
+  "en": "UNIVERSITY OF FINANCE AND ECONOMICS (NON-PROFIT),",
+  "zh-CN": "财经大学（非营利），"
+ },
+ "САНХҮҮ ЭДИЙН ЗАСГИЙН ИХ СУРГУУЛЬ НҮТББ, “МОНГОЛЫН ҮЙЛДВЭР ТЕХНОЛОГИЙН ПАРКУУДЫН НЭГДСЭН ХОЛБОО” ГҮТББ ХАМТЫН АЖИЛЛАГААНЫ САНАМЖ БИЧИГ": {
+  "en": "MEMORANDUM OF COOPERATION BETWEEN THE UNIVERSITY OF FINANCE AND ECONOMICS AND THE \"MONGOLIAN INDUSTRIAL TECHNOLOGY PARKS ASSOCIATION\"",
+  "zh-CN": "财经大学与“蒙古工业技术园区联合会”合作备忘录"
+ },
+ "Салбар дундын уялдаа холбоог бэхжүүлж, Нөөц – Үйлдвэрлэл – Зах зээлийн стратегиар дамжуулан кластерын тогтолцоог бүрдүүлнэ.": {
+  "en": "We strengthen cross-sector links and build a cluster system through the Resources – Production – Market strategy.",
+  "zh-CN": "加强跨行业联系，通过“资源—生产—市场”战略构建产业集群体系。"
+ },
+ "Салбар, байгууллага, бүс нутгийн оролцоог уялдуулна.": {
+  "en": "We align the participation of sectors, organisations and regions.",
+  "zh-CN": "协调各行业、机构和地区的参与。"
+ },
+ "Салбарын видео мэдээлэл": {
+  "en": "Sector video news",
+  "zh-CN": "行业视频资讯"
+ },
+ "Салбарын зохицуулалтын эрх зүйн баримт бичгүүд болон Холбооны албан ёсны материалд хандах боломж;": {
+  "en": "Access to the sector's regulatory documents and the Association's official materials;",
+  "zh-CN": "获取行业监管法规文件及联合会官方资料；"
+ },
+ "Салбарын нэгдсэн дуу хоолой.": {
+  "en": "A united voice for the sector.",
+  "zh-CN": "行业的统一声音。"
+ },
+ "Салбарын порталыг ашиглах хувийн бүртгэл": {
+  "en": "A personal account for the sector portal",
+  "zh-CN": "行业门户个人账户"
+ },
+ "Салбарын шилдэг төлөөлөгчид өөрсдийн туршлага, төслөө хуваалцах болно": {
+  "en": "Leading representatives of the sector will share their experience and projects",
+  "zh-CN": "行业优秀代表将分享经验与项目"
+ },
+ "Сар бүр бидний хамгийн сүүлийн үеийн боломжууд болон онцлох мэдээнүүдийг танд хүргэнэ. Мэдээж хэрэг, спам байхгүй!": {
+  "en": "Every month we will send you our latest opportunities and featured news. No spam, of course!",
+  "zh-CN": "每月为您推送我们的最新机会和要闻。当然，绝无垃圾邮件！"
+ },
+ "Сенот Консалтинг ХХК": {
+  "en": "Cenote Consulting LLC",
+  "zh-CN": "Cenote Consulting有限责任公司"
+ },
+ "Сертификатжуулалт, аналитик, байршил сонголт, сургалтын хөтөлбөрүүд болон бусад үйлчилгээ": {
+  "en": "Certification, analytics, site selection, training programmes and other services",
+  "zh-CN": "认证、分析、选址、培训项目及其他服务"
+ },
+ "Систем динамик загварчлал": {
+  "en": "System dynamics modelling",
+  "zh-CN": "系统动力学建模"
+ },
+ "Стейнер судалгаа хөгжлийн хүрээлэн": {
+  "en": "Steiner Research and Development Institute",
+  "zh-CN": "Steiner研究发展研究所"
+ },
+ "Сувгийн нийтлэгдсэн видеонууд": {
+  "en": "Videos published on the channel",
+  "zh-CN": "频道已发布视频"
+ },
+ "Судалгаа хөгжүүлэлт, технологийн шийдэл, мэргэжлийн байгууллага болон үйлдвэрлэгчдийн хамтын ажиллагаа.": {
+  "en": "Cooperation in R&D, technology solutions, professional organisations and manufacturers.",
+  "zh-CN": "研发、技术方案、专业机构与生产企业之间的合作。"
+ },
+ "Судалгаа, инновацын хамтын ажиллагаа": {
+  "en": "Research and innovation cooperation",
+  "zh-CN": "研究与创新合作"
+ },
+ "Судалгаа, нотолгоо, мэргэшсэн багийн мэдлэгт тулгуурлана.": {
+  "en": "We rely on research, evidence and the expertise of a specialist team.",
+  "zh-CN": "依托研究、实证及专业团队的知识。"
+ },
+ "Судалгаа, паркын хөгжил, хамтын ажиллагаа": {
+  "en": "Research, park development and cooperation",
+  "zh-CN": "研究、园区发展与合作"
+ },
+ "Сэлэнгэ · Сайхан, Орхон": {
+  "en": "Selenge · Saikhan, Orkhon",
+  "zh-CN": "Selenge · Saikhan、Orkhon"
+ },
+ "Сүхбаатар": {
+  "en": "Sukhbaatar",
+  "zh-CN": "Sukhbaatar"
+ },
+ "Сүхбаатар дүүрэг, 1-р хороо,": {
+  "en": "Khoroo 1, Sukhbaatar District,",
+  "zh-CN": "Sukhbaatar区第1分区，"
+ },
+ "ТАВДУГААР БҮЛЭГ": {
+  "en": "CHAPTER FIVE",
+  "zh-CN": "第五章"
+ },
+ "ТАЙЛАНД": {
+  "en": "THAILAND",
+  "zh-CN": "泰国"
+ },
+ "ТАТВАР ТӨЛӨХ ХУГАЦААГ СУНГАХ, ХЭСЭГЧЛЭН ТӨЛҮҮЛЭХ,": {
+  "en": "DEFERRAL OF TAX PAYMENT, PAYMENT IN INSTALMENTS,",
+  "zh-CN": "延期缴税、分期缴税、"
+ },
+ "ТАТВАРААС ЧӨЛӨӨЛӨХ ЖУРАМ": {
+  "en": "TAX EXEMPTION PROCEDURE",
+  "zh-CN": "免税规程"
+ },
+ "ТАТВАРЫН ДЭМЖЛЭГ": {
+  "en": "TAX SUPPORT",
+  "zh-CN": "税收扶持"
+ },
+ "Тав. Хяналт шалгалт хийх": {
+  "en": "Five. Monitoring and inspection",
+  "zh-CN": "五、监督检查"
+ },
+ "Тавантолгой ҮТП": {
+  "en": "Tavantolgoi ITP",
+  "zh-CN": "Tavantolgoi工业技术园区"
+ },
+ "Тайланд · Вьетнам · Лаос · Мьянмар": {
+  "en": "Thailand · Vietnam · Laos · Myanmar",
+  "zh-CN": "泰国 · 越南 · 老挝 · 缅甸"
+ },
+ "Тайлбар:": {
+  "en": "Note:",
+  "zh-CN": "说明："
+ },
+ "Тамгын газрын мэдээ ↗": {
+  "en": "Secretariat news ↗",
+  "zh-CN": "秘书处新闻 ↗"
+ },
+ "Тариалалт, агуулах, ангилан савлалт, боловсруулалт, шингэн бүтээгдэхүүний үйлдвэрлэл, түгээлтийг нэгтгэн төлөвлөнө.": {
+  "en": "Plans cultivation, storage, sorting and packing, processing, beverage production and distribution together.",
+  "zh-CN": "统筹规划种植、仓储、分拣包装、加工、饮品生产及配送。"
+ },
+ "Тариалалт, хадгалалт, гурил, тэжээлийн үйлдвэрлэлийг эрчимжсэн мал аж ахуй болон хүнсний үйлдвэрлэлтэй уялдуулна.": {
+  "en": "Aligns cultivation, storage, flour and feed production with intensive livestock farming and food production.",
+  "zh-CN": "将种植、仓储、面粉及饲料生产与集约化畜牧业和食品生产相衔接。"
+ },
+ "Татвар зарцуулалт 2 сар хүртэл сунгах,": {
+  "en": "Deferring tax expenditure by up to 2 months,",
+  "zh-CN": "将税款延期至多2个月，"
+ },
+ "Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх журам →": {
+  "en": "Procedure for deferring tax payment, payment in instalments and tax exemption →",
+  "zh-CN": "延期缴税、分期缴税及免税规程 →"
+ },
+ "Татварын хөнгөлөлт, чөлөөлөлт": {
+  "en": "Tax incentives and exemptions",
+  "zh-CN": "税收优惠与减免"
+ },
+ "Технологи дамжуулалт, түншлэл": {
+  "en": "Technology transfer and partnerships",
+  "zh-CN": "技术转移与合作"
+ },
+ "Технологи, дэд бүтэц, үйлдвэрүүдийн харилцааг төлөвлөж, нэмүү өртөг бий болгох гинжин хэлхээг бүрдүүлнэ.": {
+  "en": "We plan technology, infrastructure and links between factories to build value-adding production chains.",
+  "zh-CN": "规划技术、基础设施及企业间关系，构建创造附加值的产业链。"
+ },
+ "Технологи, шинэ санаа": {
+  "en": "Technology and new ideas",
+  "zh-CN": "技术与创新"
+ },
+ "Технологийн дэвшлийг үйлдвэрлэлийн бодит хэрэгцээнд нийцүүлнэ.": {
+  "en": "We match technological progress to the real needs of production.",
+  "zh-CN": "使技术进步契合生产的实际需求。"
+ },
+ "Тогтвортой дэд бүтэц": {
+  "en": "Sustainable infrastructure",
+  "zh-CN": "可持续基础设施"
+ },
+ "Тус холбоо нь шилдэг туршлагыг хуваалцах, хөрөнгө оруулалт татах, аж үйлдвэрийн тогтвортой хөгжлийг дэмжих зорилгоор бусад үндэсний болон олон улсын байгууллагуудтай хамтран ажиллаж байна.": {
+  "en": "The Association works with other national and international organisations to share best practice, attract investment and support sustainable industrial development.",
+  "zh-CN": "联合会与国内外其他机构合作，分享最佳实践、吸引投资、支持工业可持续发展。"
+ },
+ "Тусгай боловсруулсан арга зүйн материал, түншүүдийн холбоо барих мэдээлэл.": {
+  "en": "Specially prepared methodological materials and partners' contact details.",
+  "zh-CN": "专门编制的方法资料及合作伙伴联系方式。"
+ },
+ "Тэгш, шударга оролцоо": {
+  "en": "Equal and fair participation",
+  "zh-CN": "平等公正参与"
+ },
+ "Түншлэлийн сүлжээ": {
+  "en": "Partnership network",
+  "zh-CN": "合作伙伴网络"
+ },
+ "Түншүүд": {
+  "en": "Partners",
+  "zh-CN": "合作伙伴"
+ },
+ "Түншүүдийн оролцоо, харилцан итгэлцэл, ил тод байдлыг эрхэмлэнэ.": {
+  "en": "We value partner participation, mutual trust and transparency.",
+  "zh-CN": "重视合作伙伴的参与、互信与透明。"
+ },
+ "Түүхий эдийн бэлтгэл, боловсруулалт, дагалдах үйлдвэрлэл, логистик, борлуулалтыг холбосон төлөвлөлт.": {
+  "en": "Planning that links raw material supply, processing, ancillary production, logistics and sales.",
+  "zh-CN": "衔接原料供应、加工、配套生产、物流与销售的规划。"
+ },
+ "Төв аймаг": {
+  "en": "Tuv province",
+  "zh-CN": "Tuv省"
+ },
+ "Төмөрлөгийн үйлдвэрлэлийг металл хийц, барилгын материал, тоног төхөөрөмжийн хэрэгцээтэй холбон төлөвлөнө.": {
+  "en": "Plans metallurgy together with demand for metal structures, building materials and equipment.",
+  "zh-CN": "将冶金生产与金属结构、建材及设备需求统筹规划。"
+ },
+ "Төрийн болон хувийн хэвшлийн тэргүүлэгч түншүүд": {
+  "en": "Leading public and private sector partners",
+  "zh-CN": "政府及私营部门领先合作伙伴"
+ },
+ "Төрийн ордон, Улаанбаатар хот": {
+  "en": "State Palace, Ulaanbaatar",
+  "zh-CN": "乌兰巴托 国家宫"
+ },
+ "Төсөл, түншлэл, зах зээлийн боломж.": {
+  "en": "Projects, partnerships and market opportunities.",
+  "zh-CN": "项目、合作与市场机遇。"
+ },
+ "Төсөл, хөтөлбөр боловсруулах, хэрэгжүүлэгч байгууллагууд": {
+  "en": "Organisations that develop and implement projects and programmes",
+  "zh-CN": "项目及规划的编制与实施机构"
+ },
+ "УИХ-ын 2024 оны 6 дугаар сарын 5-ны өдрийн 64 дүгээр тогтоолоор бүсчилсэн хөгжлийн үзэл баримтлалыг баталсан.": {
+  "en": "The regional development concept was approved by State Great Khural Resolution No. 64 of 5 June 2024.",
+  "zh-CN": "国家大呼拉尔2024年6月5日第64号决议批准了区域发展理念。"
+ },
+ "УИХ-ын 64-р тогтоол": {
+  "en": "State Great Khural Resolution No. 64",
+  "zh-CN": "国家大呼拉尔第64号决议"
+ },
+ "УИХ-ын 64-р тогтоол /ҮТП байршил/": {
+  "en": "State Great Khural Resolution No. 64 (ITP locations)",
+  "zh-CN": "国家大呼拉尔第64号决议（工业技术园区布局）"
+ },
+ "УИХ-ын Аж үйлдвэржилтийн бодлогын байнгын хорооны гишүүд Аж үйлдвэр, эрдэс баялгийн яаманд ажиллаж, Аж үйлдвэрийн паркийн бодлогын хэрэгжилт, үйл ажиллагааны явцтай танилцаж санал солилцов.": {
+  "en": "Members of the State Great Khural's Standing Committee on Industrialisation Policy worked at the Ministry of Industry and Mineral Resources, reviewed the implementation of industrial park policy and progress, and exchanged views.",
+  "zh-CN": "国家大呼拉尔工业化政策常设委员会成员赴工业与矿产资源部工作，了解工业园区政策执行及进展情况并交换意见。"
+ },
+ "УИХ-ын албан ёсны сувгийн видео": {
+  "en": "Video from the State Great Khural's official channel",
+  "zh-CN": "国家大呼拉尔官方频道视频"
+ },
+ "УИХ-ын дарга Д.Амарбаясгалан хаврын чуулган нээж, хот хөдөөгийн ялгааны өсөлтийг онцлов.": {
+  "en": "Speaker D. Amarbayasgalan opened the spring session, highlighting the growing gap between urban and rural areas.",
+  "zh-CN": "国家大呼拉尔主席D. Amarbayasgalan宣布春季会议开幕，强调城乡差距扩大问题。"
+ },
+ "УИХ-ын дарга Д.Амарбаясгалан өнөөдөр хаврын чуулганыг нээж чухал асуудал хөндлөө.": {
+  "en": "Speaker of the State Great Khural D. Amarbayasgalan opened the spring session today and raised important issues.",
+  "zh-CN": "国家大呼拉尔主席D. Amarbayasgalan今天宣布春季会议开幕并提出重要议题。"
+ },
+ "Увс": {
+  "en": "Uvs",
+  "zh-CN": "Uvs"
+ },
+ "Уг шийдвэрийн хэрэгжилтийг хангах хүрээнд Засгийн газрын хуралдаанаар дараах байршлуудад Үйлдвэр технологийн парк байгуулах зориулалтаар газрыг улсын тусгай хэрэгцээнд авах шийдвэр гаргалаа. Үүнд:": {
+  "en": "To implement this decision, the Government meeting decided to take land for special state needs at the following locations for industrial and technology parks:",
+  "zh-CN": "为落实该决定，政府会议决定在下列地点征收国家特殊需要用地，用于建设工业技术园区："
+ },
+ "Удирдлага, зохион байгуулалтын бүтэц": {
+  "en": "Management and organisational structure",
+  "zh-CN": "管理及组织结构"
+ },
+ "Улаанбаатар": {
+  "en": "Ulaanbaatar",
+  "zh-CN": "乌兰巴托"
+ },
+ "Улаанбаатар · Багануур": {
+  "en": "Ulaanbaatar · Baganuur",
+  "zh-CN": "乌兰巴托 · Baganuur"
+ },
+ "Улаанбаатар · Хан-Уул": {
+  "en": "Ulaanbaatar · Khan-Uul",
+  "zh-CN": "乌兰巴托 · Khan-Uul"
+ },
+ "Улаанбаатар хотын сүүлийн үеийн мэдээ, удахгүй болох арга хэмжээнүүд;": {
+  "en": "Latest news from Ulaanbaatar and upcoming events;",
+  "zh-CN": "乌兰巴托最新新闻及近期活动；"
+ },
+ "Улаанбаатар, Сүхбаатар дүүрэг": {
+  "en": "Sukhbaatar District, Ulaanbaatar",
+  "zh-CN": "乌兰巴托 Sukhbaatar区"
+ },
+ "Улаанбаатар, Төрийн ордон": {
+  "en": "Ulaanbaatar, State Palace",
+  "zh-CN": "乌兰巴托 国家宫"
+ },
+ "Улсын Их Хурлын Аж үйлдвэржилтийн бодлогын байнгын хороо": {
+  "en": "State Great Khural Standing Committee on Industrialisation Policy",
+  "zh-CN": "国家大呼拉尔工业化政策常设委员会"
+ },
+ "Улсын Их Хурлын Тамгын газар": {
+  "en": "Secretariat of the State Great Khural",
+  "zh-CN": "国家大呼拉尔秘书处"
+ },
+ "Улсын Их Хурлын гишүүн": {
+  "en": "Member of the State Great Khural",
+  "zh-CN": "国家大呼拉尔议员"
+ },
+ "Усны дахин ашиглалт, цэвэр эрчим хүч, байгаль орчны хяналт.": {
+  "en": "Water reuse, clean energy and environmental monitoring.",
+  "zh-CN": "水资源循环利用、清洁能源及环境监测。"
+ },
+ "Утас": {
+  "en": "Phone",
+  "zh-CN": "电话"
+ },
+ "Форум": {
+  "en": "Forum",
+  "zh-CN": "论坛"
+ },
+ "Форум, уулзалт, бизнес сүлжээ.": {
+  "en": "Forums, meetings and business networking.",
+  "zh-CN": "论坛、会议及商务交流。"
+ },
+ "Форумын дүгнэлт": {
+  "en": "Forum conclusions",
+  "zh-CN": "论坛总结"
+ },
+ "Форумын хэлэлцүүлэг": {
+  "en": "Forum discussion",
+  "zh-CN": "论坛研讨"
+ },
+ "Форумын үр дүнг үзэх →": {
+  "en": "See the forum results →",
+  "zh-CN": "查看论坛成果 →"
+ },
+ "ХАА-Н СИСТЕМИЙН ХЭРЭГЖИЛТ": {
+  "en": "IMPLEMENTING THE AGRICULTURAL SYSTEMS",
+  "zh-CN": "农牧业体系的实施"
+ },
+ "ХАА-н нөөцөд суурилсан парк": {
+  "en": "Park based on agricultural resources",
+  "zh-CN": "依托农牧业资源的园区"
+ },
+ "ХАА-н систем": {
+  "en": "Agricultural system",
+  "zh-CN": "农牧业体系"
+ },
+ "ХАМТЫН ӨСӨЛТ": {
+  "en": "SHARED GROWTH",
+  "zh-CN": "共同成长"
+ },
+ "ХОЁРДУГААР БҮЛЭГ": {
+  "en": "CHAPTER TWO",
+  "zh-CN": "第二章"
+ },
+ "ХОВД ҮТП": {
+  "en": "KHOVD ITP",
+  "zh-CN": "KHOVD工业技术园区"
+ },
+ "ХОЛБООНЫ МЭДЭЭ": {
+  "en": "ASSOCIATION NEWS",
+  "zh-CN": "联合会新闻"
+ },
+ "ХОЛБООНЫ ТУХАЙ": {
+  "en": "ABOUT THE ASSOCIATION",
+  "zh-CN": "关于联合会"
+ },
+ "ХХААХҮ-ийн салбарт төрөөс олгож буй дэмжлэг, урамшууллын хэлэлцүүлэг": {
+  "en": "Discussion on state support and incentives in the food, agriculture and light industry sector",
+  "zh-CN": "关于食品、农牧业与轻工业领域国家扶持与激励措施的研讨"
+ },
+ "ХХААХҮЯ-ны Бодлого, төлөвлөлтийн газрын дарга Ц.Болорчулуун Хүнс, хөдөө аж ахуй, хөнгөн үйлдвэрийн салбарт баримтлах бодлого, чиглэл,": {
+  "en": "Ts. Bolorchuluun, head of the Policy and Planning Department of the Ministry of Food, Agriculture and Light Industry, on policy and direction for the food, agriculture and light industry sector,",
+  "zh-CN": "食品、农牧业与轻工业部政策规划局局长Ts. Bolorchuluun介绍了食品、农牧业与轻工业领域的政策与方向，"
+ },
+ "Хадгалсан бичлэгүүд": {
+  "en": "Saved videos",
+  "zh-CN": "收藏视频"
+ },
+ "Хайгуул": {
+  "en": "Exploration",
+  "zh-CN": "勘探"
+ },
+ "Хамгийн чадварлаг мэргэжилтнүүд өдөр бүр таныг сэтгэл хангалуун байлгахын тулд шилдэг үйлчилгээг үзүүлж ажиллаж байна.": {
+  "en": "Our most capable specialists work every day to give you the best service.",
+  "zh-CN": "我们最优秀的专家每天都在为您提供最好的服务。"
+ },
+ "Хамрах үрээ": {
+  "en": "Participants",
+  "zh-CN": "参会范围"
+ },
+ "Хамтын ажиллагаа": {
+  "en": "Cooperation",
+  "zh-CN": "合作"
+ },
+ "Хамтын ажиллагааны талаар холбогдох ↗": {
+  "en": "Contact us about cooperation ↗",
+  "zh-CN": "洽谈合作 ↗"
+ },
+ "Хамтын маркетинг ба үйлдвэрлэлийн байршлын хүсэлтэд шууд хандах боломж": {
+  "en": "Joint marketing and direct access to requests for production sites",
+  "zh-CN": "联合营销及直接对接生产选址需求"
+ },
+ "Ханбогд ҮТП": {
+  "en": "Khanbogd ITP",
+  "zh-CN": "Khanbogd工业技术园区"
+ },
+ "Хар төмөрлөг, барилгын материал, машин механизм": {
+  "en": "Ferrous metals, building materials and machinery",
+  "zh-CN": "黑色金属、建材及机械"
+ },
+ "Хариуцлагатай манлайлал": {
+  "en": "Responsible leadership",
+  "zh-CN": "负责任的领导力"
+ },
+ "Ховд": {
+  "en": "Khovd",
+  "zh-CN": "Khovd"
+ },
+ "Ховд аймаг": {
+  "en": "Khovd province",
+  "zh-CN": "Khovd省"
+ },
+ "Ховд ҮТП": {
+  "en": "Khovd ITP",
+  "zh-CN": "Khovd工业技术园区"
+ },
+ "Холбоо болон түнш мэргэжлийн байгууллагуудын мэдлэг, туршлагыг нэгтгэн ажиллана.": {
+  "en": "We bring together the knowledge and experience of the Association and partner professional organisations.",
+  "zh-CN": "整合联合会及合作专业机构的知识与经验。"
+ },
+ "Холбоонд ирүүлсэн бүх хөрөнгө оруулагчдын хүсэлтийн статусыг харах эрх;": {
+  "en": "The right to see the status of all investor requests received by the Association;",
+  "zh-CN": "查看联合会收到的所有投资者需求处理状态的权限；"
+ },
+ "Холбооны Facebook видео, нийтлэл": {
+  "en": "Association Facebook videos and posts",
+  "zh-CN": "联合会Facebook视频与帖子"
+ },
+ "Холбооны албан ёсны Facebook хуудсаар нийтэлсэн сүүлийн үеийн олон нийтэд нээлттэй мэдээллээс.": {
+  "en": "From the latest public posts on the Association's official Facebook page.",
+  "zh-CN": "摘自联合会官方Facebook页面近期公开发布的信息。"
+ },
+ "Холбооны бүх аналитик материал болон цахим хэвлэлүүдийг ашиглах эрх.": {
+  "en": "The right to use all of the Association's analytical materials and digital publications.",
+  "zh-CN": "使用联合会全部分析资料及电子出版物的权限。"
+ },
+ "Холбооны бүх гишүүдэд долоо хоног бүр хамтарсан мониторингийн тайлан и-мэйлээр илгээгддэг. Энэхүү тайланд дараах мэдээллүүд багтана:": {
+  "en": "All Association members receive a joint monitoring report by email every week. It includes:",
+  "zh-CN": "联合会全体会员每周通过电子邮件收到联合监测报告，内容包括："
+ },
+ "Холбооны гишүүд аж үйлдвэрийн паркийн концепц боловсруулах, түнш хайх, төрийн байгууллагуудтай хамтын ажиллагаа хөгжүүлэхэд манай методологийн дэмжлэгийг авах боломжтой.": {
+  "en": "Association members can get our methodological support in developing industrial park concepts, finding partners and building cooperation with government bodies.",
+  "zh-CN": "联合会会员在制定工业园区概念、寻找合作伙伴及发展与政府机构合作方面，可获得我们的方法支持。"
+ },
+ "Холбооны гишүүд хувийн бүртгэлээрээ порталд нэвтэрснээр дараах боломжуудыг авах болно:": {
+  "en": "By logging in to the portal with their personal account, Association members can:",
+  "zh-CN": "联合会会员使用个人账户登录门户后，可获得以下服务："
+ },
+ "Холбооны методологийн дэмжлэг": {
+  "en": "Methodological support from the Association",
+  "zh-CN": "联合会方法支持"
+ },
+ "Холбооны түншүүдийн нэг хэсэг нь Монгол Улсын Засгийн газар болон бусад холбогдох байгууллагууд юм. Түншүүдийн бүрэн жагсаалт, хамтын ажиллагааны чиглэлийг Холбооны вебсайтын": {
+  "en": "Some of the Association's partners are the Government of Mongolia and other relevant organisations. The full list of partners and areas of cooperation can be found in the",
+  "zh-CN": "联合会的部分合作伙伴为蒙古国政府及其他相关机构。合作伙伴完整名单及合作方向可在联合会网站的"
+ },
+ "Холбооны төлөөлөл 2022 оны «Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай» хуулийн төслийн дэд ажлын хэсэгт ажиллаж, хуулийг боловсруулах, батлуулах үйл явцад оролцсон.": {
+  "en": "Representatives of the Association served on the sub-working group for the 2022 draft Law on the Legal Status of Industrial and Technology Parks and took part in drafting and passing the law.",
+  "zh-CN": "联合会代表参加了2022年《工业技术园区法律地位法》草案分工作组，参与了法律的起草和通过过程。"
+ },
+ "Холбооны хүнд үйлдвэрийн байршлын зураглалд туссан ҮТП.": {
+  "en": "An ITP included in the Association's heavy industry location map.",
+  "zh-CN": "列入联合会重工业布局图的工业技术园区。"
+ },
+ "Холбооны хөгжлийн концепцийн хоёр тодорхойлолт": {
+  "en": "Two definitions from the Association's development concept",
+  "zh-CN": "联合会发展理念中的两个定义"
+ },
+ "Холбооны үйл ажиллагаа, хамтын ажиллагаа, арга хэмжээ.": {
+  "en": "The Association's activities, cooperation and events.",
+  "zh-CN": "联合会的活动、合作与各类会议。"
+ },
+ "Хоёр. Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх,": {
+  "en": "Two. Deferring tax payment and payment in instalments,",
+  "zh-CN": "二、延期缴税及分期缴税，"
+ },
+ "Хуулийн албан ёсны эх сурвалж ↗": {
+  "en": "Official source of the law ↗",
+  "zh-CN": "法律官方来源 ↗"
+ },
+ "Хуулийн мэдээлэл үзэх →": {
+  "en": "View the law →",
+  "zh-CN": "查看法律 →"
+ },
+ "Хуулийн төслийн дэд ажлын хэсэг": {
+  "en": "Sub-working group on the draft law",
+  "zh-CN": "法律草案分工作组"
+ },
+ "Хэлэлцэх гол сэдвийн агуулга": {
+  "en": "Main topics for discussion",
+  "zh-CN": "主要议题"
+ },
+ "Хэнтий · Бор-Өндөр": {
+  "en": "Khentii · Bor-Undur",
+  "zh-CN": "Khentii · Bor-Undur"
+ },
+ "Хэрэгжүүлэгчийн танилцуулга ↗": {
+  "en": "Operator profile ↗",
+  "zh-CN": "运营方介绍 ↗"
+ },
+ "Хүн, байгаль, үйлдвэрлэлийн уялдаа": {
+  "en": "Harmony of people, nature and production",
+  "zh-CN": "人、自然与生产的协调"
+ },
+ "Хүнд үйлдвэрийн байршлын зураглалд туссан 19 үйлдвэрлэл, технологийн парк.": {
+  "en": "19 industrial and technology parks on the heavy industry location map.",
+  "zh-CN": "重工业布局图所列的19个工业技术园区。"
+ },
+ "Хүнд үйлдвэрийн парк": {
+  "en": "Heavy industry park",
+  "zh-CN": "重工业园区"
+ },
+ "Хүнд үйлдвэрийн паркууд": {
+  "en": "Heavy industry parks",
+  "zh-CN": "重工业园区"
+ },
+ "Хүнд үйлдвэрийн ҮТП": {
+  "en": "Heavy industry ITP",
+  "zh-CN": "重工业工业技术园区"
+ },
+ "Хүнд, хөнгөн болон хүнсний үйлдвэрлэлийн салбар нэгж, аж ахуйн нэгжүүд, эрдэмтэн судлаачид, мэрг эжлийн холбоод, гадаад дотоод хөрөнгө оруулагчид": {
+  "en": "Units and companies in heavy, light and food industries, scientists and researchers, professional associations, and domestic and foreign investors",
+  "zh-CN": "重工业、轻工业及食品工业单位和企业、科学家和研究人员、专业协会以及国内外投资者"
+ },
+ "Хүний төлөө. Байгалийн төлөө. Хөгжлийн төлөө.": {
+  "en": "For people. For nature. For development.",
+  "zh-CN": "为人民。为自然。为发展。"
+ },
+ "Хүний хөгжил, байгаль орчныг төлөвлөлтийн төвд тавина.": {
+  "en": "We put human development and the environment at the centre of planning.",
+  "zh-CN": "将人的发展和环境置于规划的核心。"
+ },
+ "Хүний, байгалийн болон капиталын нөөцийг тодорхойлж, үйлдвэрлэлийн хэрэгцээтэй холбоно.": {
+  "en": "We identify human, natural and capital resources and link them to production needs.",
+  "zh-CN": "识别人力、自然及资本资源，并与生产需求相衔接。"
+ },
+ "Хүнс, хөдөө аж ахуй, хөнгөн үйлдвэрийн нөөцийг боловсруулах болон нэмүү өртөг шингээх үйлдвэрлэлийн байршлын шийдэл.": {
+  "en": "A location solution for processing food, agricultural and light industry resources and adding value.",
+  "zh-CN": "用于加工食品、农牧业及轻工业资源并实现增值的生产布局方案。"
+ },
+ "Хүнс, хөдөө аж ахуй, хөнгөн үйлдвэрийн яам": {
+  "en": "Ministry of Food, Agriculture and Light Industry",
+  "zh-CN": "食品、农牧业与轻工业部"
+ },
+ "Хүнсний ногоо, жимс жимсгэнэ, шингэн бүтээгдэхүүн": {
+  "en": "Vegetables, fruit and berries, beverages",
+  "zh-CN": "蔬菜、水果浆果及饮品"
+ },
+ "Хүнсний үйлдвэрийн бодлогын хэрэгжилтийг зохицуулах газрын дарга Д.Довчинсүрэн Хүнсний үйлдвэрийн салбарт хэрэгжүүлэх арга хэмжээ “Хүнсний хувьсгал” үндэсний хөдөлгөөний хэрэгжилт, үр дүн,": {
+  "en": "D. Dovchinsuren, head of the Food Industry Policy Implementation Department, on measures for the food industry: implementation and results of the \"Food Revolution\" national movement,",
+  "zh-CN": "食品工业政策执行协调局局长D. Dovchinsuren介绍了食品工业领域举措——“食品革命”全国运动的实施情况与成果，"
+ },
+ "ХӨГЖЛИЙН ТӨЛӨВЛӨГӨӨНИЙ ЭЦСИЙН ШАТНЫ ТАЙЛАНГ ХЭЛЭЛЦЛЭЭ": {
+  "en": "FINAL-STAGE REPORT OF THE DEVELOPMENT PLAN DISCUSSED",
+  "zh-CN": "发展规划最终阶段报告研讨会召开"
+ },
+ "ХӨДӨӨ АЖ АХУЙН ЧИГЛЭЛ": {
+  "en": "AGRICULTURE",
+  "zh-CN": "农牧业方向"
+ },
+ "Хөвсгөл": {
+  "en": "Khuvsgul",
+  "zh-CN": "Khuvsgul"
+ },
+ "Хөдөө аж ахуй, боловсруулах үйлдвэрлэл": {
+  "en": "Agriculture and processing industry",
+  "zh-CN": "农牧业与加工业"
+ },
+ "Хөнгөлөлт, чөлөөлөлт эдлэх нөхцөл, хамрах хүрээг хүчин төгөлдөр хууль, холбогдох журмын эх сурвалжаас нягтална уу.": {
+  "en": "Please check the conditions and scope of incentives and exemptions against the current law and the relevant regulations.",
+  "zh-CN": "请依据现行法律及相关规程核实优惠和减免的适用条件与范围。"
+ },
+ "Хөнгөн үйлдвэрийн бодлогын хэрэгжилтийг зохицуулах газрын дарга М.Дондогдорж Хөнгөн үйлдвэрийн салбарт хэрэгжүүлэх арга хэмжээ-“Цагаан алт” үндэсний хөдөлгөөний танилцуулга,": {
+  "en": "M. Dondogdorj, head of the Light Industry Policy Implementation Department, presented the measures for light industry – the \"White Gold\" national movement,",
+  "zh-CN": "轻工业政策执行协调局局长M. Dondogdorj介绍了轻工业领域举措——“白色黄金”全国运动，"
+ },
+ "Хөнгөн үйлдвэрийн парк": {
+  "en": "Light industry park",
+  "zh-CN": "轻工业园区"
+ },
+ "Хөнгөн үйлдвэрийн паркууд": {
+  "en": "Light industry parks",
+  "zh-CN": "轻工业园区"
+ },
+ "Хөнгөн үйлдвэрийн салбарын судалгаа": {
+  "en": "Light industry sector study",
+  "zh-CN": "轻工业行业研究"
+ },
+ "Хөрөнгө оруулагчдын хүсэлтэд шууд хандах боломж": {
+  "en": "Direct access to investor requests",
+  "zh-CN": "直接对接投资者需求"
+ },
+ "Хөрөнгө оруулагчийн гомдлыг цахимаар бүртгэх, шийдвэрлэх систем": {
+  "en": "Online system for registering and resolving investor complaints",
+  "zh-CN": "投资者投诉网上登记与处理系统"
+ },
+ "Хөрөнгө оруулалт": {
+  "en": "Investment",
+  "zh-CN": "投资"
+ },
+ "Хөтөл ҮТП": {
+  "en": "Khutul ITP",
+  "zh-CN": "Khutul工业技术园区"
+ },
+ "Хөтөлбөр": {
+  "en": "Programme",
+  "zh-CN": "议程"
+ },
+ "Хөшөөт ҮТП": {
+  "en": "Khushuut ITP",
+  "zh-CN": "Khushuut工业技术园区"
+ },
+ "Цаг үеийн мэдээ ↗": {
+  "en": "Current news ↗",
+  "zh-CN": "时事新闻 ↗"
+ },
+ "Цайны завсарлага": {
+  "en": "Tea break",
+  "zh-CN": "茶歇"
+ },
+ "Цахим байгаль НҮТББ": {
+  "en": "Tsakhim Baigal NGO",
+  "zh-CN": "Tsakhim Baigal非政府组织"
+ },
+ "Цахим хуудас ↗": {
+  "en": "Website ↗",
+  "zh-CN": "网站 ↗"
+ },
+ "Цэс": {
+  "en": "Menu",
+  "zh-CN": "菜单"
+ },
+ "ШИНЖЛЭХ УХААН · ИННОВАЦ": {
+  "en": "SCIENCE · INNOVATION",
+  "zh-CN": "科学 · 创新"
+ },
+ "ШУТИС-тэй хамтын ажиллагааны шинэ боломж": {
+  "en": "New opportunities for cooperation with the Mongolian University of Science and Technology",
+  "zh-CN": "与蒙古科技大学合作的新机遇"
+ },
+ "Шадар сайдын ажлын алба": {
+  "en": "Office of the Deputy Prime Minister",
+  "zh-CN": "副总理办公室"
+ },
+ "Шивээ Овоо ҮТП": {
+  "en": "Shivee Ovoo ITP",
+  "zh-CN": "Shivee Ovoo工业技术园区"
+ },
+ "Шинэ сэргэлт — Боомтын сэргэлт": {
+  "en": "New Revival — Border Port Revival",
+  "zh-CN": "新复兴 — 口岸复兴"
+ },
+ "Шинэжинст ҮТП": {
+  "en": "Shinejinst ITP",
+  "zh-CN": "Shinejinst工业技术园区"
+ },
+ "ЭМЭЭЛТ ЭКО АЖ ҮЙЛДВЭРИЙН ПАРК": {
+  "en": "EMEELT ECO-INDUSTRIAL PARK",
+  "zh-CN": "EMEELT生态工业园区"
+ },
+ "Эдийн засаг, хөгжлийн яам": {
+  "en": "Ministry of Economy and Development",
+  "zh-CN": "经济与发展部"
+ },
+ "Экспортын чиглэлийн үйлдвэр ба хөрөнгө оруулагчийн цогц орчин.": {
+  "en": "Export-oriented manufacturing and a complete environment for investors.",
+  "zh-CN": "出口导向型制造业及完善的投资环境。"
+ },
+ "Эмээлт эко аж үйлдвэрийн парк": {
+  "en": "Emeelt Eco-Industrial Park",
+  "zh-CN": "Emeelt生态工业园区"
+ },
+ "Энэхүү мэдээллийн архив нь гишүүд хувийн бүртгэлээр нэвтэрсний дараа портал дээр ашиглах боломжтой.": {
+  "en": "This information archive is available on the portal once members log in with their personal accounts.",
+  "zh-CN": "会员使用个人账户登录后，即可在门户上使用该信息档案。"
+ },
+ "Эрдэнэс Тавантолгой ҮТП": {
+  "en": "Erdenes Tavantolgoi ITP",
+  "zh-CN": "Erdenes Tavantolgoi工业技术园区"
+ },
+ "Эрдэнэт ҮТП": {
+  "en": "Erdenet ITP",
+  "zh-CN": "Erdenet工业技术园区"
+ },
+ "Эрдэс баялаг, ХАА-н нөөцөд тулгуурласан бодлогын бичиг баримттай аймаг": {
+  "en": "Provinces with policy documents based on mineral and agricultural resources",
+  "zh-CN": "拥有以矿产及农牧业资源为基础的政策文件的省份"
+ },
+ "Эрдэс баялгийн нөөц, баяжуулалт, металлургийн боловсруулалт болон дагалдах үйлдвэрлэлийн холбоосыг судална.": {
+  "en": "Studies the links between mineral reserves, beneficiation, metallurgical processing and ancillary production.",
+  "zh-CN": "研究矿产储量、选矿、冶金加工及配套生产之间的联系。"
+ },
+ "Эрдэс баялгийн нөөц, тээвэр-логистик, инженерийн дэд бүтцийн суурь судалгаанд үндэслэсэн орон зайн төлөвлөлт.": {
+  "en": "Spatial planning based on baseline studies of mineral reserves, transport and logistics, and engineering infrastructure.",
+  "zh-CN": "以矿产储量、交通物流及工程基础设施基础研究为依据的空间规划。"
+ },
+ "Эрхэм зорилго": {
+  "en": "Mission",
+  "zh-CN": "使命"
+ },
+ "Эрчим хүч, ус, байгаль орчны менежмент, үйлдвэрийн хотын үйлчилгээг нэгтгэсэн шийдэл.": {
+  "en": "A solution combining energy, water, environmental management and industrial city services.",
+  "zh-CN": "融合能源、水务、环境管理及工业城市服务的解决方案。"
+ },
+ "Эрчим хүч, ус, бохир ус, ложистикийн суурь шийдэл.": {
+  "en": "Basic solutions for energy, water, wastewater and logistics.",
+  "zh-CN": "能源、供水、污水处理及物流的基础解决方案。"
+ },
+ "Эрэлт, нийлүүлэлт, логистикийг уялдуулж, бүтээгдэхүүнийг дотоод болон гадаад зах зээлтэй холбоно.": {
+  "en": "We align supply, demand and logistics, and connect products with domestic and foreign markets.",
+  "zh-CN": "协调供需与物流，将产品与国内外市场相连接。"
+ },
+ "Эх сурвалж: МҮТПНХ-ны ирүүлсэн танилцуулга. Зураг дээр дарж томоор үзнэ үү.": {
+  "en": "Source: presentation provided by MIPA. Click the image to enlarge.",
+  "zh-CN": "来源：MIPA提供的介绍材料。点击图片查看大图。"
+ },
+ "Эх сурвалж: ҮТП-ийн байршлын зураглал, УИХ-ын 2024 оны 64 дүгээр тогтоолын холбогдох баримт бичиг.": {
+  "en": "Source: ITP location map and related documents of State Great Khural Resolution No. 64 of 2024.",
+  "zh-CN": "来源：工业技术园区布局图及国家大呼拉尔2024年第64号决议相关文件。"
+ },
+ "Эх сурвалжийг үзэх ↗": {
+  "en": "View the source ↗",
+  "zh-CN": "查看来源 ↗"
+ },
+ "Юнион бюлдинг": {
+  "en": "Union Building",
+  "zh-CN": "Union大厦"
+ },
+ "Юнион бюлдинг оффис, В блок 401 тоот": {
+  "en": "Union Building office, Block B, No. 401",
+  "zh-CN": "Union大厦办公楼B座401室"
+ },
+ "Яамны вебсайтын видео": {
+  "en": "Video from the ministry's website",
+  "zh-CN": "部委网站视频"
+ },
+ "бохир усыг цэвэрлэх хүчин чадалтай.": {
+  "en": "wastewater per day.",
+  "zh-CN": "污水的处理能力。"
+ },
+ "гаргахад тавигдах шаардлага": {
+  "en": "requirements for submission",
+  "zh-CN": "提交要求"
+ },
+ "талуудын чиг үүрэг": {
+  "en": "roles of the parties",
+  "zh-CN": "各方职责"
+ },
+ "татвараас чөлөөлөх харилцаанд оролцогч": {
+  "en": "participants in tax exemption",
+  "zh-CN": "免税事务参与方"
+ },
+ "татвараас чөлөөлөх үйл ажиллагаа": {
+  "en": "tax exemption procedure",
+  "zh-CN": "免税程序"
+ },
+ "хэсгээс харж болно.": {
+  "en": "section of the Association's website.",
+  "zh-CN": "栏目中查看。"
+ },
+ "ҮЙЛ АЖИЛЛАГАА": {
+  "en": "ACTIVITIES",
+  "zh-CN": "业务"
+ },
+ "ҮЙЛ АЖИЛЛАГААНЫ ЧИГЛЭЛ": {
+  "en": "AREAS OF ACTIVITY",
+  "zh-CN": "业务方向"
+ },
+ "ҮЙЛДВЭРЛЭЛ · ТЕХНОЛОГИ · БҮСЧИЛСЭН ХӨГЖИЛ": {
+  "en": "INDUSTRY · TECHNOLOGY · REGIONAL DEVELOPMENT",
+  "zh-CN": "产业 · 技术 · 区域发展"
+ },
+ "ҮЙЛДВЭРЛЭЛ · ТЕХНОЛОГИ · ХАМТЫН АЖИЛЛАГАА": {
+  "en": "INDUSTRY · TECHNOLOGY · COOPERATION",
+  "zh-CN": "产业 · 技术 · 合作"
+ },
+ "ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРК": {
+  "en": "INDUSTRIAL AND TECHNOLOGY PARK",
+  "zh-CN": "工业技术园区"
+ },
+ "ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРК БАЙГУУЛАХ ЗОРИУЛАЛТААР ГАЗРЫГ УЛСЫН ТУСГАЙ ХЭРЭГЦЭЭНД АВЛАА": {
+  "en": "LAND TAKEN FOR SPECIAL STATE NEEDS TO ESTABLISH INDUSTRIAL AND TECHNOLOGY PARKS",
+  "zh-CN": "为建设工业技术园区征收国家特殊需要用地"
+ },
+ "ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРКИЙН ХӨГЖЛИЙН ФОРУМ": {
+  "en": "INDUSTRIAL AND TECHNOLOGY PARK DEVELOPMENT FORUM",
+  "zh-CN": "工业技术园区发展论坛"
+ },
+ "ҮЙЛДВЭРЛЭЛ, ТЕХНОЛОГИЙН ПАРКИЙН ЭРХ ЗҮЙН БАЙДЛЫН ТУХАЙ": {
+  "en": "ON THE LEGAL STATUS OF INDUSTRIAL AND TECHNOLOGY PARKS",
+  "zh-CN": "工业技术园区法律地位法"
+ },
+ "ҮЙЛДВЭРЛЭЛИЙН НЭГДСЭН СИСТЕМҮҮД": {
+  "en": "INTEGRATED PRODUCTION SYSTEMS",
+  "zh-CN": "一体化生产体系"
+ },
+ "ҮЙЛЧИЛГЭЭНИЙ ЗАГВАР": {
+  "en": "SERVICE MODEL",
+  "zh-CN": "服务模式"
+ },
+ "ҮНДСЭН ГИШҮҮД": {
+  "en": "CORE MEMBERS",
+  "zh-CN": "核心会员"
+ },
+ "ҮНДСЭН ГИШҮҮН": {
+  "en": "CORE MEMBER",
+  "zh-CN": "核心会员"
+ },
+ "ҮТП эдийн засагт үзүүлэх нөлөө.": {
+  "en": "The economic impact of ITPs.",
+  "zh-CN": "工业技术园区的经济影响。"
+ },
+ "ҮТП-Н ХУУЛЬ ЭРХ ЗҮЙН ОРЧИН": {
+  "en": "LEGAL FRAMEWORK OF ITPs",
+  "zh-CN": "工业技术园区法律环境"
+ },
+ "ҮТП-ийн": {
+  "en": "ITP",
+  "zh-CN": "工业技术园区"
+ },
+ "ҮТП-ийн Зөвлөх үйлчилгээ": {
+  "en": "ITP advisory services",
+  "zh-CN": "工业技术园区咨询服务"
+ },
+ "ҮТП-ийн байршил ба УИХ-ын 64 дүгээр тогтоол": {
+  "en": "ITP locations and State Great Khural Resolution No. 64",
+  "zh-CN": "工业技术园区布局与国家大呼拉尔第64号决议"
+ },
+ "ҮТП-н байршлын зураглал": {
+  "en": "ITP location map",
+  "zh-CN": "工业技术园区布局图"
+ },
+ "ҮТП-н хууль эрх зүйн орчин": {
+  "en": "Legal framework of ITPs",
+  "zh-CN": "工业技术园区法律环境"
+ },
+ "Үйл ажиллагааны чиглэл:": {
+  "en": "Areas of activity:",
+  "zh-CN": "业务方向："
+ },
+ "Үйлдвэрийн дэд бүтэц, эрчим хүч, ус хангамж, логистикийн судалгааг хийж, үйлдвэрлэл технологийн паркийн нарийвчилсан төлөвлөгөө боловсруулна.": {
+  "en": "We study industrial infrastructure, energy, water supply and logistics, and prepare a detailed plan for the industrial and technology park.",
+  "zh-CN": "开展工业基础设施、能源、供水及物流研究，编制工业技术园区详细规划。"
+ },
+ "Үйлдвэрлэл, боомт болон хотын зах зээлтэй холбогдох байршлын давуу тал.": {
+  "en": "A location advantage connected to production, a port and the city market.",
+  "zh-CN": "兼具生产、港口及城市市场的区位优势。"
+ },
+ "Үйлдвэрлэл, технологи, судалгаа болон тоног төхөөрөмжийн хамтын ажиллагааны түншүүд.": {
+  "en": "Partners in production, technology, research and equipment cooperation.",
+  "zh-CN": "在生产、技术、研究及设备方面开展合作的伙伴。"
+ },
+ "Үйлдвэрлэл, технологийн парк болон бүс нутгийн тогтвортой хөгжлийг судалгаа, мэдлэг, технологиор дэмждэг Монгол Улсын мэдлэг, хамтын ажиллагааны тэргүүлэх платформ болно.": {
+  "en": "To become Mongolia's leading knowledge and cooperation platform supporting industrial and technology parks and sustainable regional development through research, knowledge and technology.",
+  "zh-CN": "通过研究、知识和技术支持工业技术园区及区域可持续发展，成为蒙古国领先的知识与合作平台。"
+ },
+ "Үйлдвэрлэл, технологийн парк нь татвар, эрх зүйн таатай орчин, иж бүрэн инженерийн дэд бүтэц бүхий үйлдвэрлэлийн платформ бөгөөд орчин үеийн хот төлөвлөлттэй уялдсан цогцолбор юм.": {
+  "en": "An industrial and technology park is a production platform with a favourable tax and legal environment and complete engineering infrastructure, integrated with modern urban planning.",
+  "zh-CN": "工业技术园区是具有优惠税收和法律环境、完善工程基础设施的生产平台，是与现代城市规划相融合的综合体。"
+ },
+ "Үйлдвэрлэл, технологийн парк нь эрдэс баялаг, хөдөө аж ахуйн нөөцөд тулгуурласан үйлдвэрлэлийн гинжин хэлхээ, хүний хөгжил, байгалийн засаглалыг бүхэлд нь агуулсан амьд систем юм.": {
+  "en": "An industrial and technology park is a living system that brings together production chains based on mineral and agricultural resources, human development and stewardship of nature.",
+  "zh-CN": "工业技术园区是一个有机系统，涵盖以矿产和农牧业资源为基础的产业链、人的发展以及自然治理。"
+ },
+ "Үйлдвэрлэл, технологийн паркийн хууль": {
+  "en": "Law on Industrial and Technology Parks",
+  "zh-CN": "工业技术园区法"
+ },
+ "Үйлдвэрлэл, технологийн паркийн хөгжилд чиглэсэн бодлого, шийдлийн талаар хэлэлцүүлэг өрнүүллээ": {
+  "en": "A discussion was held on policies and solutions for the development of industrial and technology parks",
+  "zh-CN": "举行了关于工业技术园区发展政策与解决方案的研讨"
+ },
+ "Үйлдвэрлэл, технологийн паркийн хөгжилд чиглэсэн бодлого, шийдлийн талаар хэлэлцүүлэг өрнүүллээ.": {
+  "en": "A discussion was held on policies and solutions for the development of industrial and technology parks.",
+  "zh-CN": "举行了关于工业技术园区发展政策与解决方案的研讨。"
+ },
+ "Үйлдвэрлэл, технологийн паркт үзүүлэх төрийн болон татварын дэмжлэг.": {
+  "en": "State and tax support for industrial and technology parks.",
+  "zh-CN": "国家对工业技术园区的扶持及税收支持。"
+ },
+ "Үйлдвэрлэл, технологийн паркуудын байршлыг УИХ-ын 64-р тогтоолоор батлуулах ажилд оролцсон.": {
+  "en": "We took part in the work to have the locations of industrial and technology parks approved by State Great Khural Resolution No. 64.",
+  "zh-CN": "参与了推动国家大呼拉尔第64号决议批准工业技术园区布局的工作。"
+ },
+ "Үйлдвэрлэл, технологийн паркуудын байршлыг эрдэс баялаг, хөдөө аж ахуйн нөөц, дэд бүтэц болон бүс нутгийн хөгжлийн уялдаанд тулгуурлан төлөвлөсөн зураглал.": {
+  "en": "A map of industrial and technology park locations, planned on the basis of mineral and agricultural resources, infrastructure and regional development.",
+  "zh-CN": "以矿产和农牧业资源、基础设施及区域发展协调为依据规划的工业技术园区布局图。"
+ },
+ "Үйлдвэрлэл, технологийн паркуудын мэдээлэл": {
+  "en": "Information on industrial and technology parks",
+  "zh-CN": "工业技术园区信息"
+ },
+ "Үйлдвэрлэл, технологийн паркуудын хөгжлийг бодлого, хөрөнгө оруулалт, мэдлэг ба түншлэлээр дэмжих нэгдсэн сүлжээ.": {
+  "en": "A united network supporting the development of industrial and technology parks through policy, investment, knowledge and partnership.",
+  "zh-CN": "通过政策、投资、知识和合作支持工业技术园区发展的统一网络。"
+ },
+ "Үйлдвэрлэл, үйлчилгээ, ложистикийг уялдуулсан паркын байршлууд.": {
+  "en": "Park locations that combine production, services and logistics.",
+  "zh-CN": "融合生产、服务与物流的园区布局。"
+ },
+ "Үйлдвэрлэлийн зохицуулалт, төрийн дэмжлэгийн асуудлаар төртэй шуурхай харилцах боломж": {
+  "en": "Fast communication with the government on production regulation and state support",
+  "zh-CN": "在生产监管和国家扶持问题上与政府快速沟通"
+ },
+ "Үйлдвэрлэлийн нэгдсэн систем": {
+  "en": "Integrated production system",
+  "zh-CN": "一体化生产体系"
+ },
+ "Үйлдвэрлэлийн паркын төлөвлөлтөд дэд бүтэц, эрчим хүч, усны менежмент, ложистик, хөрөнгө оруулагчийн үйлчилгээ зэрэг бүрэлдэхүүнийг цогцоор нь авч үздэг.": {
+  "en": "Industrial park planning considers infrastructure, energy, water management, logistics and investor services as a whole.",
+  "zh-CN": "工业园区规划将基础设施、能源、水资源管理、物流及投资者服务等要素作为整体统筹考虑。"
+ },
+ "Үйлдвэрлэлийн системийг технологийн шийдэлтэй холбох нь": {
+  "en": "Linking production systems with technology solutions",
+  "zh-CN": "将生产体系与技术方案相结合"
+ },
+ "Үйлдвэрлэлийн системүүд": {
+  "en": "Production systems",
+  "zh-CN": "生产体系"
+ },
+ "Үйлдвэрлэлийн стратеги": {
+  "en": "Production strategy",
+  "zh-CN": "生产战略"
+ },
+ "Үйлдвэрлэлийн тэргүүлэх чиглэлүүд:": {
+  "en": "Priority production areas:",
+  "zh-CN": "重点生产方向："
+ },
+ "Үйлдвэрлэлийн хотын нэгдсэн төлөвлөлт, дэд бүтэц ба хөрөнгө оруулагчдад үзүүлэх үйлчилгээний туршлага.": {
+  "en": "Experience in integrated industrial city planning, infrastructure and investor services.",
+  "zh-CN": "工业城市一体化规划、基础设施及投资者服务的经验。"
+ },
+ "Үйлдвэрүүдийн харилцаа, нэмүү өртөг, ханган нийлүүлэлтийг хамтад нь төлөвлөх чиглэлүүд.": {
+  "en": "Areas for planning factory relations, added value and supply chains together.",
+  "zh-CN": "统筹规划企业间关系、附加值及供应链的方向。"
+ },
+ "Үйлчилгээ": {
+  "en": "Services",
+  "zh-CN": "服务"
+ },
+ "Үндсэн илтгэл \"Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай хуулийн хэрэгжилт, хөрш туршлага\"": {
+  "en": "Keynote: \"Implementation of the Law on the Legal Status of Industrial and Technology Parks, and neighbouring countries' experience\"",
+  "zh-CN": "主旨演讲：“《工业技术园区法律地位法》的实施及邻国经验”"
+ },
+ "Үндэсний стратеги төлөвлөлт": {
+  "en": "National strategic planning",
+  "zh-CN": "国家战略规划"
+ },
+ "Үндэсний, бүс нутгийн болон орон нутгийн хөгжлийн уялдаа, кластер, үйлдвэрлэлийн байршил, эдийн засгийн коридорын судалгаа.": {
+  "en": "Studies on alignment of national, regional and local development, clusters, production locations and economic corridors.",
+  "zh-CN": "关于国家、区域及地方发展协调、产业集群、生产布局及经济走廊的研究。"
+ },
+ "Үнэт зүйлс": {
+  "en": "Values",
+  "zh-CN": "价值观"
+ },
+ "Үнэт металл, өнгөт төмөрлөг, газрын ховор элемент": {
+  "en": "Precious metals, non-ferrous metals and rare earth elements",
+  "zh-CN": "贵金属、有色金属及稀土元素"
+ },
+ "Үр тариа боловсруулах, хальслах, гурил үйлдвэрлэх": {
+  "en": "Grain processing, hulling and flour milling",
+  "zh-CN": "粮食加工、脱壳及面粉生产"
+ },
+ "Үр тариа, гурил, тэжээл, эрчимжсэн мал аж ахуй": {
+  "en": "Grain, flour, feed and intensive livestock farming",
+  "zh-CN": "粮食、面粉、饲料及集约化畜牧业"
+ },
+ "Үүнд:": {
+  "en": "These include:",
+  "zh-CN": "包括："
+ },
+ "Өмнөговь": {
+  "en": "Umnugovi",
+  "zh-CN": "Umnugovi"
+ },
+ "Өмнөговь · Цогтцэций": {
+  "en": "Umnugovi · Tsogttsetsii",
+  "zh-CN": "Umnugovi · Tsogttsetsii"
+ },
+ "Өнөөдрийн байдлаар цахилгаан хангамж 30 хувь, дулаан хангамж 23 хувь, авто зам 20 хувь, инженерийн шугам сүлжээ 18 хувь, холбоо хангамж 60 хувийн гүйцэтгэлтэй тус тус хийгдэж байна.": {
+  "en": "To date, power supply is 30% complete, heat supply 23%, roads 20%, engineering networks 18% and communications 60%.",
+  "zh-CN": "截至目前，供电工程完成30%，供热23%，道路20%，工程管网18%，通信60%。"
+ },
+ "“МОНГОЛ УЛСАД АЖ ҮЙЛДВЭРИЙГ ХӨГЖҮҮЛЭХ СТРАТЕГИ /ХҮНД ҮЙЛДВЭРТ АНХААРАХ НЬ/” СЭДЭВТ МЭДЛЭГ ХУВААЛЦАХ ХӨТӨЛБӨР ЭХЭЛЛЭЭ": {
+  "en": "KNOWLEDGE-SHARING PROGRAMME \"STRATEGY FOR INDUSTRIAL DEVELOPMENT IN MONGOLIA (FOCUSING ON HEAVY INDUSTRY)\" LAUNCHED",
+  "zh-CN": "“蒙古国工业发展战略（聚焦重工业）”知识分享项目启动"
+ },
+ "“МОНГОЛЫН ҮЙЛДВЭР ТЕХНОЛОГИЙН ПАРКУУДЫН НЭГДСЭН ХОЛБОО” ГҮТББ ХАМТЫН АЖИЛЛАГААНЫ САНАМЖ БИЧИГ ҮЗЭГЛЭЛЭЭ": {
+  "en": "MEMORANDUM OF COOPERATION INITIALLED WITH THE \"MONGOLIAN INDUSTRIAL TECHNOLOGY PARKS ASSOCIATION\"",
+  "zh-CN": "与“蒙古工业技术园区联合会”草签合作备忘录"
+ },
+ "“Монгол улсад аж үйлдвэрийг хөгжүүлэх стратеги /хүнд үйлдвэрт анхаарах нь/” сэдэвт мэдлэг хуваалцах хөтөлбөр эхэллээ": {
+  "en": "Knowledge-sharing programme \"Strategy for industrial development in Mongolia (focusing on heavy industry)\" launched",
+  "zh-CN": "“蒙古国工业发展战略（聚焦重工业）”知识分享项目启动"
+ },
+ "“Эрдэнэс Монгол” 🔰БНСУ-ын Чонбук их сургуулийн тэтгэлгээр 500 инженер бэлтгэнэ": {
+  "en": "\"Erdenes Mongol\" 🔰 500 engineers to be trained with scholarships at Jeonbuk National University, Republic of Korea",
+  "zh-CN": "“Erdenes Mongol” 🔰 将借助韩国全北国立大学奖学金培养500名工程师"
+ },
+ "“Эрх зүйн шинэчлэл – Хөгжлийн татах хүч” уриатай “ITP ФОРУМ–2025” арга хэмжээ Төрийн ордны Чингис хаан танхимд эхэлсэн. (2025/06/10)": {
+  "en": "The \"ITP FORUM 2025\" under the motto \"Legal reform – a driving force for development\" opened in the Chinggis Khaan Hall of the State Palace (10 June 2025).",
+  "zh-CN": "以“法律改革——发展的驱动力”为主题的“ITP论坛2025”在国家宫成吉思汗厅开幕（2025年6月10日）。"
+ },
+ "🔰БНСУ-ын Чонбук их сургуулийн тэтгэлгээр 500 инженер бэлтгэнэ": {
+  "en": "🔰 500 engineers to be trained with scholarships at Jeonbuk National University, Republic of Korea",
+  "zh-CN": "🔰 将借助韩国全北国立大学奖学金培养500名工程师"
+ }
+}

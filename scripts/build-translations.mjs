@@ -3,15 +3,18 @@
 // Run after a build:  npx next build && npm run translations
 // (With NEXT_DIST_DIR set, it reads that build folder instead of .next.)
 // Translations already in public/i18n are kept; only new texts are sent to the translator.
+// To correct a translation, add or edit it in src/content/i18n-reviewed.json and run this again.
 import fs from "node:fs";
 import path from "node:path";
 import { load } from "cheerio";
-import { HAS_CYRILLIC, TARGET_LANGS, dictionaryFile, translateTexts } from "../src/lib/translation.ts";
+import { HAS_CYRILLIC, TARGET_LANGS, dictionaryFile, finish, translateTexts } from "../src/lib/translation.ts";
 
 const root = path.join(import.meta.dirname, "..");
 const appDir = path.join(root, process.env.NEXT_DIST_DIR || ".next", "server", "app");
 const outDir = path.join(root, "public", "i18n");
 const pages = JSON.parse(fs.readFileSync(path.join(root, "src/content/pages.json"), "utf8"));
+// Hand-reviewed translations: { "<Mongolian text>": { "en": "...", "zh-CN": "..." } }
+const reviewed = JSON.parse(fs.readFileSync(path.join(root, "src/content/i18n-reviewed.json"), "utf8"));
 
 // Same rules as the in-page translator: text nodes outside scripts and .notranslate, trimmed
 const SKIP = "script,style,noscript,textarea,code,iframe,svg,.notranslate,[translate=no]";
@@ -78,11 +81,12 @@ for (const lang of TARGET_LANGS) {
   const dir = path.join(outDir, lang);
   fs.mkdirSync(dir, { recursive: true });
 
-  // Reuse what was translated before
+  // Reuse what was translated before; hand-reviewed translations always win over machine ones
   const known = new Map();
   for (const f of fs.readdirSync(dir)) {
-    for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))) known.set(k, v);
+    for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))) known.set(k, finish(lang, v));
   }
+  for (const [k, v] of Object.entries(reviewed)) if (v[lang]) known.set(k, v[lang]);
   const all = new Set([...Object.values(routes)].flatMap((s) => [...s]));
   const missing = [...all].filter((t) => !known.has(t));
   console.log(`${lang}: ${all.size} texts, ${missing.length} to translate`);
