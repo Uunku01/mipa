@@ -27,14 +27,41 @@ export function allRoutes(): string[] {
   return Object.keys(pages);
 }
 
-// Tilda page titles that aren't fit to show as a heading
+// Tilda page titles that aren't fit to show as a heading or in search results
+// (placeholders, English names, whole titles in capitals)
 const TITLE_OVERRIDES: Record<string, string> = {
   "/mnmainblog": "Мэдээ, мэдээлэл",
   "/mnabout": "Бидний тухай",
+  "/mnitp-2025": "ITP Форум-2025 боллоо",
+  "/mnpdacconference2025": "PDAC 2025 олон улсын уул уурхайн чуулган",
+  "/mnmemorandumofcooperationbetweentheuniversityoffinanceandeconomics":
+    "Санхүү эдийн засгийн их сургууль, МҮТПНХ хамтын ажиллагааны санамж бичиг байгууллаа",
+  "/mn/theunitedassociationofmongoliasindustrialandtechnological":
+    "МҮТПНХ болон «Монголын логистикийн холбоо» хамтран ажиллах санамж бичиг байгууллаа",
+  "/mn/uildervtechnologypark": "Үйлдвэрлэл, технологийн парк байгуулах зориулалтаар газрыг улсын тусгай хэрэгцээнд авлаа",
+  "/onapprovalofproceduresextensionoftax": "Татвар төлөх хугацааг сунгах, хэсэгчлэн төлүүлэх, татвараас чөлөөлөх журам",
 };
 
 export function pageTitle(page: PageContent) {
   return TITLE_OVERRIDES[page.route] ?? page.title;
+}
+
+// The page's own description, or the start of its text when it has none (or only repeats the title)
+export function pageDescription(page: PageContent) {
+  const own = page.description.trim();
+  if (own && own.toLowerCase() !== page.title.trim().toLowerCase() && own.length > 40) return own;
+  const text = page.blocks
+    .map((b) => (b.kind === "form" ? "" : b.html))
+    .join(" ")
+    .replace(/<br\s*\/?>/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, "&")
+    .replace(/&[a-z]+;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const body = text.startsWith(page.title) ? text.slice(page.title.length).trim() : text;
+  return body.length > 160 ? body.slice(0, 157).replace(/\s+\S*$/, "") + "…" : body || pageTitle(page);
 }
 
 // The page whose card list links here (e.g. a park's "Хүнд үйлдвэрийн парк"), for the back link

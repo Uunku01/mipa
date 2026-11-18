@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { LOGO } from "@/content/site";
+import { LOGO_ON_DARK } from "@/content/site";
+import { SITE_URL } from "@/lib/siteUrl";
 import "./globals.css";
 
-// Absolute URLs for social preview images: NEXT_PUBLIC_SITE_URL if set, else the Vercel production domain
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо",
-  description: "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо (МҮТПНХ). Нөөцийн стратеги — Үйлдвэрлэлийн стратеги — Зах зээлийн стратеги.",
-  icons: { icon: LOGO },
+  metadataBase: new URL(SITE_URL),
+  title: { default: "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо", template: "%s | МҮТПНХ" },
+  description:
+    "Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо (МҮТПНХ, MIPA): үйлдвэрлэл, технологийн паркуудын хөгжил, бодлого, хамтын ажиллагаа. Нөөцийн стратеги — Үйлдвэрлэлийн стратеги — Зах зээлийн стратеги.",
+  applicationName: "МҮТПНХ",
+  // Browser and search-result icons come from app/icon.png and app/apple-icon.png: the white logo
+  // on the dark brand colour, so it doesn't vanish on light backgrounds.
+  openGraph: { type: "website", locale: "mn_MN", siteName: "МҮТПНХ", images: [LOGO_ON_DARK] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,6 +1,8 @@
 // Shared site data: navigation, contact details and logo.
 
 export const LOGO = "/images/3564-6261-4230-b462-623734323431-f17848a2-a564-4f44-a.png";
+// The same white logo on the dark brand colour, for places with a light background (search results, shares)
+export const LOGO_ON_DARK = "/logo-dark.png";
 
 export const CONTACT = {
   phone: "+976 9900 1718",
