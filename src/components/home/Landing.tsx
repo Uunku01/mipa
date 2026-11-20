@@ -107,7 +107,9 @@ export function Landing() {
         </div>
       </section>
 
-      <section className="hs hs-tint">
+      <PartnerMarquee />
+
+      <section className="hs">
         <div className="mp-wrap">
           <SectionHead eyebrow={NEWS.eyebrow} title="Сүүлийн мэдээ" more={{ label: "Бүх мэдээ", href: "/news" }} />
           <div className="hs-news">
@@ -123,8 +125,6 @@ export function Landing() {
           </div>
         </div>
       </section>
-
-      <PartnerMarquee />
 
       <section className="hs-cta">
         <div className="mp-wrap">
