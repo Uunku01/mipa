@@ -3,6 +3,7 @@ import { ABOUT, HERO, MEMBERSHIP, NEWS, SERVICES } from "@/content/home";
 import { HEAVY_PARKS, LIGHT_PARKS } from "@/content/parks";
 import { CONTACT } from "@/content/site";
 import { SmartLink } from "@/components/SmartLink";
+import { PartnerMarquee } from "./PartnerMarquee";
 import { Purpose, Shortcuts } from "./Sections";
 
 // The home page: a short overview of every section, each leading to its own page.
@@ -122,6 +123,8 @@ export function Landing() {
           </div>
         </div>
       </section>
+
+      <PartnerMarquee />
 
       <section className="hs-cta">
         <div className="mp-wrap">
