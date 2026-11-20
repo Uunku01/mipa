@@ -2421,3 +2421,99 @@ html[data-translating] body {
 .hs .hs-shortcuts {
   padding: 0;
 }
+
+/* ---------- Motion (see components/Motion.tsx) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.6s ease var(--reveal-delay, 0ms),
+    transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+.site-header {
+  transition: box-shadow 0.25s ease, background 0.25s ease;
+}
+.site-header.is-scrolled {
+  box-shadow: 0 6px 24px #0412234d;
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.home-hero-inner > * {
+  animation: rise-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.home-hero-inner > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+.home-hero-inner > :nth-child(3) {
+  animation-delay: 0.16s;
+}
+.home-hero-inner > :nth-child(4) {
+  animation-delay: 0.24s;
+}
+.stats {
+  animation: rise-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.35s both;
+}
+.page-head > div > * {
+  animation: rise-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.page-head > div > :nth-child(2) {
+  animation-delay: 0.06s;
+}
+.page-head > div > :nth-child(3) {
+  animation-delay: 0.12s;
+}
+.button,
+.hs-more,
+.page-tabs a,
+.site-nav > a {
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+.button:hover {
+  transform: translateY(-1px);
+}
+.hs-more span,
+.hs-card-more {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.hs-more:hover span,
+.hs-card:hover .hs-card-more {
+  transform: translateX(4px);
+}
+.hs-news-card img,
+.pk-image img {
+  transition: transform 0.5s ease;
+}
+.hs-news-card:hover img,
+.pk-card:hover .pk-image img {
+  transform: scale(1.04);
+}
+.hs-news-card,
+.pk-image {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
