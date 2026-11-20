@@ -32,7 +32,7 @@ export function TildaPage({ page }: { page: PageContent }) {
       {!ownHeading && (
         <header className="page-head">
           <div>
-            <Link href={back.route} className="page-back">
+            <Link href={back.route} className="page-back" data-nosnippet>
               ← {back.title}
             </Link>
             <h1>{title}</h1>
@@ -61,7 +61,7 @@ export function TildaPage({ page }: { page: PageContent }) {
           return (
             <section key={b.id} className="tb tb-cover">
               <div className="tb-cover-inner" dangerouslySetInnerHTML={{ __html: plain(b.html) }} />
-              <Link href={back.route} className="page-back page-back-light">
+              <Link href={back.route} className="page-back page-back-light" data-nosnippet>
                 ← {back.title}
               </Link>
             </section>

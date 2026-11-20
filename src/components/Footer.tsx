@@ -2,7 +2,7 @@ import { CONTACT } from "@/content/site";
 
 export function Footer() {
   return (
-    <footer className="site-footer" id="contact">
+    <footer className="site-footer" id="contact" data-nosnippet>
       <div className="footer-grid">
         <div>
           <h2>Бидэнтэй холбогдох</h2>

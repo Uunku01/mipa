@@ -23,7 +23,7 @@ export function Header() {
   const active = pathname === "/" ? VIEW_MENU[hash] : undefined;
 
   return (
-    <header className="site-header">
+    <header className="site-header" data-nosnippet>
       <div className="site-header-inner">
         <Link href="/" className="site-logo" aria-label="МҮТП">
           <img src={LOGO} alt="МҮТП" />

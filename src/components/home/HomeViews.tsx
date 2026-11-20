@@ -145,7 +145,7 @@ export function HomeViews() {
     <>
       <section className="viewbar">
         <div>
-          <a className="viewbar-back" href="#home">
+          <a className="viewbar-back" href="#home" data-nosnippet>
             Нүүр хуудас
           </a>
           <h1>{view.title}</h1>

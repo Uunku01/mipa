@@ -51,7 +51,7 @@ export function ParkDirectory({ data }: { data: Directory }) {
     <main className="tilda-page">
       <header className="page-head">
         <div>
-          <Link href="/#mipa-parks" className="page-back">
+          <Link href="/#mipa-parks" className="page-back" data-nosnippet>
             ← {data.crumb}
           </Link>
           <p className="page-eyebrow">{data.eyebrow}</p>

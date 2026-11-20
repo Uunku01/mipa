@@ -7,7 +7,7 @@ export function AmataPage() {
     <main className="tilda-page">
       <header className="page-head">
         <div>
-          <Link href="/#mipa-parks" className="page-back">
+          <Link href="/#mipa-parks" className="page-back" data-nosnippet>
             ← {AMATA.crumb}
           </Link>
           <p className="page-eyebrow">{AMATA.eyebrow}</p>
