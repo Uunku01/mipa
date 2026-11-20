@@ -131,14 +131,16 @@ summary:focus-visible {
 }
 .site-nav > a.nav-contact {
   margin-left: 10px;
-  padding: 9px 16px;
-  background: var(--accent);
+  padding: 8px 16px;
+  border: 1px solid #ffffff4d;
   border-radius: 8px;
-  color: var(--navy);
+  color: #fff;
   font-weight: 600;
 }
 .site-nav > a.nav-contact:hover {
-  background: var(--accent-soft);
+  background: #fff;
+  border-color: #fff;
+  color: var(--navy);
 }
 .langs {
   display: flex;
@@ -237,7 +239,7 @@ summary:focus-visible {
   }
   .site-nav > a.nav-contact {
     margin: 16px 0 0;
-    border: 0;
+    border: 1px solid #ffffff4d;
     text-align: center;
   }
   .langs {
