@@ -3,30 +3,38 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { LANGS, LOGO, NAV, VIEW_MENU } from "@/content/site";
-import { useHash } from "@/lib/useHash";
+import { parkDirectoryOf } from "@/content/parks";
+import { LANGS, LOGO, NAV } from "@/content/site";
 import { PageTranslator, setLang, useLang } from "./Translate";
+
+const PARK_PAGES = new Set(["/mnhuinpark", "/mnlightindustrialpark", "/mnamatautp", "/mnuih64togtool"]);
+
+// Which menu item a page belongs to
+function sectionOf(pathname: string) {
+  if (PARK_PAGES.has(pathname) || parkDirectoryOf(pathname)) return "/parks";
+  return NAV.find((n) => pathname === n.href || pathname.startsWith(n.href + "/"))?.href;
+}
 
 export function Header() {
   const pathname = usePathname();
-  const hash = useHash();
   const shownLang = useLang();
   const [open, setOpen] = useState(false);
+  const active = sectionOf(pathname);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
 
-  // Home page views (#mipa-…) live on "/", so other pages link back there.
-  // Other hashes, like #contact, point at the current page.
-  const href = (h: string) => (h.startsWith("#mipa-") && pathname !== "/" ? `/${h}` : h);
-  const active = pathname === "/" ? VIEW_MENU[hash] : undefined;
-
   return (
     <header className="site-header" data-nosnippet>
       <div className="site-header-inner">
-        <Link href="/" className="site-logo" aria-label="МҮТП">
-          <img src={LOGO} alt="МҮТП" />
+        <Link href="/" className="site-logo">
+          <img src={LOGO} alt="" />
+          <span className="site-name">
+            Монголын үйлдвэрлэл технологийн
+            <br />
+            паркуудын нэгдсэн холбоо
+          </span>
         </Link>
         <button type="button" className="burger" aria-label="Цэс" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span />
@@ -35,10 +43,13 @@ export function Header() {
         </button>
         <nav className={`site-nav${open ? " open" : ""}`} onClick={(e) => (e.target as HTMLElement).closest("a") && setOpen(false)}>
           {NAV.map((item) => (
-            <a key={item.label} href={href(item.href)} aria-current={active === item.href ? "page" : undefined}>
+            <Link key={item.href} href={item.href} aria-current={active === item.href ? "page" : undefined}>
               {item.label}
-            </a>
+            </Link>
           ))}
+          <a href="#contact" className="nav-contact">
+            Холбоо барих
+          </a>
           <span className="langs notranslate" translate="no">
             {LANGS.map((l) => (
               <button

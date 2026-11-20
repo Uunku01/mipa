@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import { LOGO_ON_DARK } from "@/content/site";
 import { SITE_URL } from "@/lib/siteUrl";
 import "./globals.css";
+
+// Inter has the Mongolian letters Ө and Ү (cyrillic-ext)
+const inter = Inter({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -16,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="mn" suppressHydrationWarning>
+    <html lang="mn" className={inter.variable} suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );

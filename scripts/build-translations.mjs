@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { load } from "cheerio";
 import { HAS_CYRILLIC, TARGET_LANGS, dictionaryFile, finish, translateTexts } from "../src/lib/translation.ts";
+import { SECTIONS } from "../src/content/sections.ts";
 
 const root = path.join(import.meta.dirname, "..");
 const appDir = path.join(root, process.env.NEXT_DIST_DIR || ".next", "server", "app");
@@ -36,8 +37,8 @@ function textsOf(html) {
   return out;
 }
 
-// The home page shows most of its views only in the browser, so also take every Mongolian text
-// written in the components and content files.
+// Some texts appear only after a click (more news, video lists, …), so the home page and the
+// news page also take every Mongolian text written in the components and content files.
 function textsInSource() {
   const out = new Set();
   const files = [];
@@ -65,11 +66,12 @@ function textsInSource() {
 
 const routes = { "/": textsOf(fs.readFileSync(path.join(appDir, "index.html"), "utf8")) };
 for (const t of textsInSource()) routes["/"].add(t);
-for (const route of Object.keys(pages)) {
+for (const route of [...SECTIONS.map((s) => s.route), ...Object.keys(pages)]) {
   const file = path.join(appDir, route.slice(1) + ".html");
   if (fs.existsSync(file)) routes[route] = textsOf(fs.readFileSync(file, "utf8"));
   else console.warn("not built:", route);
 }
+if (routes["/news"]) for (const t of textsInSource()) routes["/news"].add(t);
 
 // Text found on most pages (menu, footer) goes into common.json
 const counts = new Map();

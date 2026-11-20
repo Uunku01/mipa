@@ -11,6 +11,31 @@ const TEXT_TYPES = new Set(["106", "127", "1152", "3", "4", "22", "191", "849", 
 
 const plain = (html: string) => html.replace(/\sstyle="[^"]*"/g, "");
 
+// Hand-written blocks from the original site keep their layout but take the site's current colours
+const RECOLOR: Record<string, string> = {
+  "#167765": "#1a56a6",
+  "#087a68": "#1a56a6",
+  "#123542": "#0b2340",
+  "#103b4b": "#0b2340",
+  "#123b49": "#0b2340",
+  "#526870": "#5a6878",
+  "#536a72": "#5a6878",
+  "#7fa4a9": "#8a9bb0",
+  "#eef6ef": "#f3f6fa",
+  "#f8fbf7": "#f8fafc",
+  "#f5f8f5": "#f3f6fa",
+  "#edf5ef": "#f3f6fa",
+  "#f1f7f2": "#f3f6fa",
+  "#e9efeb": "#e6ecf3",
+  "#dbe6df": "#e1e7ef",
+  "#d6e3da": "#e1e7ef",
+  "#d7e4da": "#e1e7ef",
+  "#d4e2d8": "#e1e7ef",
+  "#dbeee8": "#e8f0fa",
+  "#b9e4d8": "#e9cf8f",
+};
+const recolor = (code: string) => code.replace(/#[0-9a-f]{6}/gi, (c) => RECOLOR[c.toLowerCase()] ?? c);
+
 function hasCover(block: Block | undefined) {
   return block?.kind === "html" && block.type === "18" && block.html.includes("<h1");
 }
@@ -52,8 +77,8 @@ export function TildaPage({ page }: { page: PageContent }) {
         if (b.kind === "custom") {
           return (
             <section key={b.id} className="tb tb-custom">
-              {b.css && <style dangerouslySetInnerHTML={{ __html: b.css }} />}
-              <div dangerouslySetInnerHTML={{ __html: b.html }} />
+              {b.css && <style dangerouslySetInnerHTML={{ __html: recolor(b.css) }} />}
+              <div dangerouslySetInnerHTML={{ __html: recolor(b.html) }} />
             </section>
           );
         }

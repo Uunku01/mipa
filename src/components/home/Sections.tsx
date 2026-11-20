@@ -6,7 +6,6 @@ import {
   DOMESTIC_PARTNERS,
   FOREIGN_PARTNERS,
   FORUM,
-  HERO,
   MANAGEMENT,
   MEMBERSHIP,
   POLICY,
@@ -21,42 +20,22 @@ import { AMATA, HEAVY_PARKS, LIGHT_PARKS, type Park } from "@/content/parks";
 import { SmartLink } from "@/components/SmartLink";
 import { ParkCard } from "@/components/parks/ParkDirectory";
 
-export function Hero() {
-  return (
-    <section className="hero" style={{ backgroundImage: `linear-gradient(90deg,#103442ee,#103442a8),url('${HERO.image}')` }}>
-      <div className="hero-inner">
-        <div className="hero-kicker">{HERO.kicker}</div>
-        <h1>{HERO.title}</h1>
-        <p>{HERO.lead}</p>
-        <div className="hero-actions">
-          {HERO.actions.map((a) => (
-            <a key={a.href} href={a.href} className={a.primary ? "button" : "button button-outline"}>
-              {a.label} <span aria-hidden>{a.icon}</span>
-            </a>
-          ))}
-        </div>
-        <p className="hero-note">{HERO.note}</p>
-      </div>
-    </section>
-  );
-}
-
 export function Shortcuts() {
   return (
-    <div className="shortcuts">
-      {SHORTCUTS.map((s) => (
-        <SmartLink key={s.href} href={s.href}>
-          <span>
-            <small>{s.tag}</small>
-            <strong>{s.title}</strong>
+    <section className="hs-shortcuts">
+      <div className="mp-wrap hs-cards">
+        {SHORTCUTS.map((s) => (
+          <SmartLink key={s.href} href={s.href} className="hs-card">
+            <small>{s.tag.replace(/^\d+ \/ /, "")}</small>
+            <h3>{s.title}</h3>
             <p>{s.text}</p>
-          </span>
-          <span className="shortcuts-arrow" aria-hidden>
-            ↗
-          </span>
-        </SmartLink>
-      ))}
-    </div>
+            <span className="hs-card-more" aria-hidden>
+              →
+            </span>
+          </SmartLink>
+        ))}
+      </div>
+    </section>
   );
 }
 

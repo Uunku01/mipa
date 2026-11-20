@@ -66,11 +66,16 @@ function protectNames(text: string) {
 
 // What actually goes to the translator: names in Latin letters, ҮТП as its English abbreviation
 function prepare(text: string) {
-  return protectNames(text).replace(/ҮТП/g, "ITP");
+  return protectNames(text.replace(/МҮТПНХ/g, "MIPA")).replace(/ҮТП/g, "ITP");
 }
 
 // Fixes to recurring machine-translation mistakes in this site's vocabulary
 export function finish(lang: Lang, text: string) {
+  // The association's abbreviation МҮТПНХ is MIPA in every language (it was coming back as
+  // "MITPNKH", or in Chinese as MIT)
+  text = text
+    .replace(/\s*\|?\s*(MITPNKH|麻省理工学院)\s*$/, " | MIPA")
+    .replace(/MITPNKH?|MUTPNH|麻省理工学院/g, "MIPA");
   if (lang === "en") return text.replace(/\bUTP\b/g, "ITP");
   // "Парк" here is an industrial park (园区), not a public park (公园); ҮТП is 工业技术园区
   if (lang === "zh-CN") return text.replace(/公园/g, "园区").replace(/\b[UI]TP\b/g, "工业技术园区");

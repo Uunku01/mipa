@@ -2704,7 +2704,7 @@
   "zh-CN": "重工业布局图所列的19个工业技术园区。"
  },
  "Хүнд үйлдвэрийн парк": {
-  "en": "Heavy industry park",
+  "en": "Heavy industry parks",
   "zh-CN": "重工业园区"
  },
  "Хүнд үйлдвэрийн паркууд": {
@@ -2772,7 +2772,7 @@
   "zh-CN": "轻工业政策执行协调局局长M. Dondogdorj介绍了轻工业领域举措——“白色黄金”全国运动，"
  },
  "Хөнгөн үйлдвэрийн парк": {
-  "en": "Light industry park",
+  "en": "Light industry parks",
   "zh-CN": "轻工业园区"
  },
  "Хөнгөн үйлдвэрийн паркууд": {
@@ -2924,8 +2924,8 @@
   "zh-CN": "Union大厦"
  },
  "Юнион бюлдинг оффис, В блок 401 тоот": {
-  "en": "Union Building office, Block B, No. 401",
-  "zh-CN": "Union大厦办公楼B座401室"
+  "en": "Union Building, Block B, Office 401",
+  "zh-CN": "联合大厦B座401室"
  },
  "Яамны вебсайтын видео": {
   "en": "Video from the ministry's website",
@@ -3202,5 +3202,89 @@
  "🔰БНСУ-ын Чонбук их сургуулийн тэтгэлгээр 500 инженер бэлтгэнэ": {
   "en": "🔰 500 engineers to be trained with scholarships at Jeonbuk National University, Republic of Korea",
   "zh-CN": "🔰 将借助韩国全北国立大学奖学金培养500名工程师"
+ },
+ "Монголын үйлдвэрлэл технологийн": {
+  "en": "Mongolian Industrial Technology",
+  "zh-CN": "蒙古工业技术"
+ },
+ "паркуудын нэгдсэн холбоо": {
+  "en": "Parks Association",
+  "zh-CN": "园区联合会"
+ },
+ "МҮТПНХ": {
+  "en": "MIPA",
+  "zh-CN": "MIPA"
+ },
+ "МҮТПНХ · MIPA": {
+  "en": "MIPA",
+  "zh-CN": "MIPA"
+ },
+ "Холбоо барих": {
+  "en": "Contact",
+  "zh-CN": "联系我们"
+ },
+ "Удирдлага": {
+  "en": "Management",
+  "zh-CN": "管理层"
+ },
+ "Холбооны тухай": {
+  "en": "About the association",
+  "zh-CN": "协会简介"
+ },
+ "Хууль эрх зүй": {
+  "en": "Legal framework",
+  "zh-CN": "法律框架"
+ },
+ "Сүхбаатар дүүрэг, 1-р хороо": {
+  "en": "Khoroo 1, Sukhbaatar District",
+  "zh-CN": "苏赫巴托尔区第1小区"
+ },
+ "Үүсгэн байгуулагдсан": {
+  "en": "Founded",
+  "zh-CN": "成立年份"
+ },
+ "Стратегийн чиглэл": {
+  "en": "Strategic directions",
+  "zh-CN": "战略方向"
+ },
+ "Үйлдвэрлэл, технологийн паркууд": {
+  "en": "Industrial technology parks",
+  "zh-CN": "工业技术园区"
+ },
+ "Холбооны гишүүн болох": {
+  "en": "Become a member",
+  "zh-CN": "成为协会会员"
+ },
+ "Холбооны бодлогын болон зөвлөх үйлчилгээ, паркийн хөгжлийн төлөвлөлт, судалгаа.": {
+  "en": "The association's policy and advisory services, park development planning and research.",
+  "zh-CN": "协会的政策与咨询服务、园区发展规划及研究。"
+ },
+ "Холбооны олон улсын хамтын ажиллагааны түнш байгууллагууд.": {
+  "en": "The association's international partner organizations.",
+  "zh-CN": "协会的国际合作伙伴机构。"
+ },
+ "Хүнд болон хөнгөн үйлдвэрийн үйлдвэрлэл, технологийн паркууд, байршлын зураглал, гадны туршлага.": {
+  "en": "Heavy and light industry technology parks, the location map and international experience.",
+  "zh-CN": "重工业和轻工业技术园区、布局图及国外经验。"
+ },
+ "Аж үйлдвэржилтийн үндэсний хорооны Ажлын алба CNCEC корпорацитай санамж бичиг байгуулав": {
+  "en": "The Secretariat of the National Industrialization Committee signed a memorandum with CNCEC",
+  "zh-CN": "国家工业化委员会秘书处与中国化学工程集团签署备忘录"
+ },
+ "Холбоо “Монголын логистикийн холбоо” НҮТББ-тай хамтран ажиллах санамж бичиг байгууллаа": {
+  "en": "MIPA signed a memorandum of cooperation with the Mongolian Logistics Association",
+  "zh-CN": "协会与蒙古物流协会签署合作备忘录"
+ },
+ "ITP Форум-2025 боллоо": {
+  "en": "ITP Forum 2025 was held",
+  "zh-CN": "工业技术园区论坛2025成功举办"
+ },
+ "Хөдөө аж ахуйн систем": {
+  "en": "Agricultural systems",
+  "zh-CN": "农业系统"
+ },
+ "Сүүлийн мэдээ": {
+  "en": "Latest news",
+  "zh-CN": "最新动态"
  }
 }

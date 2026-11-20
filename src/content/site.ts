@@ -15,32 +15,16 @@ export const CONTACT = {
 };
 
 export const NAV = [
-  { label: "Бидний тухай", href: "#mipa-about" },
-  { label: "Гишүүнчлэл", href: "#mipa-structure" },
-  { label: "Форум", href: "#mipa-forum" },
-  { label: "Мэдээ", href: "#mipa-news" },
-  { label: "Паркууд", href: "#mipa-parks" },
-  { label: "Үйлчилгээ", href: "#mipa-services" },
-  { label: "Хамтын ажиллагаа", href: "#mipa-international-partners" },
+  { label: "Бидний тухай", href: "/about" },
+  { label: "Паркууд", href: "/parks" },
+  { label: "Үйлчилгээ", href: "/services" },
+  { label: "Гишүүнчлэл", href: "/membership" },
+  { label: "Хамтын ажиллагаа", href: "/partners" },
+  { label: "Мэдээ", href: "/news" },
+  { label: "Форум", href: "/forum" },
 ];
 
-// Which top menu item is highlighted for each home page view
-export const VIEW_MENU: Record<string, string> = {
-  "mipa-about": "#mipa-about",
-  "mipa-management": "#mipa-about",
-  "mipa-policy": "#mipa-about",
-  "mipa-tax": "#mipa-about",
-  "mipa-structure": "#mipa-structure",
-  "mipa-forum": "#mipa-forum",
-  "mipa-news": "#mipa-news",
-  "mipa-parks": "#mipa-parks",
-  "mipa-services": "#mipa-services",
-  "mipa-systems": "#mipa-services",
-  "mipa-agri-cooperation": "#mipa-services",
-  "mipa-benefits": "#mipa-services",
-  "mipa-international-partners": "#mipa-international-partners",
-  "mipa-domestic-partners": "#mipa-international-partners",
-};
+export const ADDRESS = ["Сүхбаатар дүүрэг, 1-р хороо", "Юнион бюлдинг оффис, В блок 401 тоот"];
 
 // Mongolian pages are translated in place (see components/Translate.tsx)
 export const LANGS = [

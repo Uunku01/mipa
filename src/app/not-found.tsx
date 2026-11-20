@@ -6,8 +6,8 @@ export const metadata = { title: "Хуудас олдсонгүй | МҮТПНХ
 
 const LINKS = [
   { label: "Нүүр хуудас", href: "/" },
-  { label: "Мэдээ", href: "/#mipa-news" },
-  { label: "Паркууд", href: "/#mipa-parks" },
+  { label: "Мэдээ", href: "/news" },
+  { label: "Паркууд", href: "/parks" },
   { label: "Бидэнтэй холбогдох", href: "#contact" },
 ];
 
