@@ -3370,5 +3370,321 @@
  "ПАРКУУД": {
   "en": "PARKS",
   "zh-CN": "园区"
+ },
+ "Багануур ҮТП | МҮТПНХ": {
+  "en": "Baganuur ITP | MIPA",
+  "zh-CN": "巴嘎诺尔工业技术园区 | MIPA"
+ },
+ "Налайхын ҮТП | МҮТПНХ": {
+  "en": "Nalaikh ITP | MIPA",
+  "zh-CN": "纳来哈工业技术园区 | MIPA"
+ },
+ "Багахангай ҮТП | МҮТПНХ": {
+  "en": "Bagakhangai ITP | MIPA",
+  "zh-CN": "巴嘎杭爱工业技术园区 | MIPA"
+ },
+ "ITP Форум-2025 боллоо | МҮТПНХ": {
+  "en": "ITP Forum 2025 was held | MIPA",
+  "zh-CN": "工业技术园区论坛2025成功举办 | MIPA"
+ },
+ "Юнион бюлдинг оффис, В блок 401 тоот, 1-р хороо": {
+  "en": "Union Building, Block B, Office 401, Khoroo 1",
+  "zh-CN": "第1小区联合大厦B座401室"
+ },
+ "Улсын Их Хурлын Аж үйлдвэржилтийн бодлогын байнгын хороо | МҮТПНХ": {
+  "en": "Standing Committee on Industrialization Policy of the State Great Khural | MIPA",
+  "zh-CN": "国家大呼拉尔工业化政策常设委员会 | MIPA"
+ },
+ "МҮТПНХ болон «Монголын логистикийн холбоо» хамтран ажиллах санамж бичиг байгууллаа | МҮТПНХ": {
+  "en": "MIPA and the Mongolian Logistics Association signed a memorandum of cooperation | MIPA",
+  "zh-CN": "MIPA与蒙古物流协会签署合作备忘录 | MIPA"
+ },
+ "УИХ-ын дарга Д.Амарбаясгалан хаврын чуулган нээж, хот хөдөөгийн ялгааны өсөлтийг онцлов. | МҮТПНХ": {
+  "en": "Speaker D. Amarbayasgalan opened the spring session, highlighting the widening urban–rural gap | MIPA",
+  "zh-CN": "国家大呼拉尔主席D.阿玛尔巴雅斯嘎朗宣布春季会议开幕，强调城乡差距扩大 | MIPA"
+ },
+ "Үйлдвэрлэл, технологийн паркийн хөгжилд чиглэсэн бодлого, шийдлийн талаар хэлэлцүүлэг өрнүүллээ | МҮТПНХ": {
+  "en": "Discussion held on policies and solutions for industrial technology park development | MIPA",
+  "zh-CN": "就工业技术园区发展政策与解决方案举行研讨 | MIPA"
+ },
+ "Монголын үйлдвэр, технологийн паркийн удирдлагууд хууль эрх зүйн орчныг бэхжүүлэх талаар ярилцлаа | МҮТПНХ": {
+  "en": "Mongolian industrial technology park leaders discussed strengthening the legal framework | MIPA",
+  "zh-CN": "蒙古工业技术园区负责人就加强法律环境进行座谈 | MIPA"
+ },
+ "“Монгол улсад аж үйлдвэрийг хөгжүүлэх стратеги /хүнд үйлдвэрт анхаарах нь/” сэдэвт мэдлэг хуваалцах хөтөлбөр эхэллээ | МҮТПНХ": {
+  "en": "Knowledge-sharing programme on \"Industrial development strategy for Mongolia (with a focus on heavy industry)\" launched | MIPA",
+  "zh-CN": "“蒙古国工业发展战略（聚焦重工业）”知识分享项目启动 | MIPA"
+ },
+ "Монгол Улсын Аж үйлдвэржилтийн үндэсний хорооны Ажлын алба, Хятадын үндэсний химийн инженеринг, барилгын корпораци (CNCEC)-тай хамтын ажиллагааны санамж бичиг байгуулав. | МҮТПНХ": {
+  "en": "The Secretariat of Mongolia's National Industrialization Committee signed a memorandum of cooperation with China National Chemical Engineering & Construction Corporation (CNCEC) | MIPA",
+  "zh-CN": "蒙古国国家工业化委员会秘书处与中国化学工程建设集团（CNCEC）签署合作备忘录 | MIPA"
+ },
+ "5.3.Энэ журмын 5.2-т оруулсан нэмэлт хяналт шалгалтаар татвар төлөгчийг импортолсон бараа Гаалийн тариф, гаалийн татварын хуулийн 38.1.20, 38.1.21, 40.4, 40.5-д заасан татварыг төлж барагдуулахгүй байх.": {
+  "en": "5.3. The additional inspection under 5.2 of this procedure finds that the taxpayer has not paid the taxes on imported goods set out in Articles 38.1.20, 38.1.21, 40.4 and 40.5 of the Law on Customs Tariffs and Customs Duties.",
+  "zh-CN": "5.3.经本办法第5.2条规定的补充检查，发现纳税人未缴清《海关税则和关税法》第38.1.20、38.1.21、40.4、40.5条规定的进口货物税款。"
+ },
+ "Түүнчлэн, Монгол Улсын Хөгжлийн банк болон Korea Investment & Securities (Asia) ҮЦК-тай хамтарч манай улсад хэрэгжих төсөл, хөтөлбөрүүдийг санхүүжүүлэх эх үүсвэрийг хямд зардлаар татах зорилгоор ажиллана.": {
+  "en": "It will also work with the Development Bank of Mongolia and Korea Investment & Securities (Asia) to raise low-cost financing for projects and programmes implemented in Mongolia.",
+  "zh-CN": "此外，还将与蒙古开发银行及韩国投资证券（亚洲）合作，为在蒙古实施的项目和计划低成本筹集资金。"
+ },
+ "Монгол Улсын Их Хурлын Аж үйлдвэржилтийн байнгын хорооны гишүүд Хүнс, хөдөө аж ахуй, хөнгөн үйлдвэрийн яамны үйл ажиллагаатай танилцсаны дараа салбарт хэрэгжүүлж буй бодлогын талаар мэдээлэл сонсож байна.": {
+  "en": "Members of the Standing Committee on Industrialization of the State Great Khural visited the Ministry of Food, Agriculture and Light Industry and were briefed on the policies being implemented in the sector.",
+  "zh-CN": "国家大呼拉尔工业化常设委员会成员考察了食品、农牧业和轻工业部，并听取了该领域政策实施情况的汇报。"
+ },
+ "6.3.Татварыг Засгийн газрын үйл ажиллагаа бүрэн төлөөгүй тул Татварын ерөнхий хуулийн 50.1.4-т заасны дагуу татварын хууль тогтоомжийн дагуу татварын хууль тогтоомжид заасны дагуу алданги хяналтгүй байна.": {
+  "en": "6.3. As the tax has not been fully paid, penalties are charged in accordance with Article 50.1.4 of the General Law on Taxation and other tax legislation.",
+  "zh-CN": "6.3.因税款未全额缴纳，依照《税收总法》第50.1.4条及相关税收法律加收滞纳金。"
+ },
+ "Аж үйлдвэрийн паркийн хөгжлийн форум 19.02.2025. Хамрах хүрээ Хүнд, хөнгөн болон хүнсний үйлдвэрлэлийн салбар нэгж, аж ахуйн нэгжүүд, эрдэмтэн судлаачид, мэргэжлийн холбоод, Гадаад дотоод хөрөнгө оруулагчид": {
+  "en": "Industrial Park Development Forum, 19.02.2025. Participants: heavy, light and food industry businesses and units, scientists and researchers, professional associations, foreign and domestic investors",
+  "zh-CN": "工业园区发展论坛，2025年2月19日。参会范围：重工业、轻工业和食品工业企业及单位、科研人员、专业协会、国内外投资者"
+ },
+ "МҮТП нэгдсэн холбоо нь 2016 онд салбар дундын уялдаа холбоог бэхжүүлж, Нөөц – Үйлдвэрлэл – Зах зээлийн стратегиар дамжуулан кластерын тогтолцоог бүрдүүлж паркуудтай хамтран ажиллах чиглэлээр байгуулагдсан байна.": {
+  "en": "MIPA was founded in 2016 to strengthen cross-sector coordination and to work with parks in building a cluster system through its Resources – Production – Markets strategy.",
+  "zh-CN": "MIPA成立于2016年，旨在加强跨部门协调，并通过“资源—生产—市场”战略与各园区合作构建产业集群体系。"
+ },
+ "Улсын Их Хурлын Эдийн засгийн байнгын хорооноос “Үйлдвэрлэл, технологийн паркийн хөгжлийн стратеги ба боломж” сэдэвт хэлэлцүүлгийг өнөөдөр /2025.05.06/ Төрийн ордны “Их эзэн Чингис хаан” танхимд зохион байгуулав.": {
+  "en": "Today (6 May 2025) the Economic Standing Committee of the State Great Khural held a discussion on \"Strategy and opportunities for industrial technology park development\" in the \"Ikh Ezen Chinggis Khaan\" hall of the State Palace.",
+  "zh-CN": "今天（2025年5月6日），国家大呼拉尔经济常设委员会在国家宫“大汗成吉思汗”厅举办了“工业技术园区发展战略与机遇”研讨会。"
+ },
+ "Монголын Үйлдвэрлэл Технологийн Нэгдсэн Холбооны Тэргүүн Р.Батгэрэл \"Үйлдвэрлэл, технологийн паркуудыг байгуулах, хөгжүүлэх стратеги, гадаад дотоод орчныг тодорхойлох\" сэдвийн хүрээнд уулзалт амжилттай болж өнгөрлөө.": {
+  "en": "R. Batgerel, President of the Mongolian Industrial Technology Parks Association, held a successful meeting on \"Strategy for establishing and developing industrial technology parks and defining the external and internal environment\".",
+  "zh-CN": "蒙古工业技术园区协会会长R.巴特格日勒主持召开了主题为“工业技术园区建设与发展战略及内外部环境分析”的会议，会议取得圆满成功。"
+ },
+ "4.1.3.6.үйлдвэрлэл, технологийн паркийн удирдлага, нэгжийн тухайд холбоотой үйлдвэрлэл, технологийн паркийн хөгжлийн төлөвлөгөө, тусгай зөвшөөрөлтэй тусламж олгосон аймаг, нийслэлийн иргэдийн Төлөөлөгчдийн Хурлын санал;": {
+  "en": "4.1.3.6. the proposal of the Citizens' Representative Khural of the province or the capital city concerning the management and units of the industrial technology park and its development plan;",
+  "zh-CN": "4.1.3.6.省或首都公民代表呼拉尔关于工业技术园区管理机构、单位及园区发展规划的意见；"
+ },
+ "2.1.5.татвар зарцуулалтыг сунгасан, хэсэгчлэн төлүүлэх, татвараас чөлөөлөгдсөн барааг нягтлан бодох бүртгэлийн бүртгэлийн болон татварын хууль тогтоомжийн дагуу үндсэн хөрөнгөөр ​​бүртгэж, тайлагнах, алтны дагуу ашиглах;": {
+  "en": "2.1.5. to register and report goods covered by the tax extension, instalment payment or exemption as fixed assets in accordance with accounting and tax legislation, and use them for their intended purpose;",
+  "zh-CN": "2.1.5.按照会计和税收法律将延期缴税、分期缴税或免税的货物登记、申报为固定资产，并按用途使用；"
+ },
+ "Өнгөрсөн онд Шинэ Ховд үйлдвэрлэл, технологийн парк дэд бүтцийн зураг төсөв боловсруулахад зориулж 665 сая төгрөгийн санхүүжилтийг олгосон бөгөөд энэ онд 5.9 тэрбум төгрөгийг дэд бүтцийн бүтээн байгуулалтын ажилд төсөвлөөд байна.": {
+  "en": "Last year MNT 665 million was allocated to prepare the infrastructure design and estimates for the Shine Khovd Industrial Technology Park, and MNT 5.9 billion has been budgeted this year for infrastructure construction.",
+  "zh-CN": "去年拨款6.65亿图格里克用于新科布多工业技术园区基础设施设计和预算编制，今年预算59亿图格里克用于基础设施建设。"
+ },
+ "Кокс-эрчим хүч, Нүүрс-химийн үйлдвэрийг хөгжүүлж, нэмүү өртөг шингэсэн эцсийн бүтээгдэхүүн үйлдвэрлэх чиглэлд дунд хугацааны стратегийн хүрээнд дараах чиг үүргийг хэрэгжүүлж хүнд үйлдвэрлэлийг хөгжүүлэх суурийг бий болгоно. Үүнд:": {
+  "en": "To lay the foundation for heavy industry, the following functions will be carried out under the medium-term strategy to develop coke-energy and coal-chemical plants and produce value-added end products:",
+  "zh-CN": "为奠定重工业基础，将在中期战略框架内履行以下职能，发展焦炭—能源和煤化工工厂并生产高附加值最终产品："
+ },
+ "Эдгээр Кокс-эрчим хүч, нүүрс-химийн үйлдвэрүүдийг ашиглалтад оруулснаар нэмүү өртөг шингэсэн, байгаль орчинд ээлтэй эцсийн бүтээгдэхүүн үйлдвэрлэж, нэгдлийн хүрээнд дэвшүүлсэн ногоон хөгжлийн зорилтыг хэрэгжүүлэх бодит алхам болно.": {
+  "en": "Commissioning these coke-energy and coal-chemical plants will produce value-added, environmentally friendly end products and be a real step towards the green development goals set by the group.",
+  "zh-CN": "这些焦炭—能源和煤化工工厂投产后，将生产高附加值、环境友好的最终产品，切实推进集团提出的绿色发展目标。"
+ },
+ "11.9.Төрийн захиргааны төв байгууллага паркийн үйл ажиллагаа эрхлэх тусгай зөвшөөрөл олгох, сунгах саналыг Зөвшөөрлийн тухай хуульд заасан магадлан шалгах ажиллагаа дууссанаас хойш ажлын таван өдрийн дотор Засгийн газарт хүргүүлнэ.": {
+  "en": "11.9. The central state administrative body shall submit its proposal to issue or extend a park operating licence to the Government within five working days after the review under the Law on Permits is completed.",
+  "zh-CN": "11.9.中央国家行政机关应在《许可法》规定的审查程序完成后五个工作日内，向政府提交颁发或延长园区经营许可的建议。"
+ },
+ "Энэ үеэр Алтанширээт Үйлдвэрлэл, технологийн паркт хийгдэж буй бүтээн байгуулалт, хөрөнгө оруулалтын явцтай газар дээр нь танилцсан бөгөөд уг бүтээн байгуулалт нь бүс нутгийн эдийн засгийн тогтвортой хөгжилд чухал нөлөө үзүүлэх хүлээлттэй байна.": {
+  "en": "The delegation visited the Altanshireet Industrial Technology Park to see the construction and investment under way, which is expected to have a significant impact on the region's sustainable economic development.",
+  "zh-CN": "代表团实地考察了阿拉坦希雷特工业技术园区的建设和投资进展，该项目有望对地区经济可持续发展产生重要影响。"
+ },
+ "Налайхын Барилгын Материалын Үйлдвэрлэл, Технологийн Парк нь дараах 4 бүсчлэлийн дагуу олон улсын стандартад нийцсэн, байгаль орчинд ээлтэй, дэвшилтэт технолологи бүхий барилгын материалын үйлдвэрлэлүүдийн цогцолбор барихаар зорин ажиллаж байна.": {
+  "en": "The Nalaikh Building Materials Industrial Technology Park is working to build a complex of environmentally friendly building-materials plants with advanced technology that meet international standards, in the following 4 zones.",
+  "zh-CN": "纳来哈建材工业技术园区正致力于按以下4个功能分区，建设符合国际标准、环境友好、技术先进的建材生产综合体。"
+ },
+ "НҮТП-ын бүс нутгийн хөгжлийг хамтран тодорхойлж, паркийн системд оролцогч талуудын түншлэл, хамтын ажиллагааг кластерын тогтолцоогоор хөгжүүлэх чиглэлд орон нутаг, төрийн захиргааны төв байгууллагуудтай бодлогын түвшинд хамтран ажиллах санамж бичиг хийхээр боллоо.": {
+  "en": "It was agreed to sign memorandums at policy level with local authorities and central state administrative bodies to jointly define the regional development of the light industry ITPs and to develop partnership and cooperation among park stakeholders through a cluster system.",
+  "zh-CN": "双方商定与地方政府及中央国家行政机关在政策层面签署备忘录，共同确定轻工业园区的区域发展方向，并通过集群体系发展园区各方的伙伴关系与合作。"
+ },
+ "3.2.Эрчим хүчний төсөл хэрэгжүүлэгч аж ахуйн нэгжүүдийг шинээр барих, өргөтгөх ажлын хүчин чадлын хэмжээ нь Гаалийн тариф, гаалийн татварын хуулийн 40.5-д заасны дагуу цахилгаан эрчим хүчний хувьд 5 мегаватаас дээш, дулааны эрчим хүчний хувьд 1.5 мегаватаас дээш байна.": {
+  "en": "3.2. Under Article 40.5 of the Law on Customs Tariffs and Customs Duties, the capacity of new or expanded facilities of energy project companies shall exceed 5 MW for electricity and 1.5 MW for heat.",
+  "zh-CN": "3.2.依照《海关税则和关税法》第40.5条，能源项目企业新建或扩建设施的规模应为电力5兆瓦以上、热力1.5兆瓦以上。"
+ },
+ "Нэгдлийн аж үйлдвэрийн гинжин хэлхээг бүрдүүлэх бодлогын хүрээнд баригдах Нүүрс-Химийн үйлдвэр нь Нүүрс баяжуулах үйлдвэрээс гарах 1.5 сая тонн завсрын бүтээгдэхүүн (Мидлинг) болон 5 сая тонн эрчим хүчний чулуун нүүрс ашиглан метанол, бордоо (аммиак), шингэн түлш үйлдвэрлэнэ.": {
+  "en": "The coal-chemical plant, to be built as part of the group's policy of forming an industrial value chain, will produce methanol, fertilizer (ammonia) and liquid fuel from 1.5 million tonnes of middlings from the coal washing plant and 5 million tonnes of thermal coal.",
+  "zh-CN": "作为集团构建产业链政策的一部分，煤化工厂将利用洗煤厂产出的150万吨中煤和500万吨动力煤生产甲醇、化肥（氨）和液体燃料。"
+ },
+ "1.3.Энэ талаар Нээлттэй Татварын ерөнхий хууль, Гаалийн тухай хууль, Гаалийн татварын тухай хууль, Гаалийн татварын тухай хууль, Гаалийн татварын тухай хууль, Гаалийн татварын тухай хууль, Өртийн албан татварын хууль болон бусад хууль эрх зүйн зохицуулалтын бусад актыг мөрддөг.": {
+  "en": "1.3. These matters are governed by the General Law on Taxation, the Law on Customs, the Law on Customs Tariffs and Customs Duties, the Law on Value Added Tax and other legislation.",
+  "zh-CN": "1.3.上述事项适用《税收总法》《海关法》《海关税则和关税法》《增值税法》及其他法律法规。"
+ },
+ "Паркийн суурь үйлдвэр болох гангийн үйлдвэрийг дэд бүтцийн хамт байгуулж эхний ээлжид 500 мян.тн ширэм, 500 мян.тн ган бэлдэц үйлдвэрлэж, ган бэлдцээс барилгын арматур, булан төмөр, төмөр утас зэрэг ган бүтээгдэхүүнийг үйлдвэрлэснээр дотоодын барилгын арматурын хэрэгцээг бүрэн хангана.": {
+  "en": "The park's anchor plant, a steel mill, will be built together with the infrastructure. In the first phase it will produce 500,000 tonnes of pig iron and 500,000 tonnes of steel billets, and by making rebar, angle steel and wire from the billets it will fully meet domestic demand for construction rebar.",
+  "zh-CN": "园区的骨干企业钢铁厂将与基础设施同步建设，一期生产生铁50万吨、钢坯50万吨，并以钢坯生产建筑钢筋、角钢、线材等钢材，完全满足国内建筑钢筋需求。"
+ },
+ "Үйлдвэр технологийн паркуудын үйл ажиллагааг эрчимжүүлэх хууль эрх зүйн орчинд эдийн засгийн чөлөөт бүсийг илүү аж үйлдвэржүүлэлтийг нутагшуулах үүднээс Монголын Үйлдвэрлэл, Технологийн Паркийн нэгдсэн холбооны тэргүүн Р.Батгэрэл болон Гүйцэтгэх захирал н.Өлзийбаатартай санал солилцлоо.": {
+  "en": "Views were exchanged with R. Batgerel, President of the Mongolian Industrial Technology Parks Association, and Executive Director N. Ulziibaatar on bringing more industrialization into free economic zones within a legal framework that strengthens industrial technology parks.",
+  "zh-CN": "就在加强工业技术园区活动的法律环境下推动自由经济区更多实现工业化，与蒙古工业技术园区协会会长R.巴特格日勒和执行董事N.乌力吉巴特尔交换了意见。"
+ },
+ "Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай хуулийн шинэчилсэн найруулгын дагуу Нийслэлийн Иргэдийн төлөөлөгчдийн Хурлын 2023 оны 06 дугаар сарын 21-ний өдрийн 67 дугаар тогтоолоор “Эмээлт эко аж үйлдвэрийн парк” нийслэлийн өмчит хаалттай хувьцаат компани болгон өөрчлөн байгуулсан.": {
+  "en": "Under the revised Law on the Legal Status of Industrial Technology Parks, the \"Emeelt Eco-Industrial Park\" was reorganized into a closed joint-stock company owned by the capital city by Resolution No. 67 of the Capital City Citizens' Representative Khural of 21 June 2023.",
+  "zh-CN": "根据修订后的《工业技术园区法律地位法》，首都公民代表呼拉尔2023年6月21日第67号决议将“额莫勒特生态工业园”改组为首都所属的非上市股份公司。"
+ },
+ "Засгийн газрын 2021 оны 129 дүгээр тогтоолоор паркийн дэд бүтцийн бүтээн байгуулалт болон паркийн суурь үйлдвэр болох Зэсийн баяжмал хайлуулах, цэвэршүүлэх үйлдвэрийг “Эрдэнэт үйлдвэр” ТӨҮГ санхүүжүүлэхээр шийдвэрлэсэн бөгөөд төмөр зам, авто замын бүтээн байгуулалтын ажлын явц 55 хувьтай байна.": {
+  "en": "Under Government Resolution No. 129 of 2021, Erdenet Mining Corporation SOE will finance the park's infrastructure and its anchor plant, a copper concentrate smelter and refinery; railway and road construction is 55% complete.",
+  "zh-CN": "根据2021年第129号政府决议，额尔登特矿业国有企业将出资建设园区基础设施及骨干企业铜精矿冶炼精炼厂，铁路和公路建设已完成55%。"
+ },
+ "Улмаар БНСУ-ын KIGAM судалгааны институттэй чухал ашигт малтмалын судалгааны чиглэлээр хамтран ажиллах санамж бичиг байгууллаа. Энэ үеэр “Эрдэнэс Монгол” нэгдлийн бүрэлдэхүүн компани болох “Эрдэнэс Алт ресурс” ХХК нь Самсунг групптэй 17 сая ам.долларын мөнгөний баяжмал нийлүүлэх гэрээг үзэглэлээ.": {
+  "en": "A memorandum on critical-minerals research was then signed with Korea's KIGAM institute. On this occasion Erdenes Alt Resource LLC, part of the Erdenes Mongol group, initialled a USD 17 million silver concentrate supply contract with Samsung.",
+  "zh-CN": "随后与韩国地质资源研究院（KIGAM）签署了关键矿产研究合作备忘录。期间，额尔德尼斯蒙古集团旗下额尔德尼斯金资源公司与三星集团草签了价值1700万美元的银精矿供应合同。"
+ },
+ "Кокс-эрчим хүчний үйлдвэрээс гарах 0.5 сая тонн хатуу коксыг Дарханы төмөрлөгийн үйлдвэрийг түшиглэсэн гангийн үйлдвэрт нийлүүлж хүнд үйлдвэрлэлийг хөгжүүлэх суурийг бий болгоно. Дотоодын хэрэглээнээс илүү гарсан 1.5 сая тонн коксыг нэгдлийн бүтээгдэхүүнийг төрөлжүүлэх зорилгын хүрээнд экспортолно.": {
+  "en": "0.5 million tonnes of hard coke from the coke-energy plant will be supplied to the steel plant based on the Darkhan Metallurgical Plant, laying the foundation for heavy industry. 1.5 million tonnes of coke above domestic demand will be exported to diversify the group's products.",
+  "zh-CN": "焦炭—能源厂生产的50万吨硬焦炭将供应依托达尔汗冶金厂建设的钢铁厂，为重工业发展奠定基础；超出国内需求的150万吨焦炭将出口，以丰富集团产品。"
+ },
+ "Хэнтий аймгийн Бор-Өндөр сумын нутагт жонш баяжуулах, боловсруулах, химийн үйлдвэрлэл, экспортын бүтээгдэхүүн үйлдвэрлэлийн чиглэлээр “Бор-өндөр” үйлдвэрлэл, технологийн паркийг байгуулж, жоншны 97 хувийн баяжмал, фторт устөрөгч, фторт хөнгөн цагаан, фторт бүтээгдэхүүн үйлдвэрлэхээр төлөвлөн ажиллаж байна.": {
+  "en": "The \"Bor-Undur\" Industrial Technology Park is being established in Bor-Undur soum, Khentii province, for fluorspar concentration and processing, chemical production and export products, with plans to produce 97% fluorspar concentrate, hydrogen fluoride, aluminium fluoride and other fluorine products.",
+  "zh-CN": "肯特省宝日温都尔苏木正在建设“宝日温都尔”工业技术园区，从事萤石选矿与加工、化工生产和出口产品生产，计划生产97%萤石精矿、氟化氢、氟化铝及其他含氟产品。"
+ },
+ "Дээрх газруудыг улсын тусгай хэрэгцээнд авснаар үйлдвэр технологийн паркуудын газрын асуудлыг шийдвэрлэх, цаашлаад төрийн өмчийн ордуудын үнэ цэнийг нэмэгдүүлэх, нэмүү өртөг шингэсэн эцсийн бүтээгдэхүүн үйлдвэрлэх замаар улс орны нийгэм эдийн засагт өндөр өгөөж бий болгох боломжийг бүрдүүлэх ач холбогдолтой юм.": {
+  "en": "Taking these lands for special state use resolves the land issue of the industrial technology parks and makes it possible to raise the value of state-owned deposits and bring high returns to the economy by producing value-added end products.",
+  "zh-CN": "将上述土地划为国家专用，有助于解决工业技术园区的用地问题，进而提升国有矿床价值，通过生产高附加值最终产品为国家经济社会带来高回报。"
+ },
+ "Аж үйлдвэр, эрдэс баялгийн яам Солонгосын хөгжлийн хүрээлэнтэй хамтын ажиллагааг 2022 оны 08 дугаар сарын 11-ны өдөр эхлүүлсэн бөгөөд “Монгол улсад аж үйлдвэрийг хөгжүүлэх стратеги /хүнд үйлдвэрт анхаарах нь/” сэдвийн хүрээнд мэдлэг хуваалцах хөтөлбөрийн нээлт Аж үйлдвэр, эрдэс баялгийн яаманд зохион байгуулагдлаа.": {
+  "en": "The Ministry of Industry and Mineral Resources began cooperating with the Korea Development Institute on 11 August 2022, and the knowledge-sharing programme on \"Industrial development strategy for Mongolia (with a focus on heavy industry)\" was opened at the Ministry.",
+  "zh-CN": "工业和矿产资源部于2022年8月11日与韩国开发研究院启动合作，“蒙古国工业发展战略（聚焦重工业）”知识分享项目在该部开幕。"
+ },
+ "Дархан-Уул аймгийн Дархан, Хонгор сумдын нутагт металлургийн үйлдвэрлэл, цутгуур, ган бүтээгдэхүүний үйлдвэрлэлийн чиглэлээр 41 \"Дархан\" үйлдвэрлэл, технологийн паркийг байгуулж, ширэм, ган бэлдэц, барилгын арматур, булан төмөр, метал эдлэл, метал хийц, ХАА-н тоног төхөөрөмжийн сэлбэг хэрэгсэл үйлдвэрлэхээр төлөвлөж байна.": {
+  "en": "The \"Darkhan\" Industrial Technology Park is planned in Darkhan and Khongor soums of Darkhan-Uul province for metallurgy, casting and steel products, to produce pig iron, steel billets, rebar, angle steel, metal products and structures and spare parts for agricultural machinery.",
+  "zh-CN": "计划在达尔汗乌拉省达尔汗、洪格尔苏木建设冶金、铸造和钢材生产方向的“达尔汗”工业技术园区，生产生铁、钢坯、建筑钢筋、角钢、金属制品、金属结构及农机配件。"
+ },
+ "Мөн Улсын Их хурлын Шинэ сэргэлтийн бодлого батлах тухай тогтоолд тусгагдсан Тавантолгой дулааны цахилгаан станцыг ашиглалтад оруулахад нэгдлийн зүгээс хамтран ажиллана. Ингэснээр Өмнийн бүсийн уул уурхайн үйлдвэрлэлд ашиглагдах эрчим хүчний найдвартай эх үүсвэрийг бий болгох бөгөөд эрчим хүчний импортын хэрэглээг бууруулна.": {
+  "en": "The group will also help commission the Tavantolgoi thermal power plant included in the State Great Khural's resolution on the New Recovery Policy, creating a reliable energy source for mining in the southern region and reducing energy imports.",
+  "zh-CN": "集团还将参与国家大呼拉尔“新复兴政策”决议中列入的塔温陶勒盖热电厂的投产工作，为南部地区采矿业提供可靠能源，减少能源进口。"
+ },
+ "Үйлдвэрлэл, технологийн паркуудын хөгжлийн асуудлаар чухал уулзалт боллоо. Дорноговь аймгийн Засаг дарга Т.Батжаргал АҮЭБяам, Аж үйлдвэрийн бодлогын газрын дарга С.Сүхбат, Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо болон Бүгд Найрамдах Солонгос Улсын Жижиг, дунд бизнесийн бодлогын хүрээлэнгийн төлөөлөгчдийг хүлээн авч уулзлаа.": {
+  "en": "An important meeting on industrial technology park development was held. Dornogovi Governor T. Batjargal received S. Sukhbat, Director of the Industrial Policy Department of the Ministry of Industry and Mineral Resources, and representatives of the Mongolian Industrial Technology Parks Association and Korea's Small and Medium Business Policy Institute.",
+  "zh-CN": "工业技术园区发展重要会议召开。东戈壁省省长T.巴特扎尔嘎勒会见了工业和矿产资源部工业政策司司长S.苏赫巴特、蒙古工业技术园区协会及韩国中小企业政策研究院代表。"
+ },
+ "Засгийн газрын 2023 оны 145 дугаар тогтоолоор Дархан-Уул аймгийн Дархан, Хонгор сумдын нутаг дэвсгэрийн нийт 77.7 га талбайг Ган үйлдвэрлэлийн цогцолбор байгуулах зориулалтаар улсын тусгай хэрэгцээнд авсан. Дагаж хөгжих боловсруулах үйлдвэрүүдийг төр-хувийн хэвшил, гадаад, дотоодын хөрөнгө оруулагчдын идэвхтэй түншлэлд тулгуурлан байгуулна.": {
+  "en": "Under Government Resolution No. 145 of 2023, 77.7 hectares in Darkhan and Khongor soums of Darkhan-Uul province were taken for special state use to build a steel production complex. Downstream processing plants will be built through active partnership of the public and private sectors and foreign and domestic investors.",
+  "zh-CN": "根据2023年第145号政府决议，达尔汗乌拉省达尔汗、洪格尔苏木共77.7公顷土地被划为国家专用，用于建设钢铁生产综合体。配套加工企业将依托政府与社会资本及国内外投资者的积极合作建设。"
+ },
+ "“Эрдэнэс Монгол” нэгдэл болон бүрэлдэхүүний компаниуд БНСУ-тай чухал ашигт малтмалын судалгаа, геологи хайгуул, уул уурхайн нөхөн сэргээлт, мэргэжилтэн бэлтгэх чиглэлд хамтын ажиллагаагаа өргөжүүлж байна. Тус улсад болсон “Чухал ашигт малтмал – Уул уурхайн хөрөнгө оруулалт 2025” уулзалтын үеэр хэд хэдэн чухал санамж бичиг, гэрээнд гарын үсэг зурлаа.": {
+  "en": "The Erdenes Mongol group and its companies are expanding cooperation with Korea in critical-minerals research, geological exploration, mine rehabilitation and specialist training. Several important memorandums and agreements were signed at the \"Critical Minerals – Mining Investment 2025\" meeting held there.",
+  "zh-CN": "额尔德尼斯蒙古集团及其下属企业正在扩大与韩国在关键矿产研究、地质勘探、矿山复垦和人才培养方面的合作，并在当地举办的“关键矿产—矿业投资2025”会议期间签署了多项重要备忘录和协议。"
+ },
+ "Паркийн суурь үйлдвэр болох шохойн үйлдвэрийг дэд бүтцийн хамт байгуулж, жилд 100 мян.тн шохой үйлдвэрлэн 90 мян.тн технологийн шохойг “Эрдэнэт үйлдвэр” ТӨҮГ, “Оюутолгой” ХХК, “ДТҮ” ХХК болон хувийн хэвшлийн баяжуулах үйлдвэрүүдэд нийлүүлнэ. Дагаж хөгжих боловсруулах үйлдвэрүүдийг төр-хувийн хэвшил, хөрөнгө оруулагчдын идэвхтэй түншлэлд тулгуурлан байгуулна.": {
+  "en": "The park's anchor plant, a lime plant, will be built with the infrastructure, producing 100,000 tonnes of lime a year and supplying 90,000 tonnes of process lime to Erdenet Mining Corporation, Oyu Tolgoi LLC, DTU LLC and private concentrators. Downstream processing plants will be built through public–private partnership with investors.",
+  "zh-CN": "园区骨干企业石灰厂将与基础设施同步建设，年产石灰10万吨，其中9万吨工艺石灰供应额尔登特矿业公司、奥尤陶勒盖公司、DTU公司及私营选矿厂。配套加工企业将依托政府与社会资本及投资者的积极合作建设。"
+ },
+ "Арга хэмжээнд Улсын Их Хурлын Аж үйлдвэржилтийн бодлогын байнгын хороо, Засгийн газрын Хэрэг эрхлэх газар, Аж үйлдвэр, эрдэс баялгийн яам (АҮЭБЯ), “Эрдэнэc Монгол” нэгдэл, “Эрдэнэс ҮТП” ХХК, Монголын Үндэсний худалдаа, аж үйлдвэрийн танхим (МҮХАҮТ), Монголын Үйлдвэрлэл, технологийн паркуудын нэгдсэн холбоо (МҮТПНХ) болон хувийн хэвшлийн паркуудын төлөөлөл оролцсон юм.": {
+  "en": "Representatives of the Standing Committee on Industrialization Policy of the State Great Khural, the Cabinet Secretariat, the Ministry of Industry and Mineral Resources, the Erdenes Mongol group, Erdenes ITP LLC, the Mongolian National Chamber of Commerce and Industry, the Mongolian Industrial Technology Parks Association (MIPA) and private parks took part.",
+  "zh-CN": "国家大呼拉尔工业化政策常设委员会、政府办公厅、工业和矿产资源部、额尔德尼斯蒙古集团、额尔德尼斯工业技术园区公司、蒙古国家工商会、蒙古工业技术园区协会（MIPA）及私营园区代表出席了活动。"
+ },
+ "Энэхүү санамж бичгийн хүрээнд талууд Хүнд, хөнгөн үйлдвэрийн салбарын технологийн паркийн удирдлагын хуулийн этгээдийн үйл ажиллагаа, Гадаад дотоодын хөрөнгө оруулагч аж ахуйн нэгжийн хоорондын хамтын ажиллагааг сайжруулах замаар Монгол улсад үйлдвэрлэл, технологийн парк байгуулах, түүний логистикийн холболтын судалгаа, хөгжлийн төвийг хөгжүүлэх чиглэлээр хамтран ажиллана.": {
+  "en": "Under this memorandum the parties will work together on establishing industrial technology parks in Mongolia, studying their logistics connections and developing a development centre, by improving cooperation between heavy and light industry park management companies and foreign and domestic investors.",
+  "zh-CN": "根据该备忘录，双方将通过加强重工业和轻工业园区管理法人与国内外投资企业之间的合作，共同推进在蒙古建设工业技术园区、开展物流联通研究并发展发展中心。"
+ },
+ "Хэлэлцүүлэгт Улсын Их Хурлын гишүүн, Эдийн засгийн байнгын хорооны дарга Р.Сэддорж, Улсын Их Хурлын гишүүн Л.Соронзонболд, О.Батнайрамдал, Р.Батболд, Аж үйлдвэр, эрдэс баялгийн сайд Ц.Туваан болон холбогдох яам, агентлагын удирдах албан тушаалтнууд “Эрдэнэс үйлдвэр технологийн парк” ХХК, “Эрдэнэт үйлдвэр” төрийн өмчит үйлдэрийн газрын төлөөлөл, салбарын эрдэмтэн, судлаачид оролцсон.": {
+  "en": "Taking part were Member of Parliament and Chairman of the Economic Standing Committee R. Seddorj, Members of Parliament L. Soronzonbold, O. Batnairamdal and R. Batbold, Minister of Industry and Mineral Resources Ts. Tuvaan, senior officials of ministries and agencies, representatives of Erdenes Industrial Technology Park LLC and Erdenet Mining Corporation SOE, and scientists and researchers.",
+  "zh-CN": "国家大呼拉尔议员、经济常设委员会主席R.赛德尔吉，议员L.索伦宗宝勒德、O.巴特奈拉姆达勒、R.巴特宝勒德，工业和矿产资源部部长Ts.图万及相关部委和机构负责人，额尔德尼斯工业技术园区公司、额尔登特矿业国有企业代表及科研人员出席了研讨会。"
+ },
+ "Нүүрс-химийн үйлдвэр нь “Нүүрс-химийн цогцолбор Багануур ҮТП”-ийн гүн боловсруулалтын технологитой ижил, нүүрсийг хийжүүлэх, нийлэгжүүлэх процессын аргаар нүүрснээс нийлэг хий, метанол гарган авч, улмаар нийлэг хий суурьтай олон төрлийн бүтээгдэхүүн үйлдвэрлэх боломжийг бүрдүүлнэ. Тухайлбал гүн боловсруулалтаас гарах бордоог газар тариалан төдийгүй уурхайн нөхөн сэргээлтэд мөн ашиглах боломжтой.": {
+  "en": "The coal-chemical plant uses the same deep-processing technology as the \"Baganuur ITP Coal-Chemical Complex\": it gasifies coal and synthesizes syngas and methanol, enabling a range of syngas-based products. For example, fertilizer from deep processing can be used in farming and in mine rehabilitation.",
+  "zh-CN": "该煤化工厂采用与“巴嘎诺尔工业技术园区煤化工综合体”相同的深加工技术，通过煤气化与合成工艺制取合成气和甲醇，进而生产多种合成气基产品。例如，深加工产出的化肥既可用于农业，也可用于矿山复垦。"
+ },
+ "Уулзалтын хүрээнд бүсийн хөгжлийн бодлого, чиглэлийн талаар дэлгэрэнгүй танилцуулга хийж, хоёр улсын хамтын ажиллагааны боломж, хөгжлийн шинэ гарцын талаар санал солилцсон юм. Мөн Төр-хувийн хэвшлийн хамтын ажиллагааны түншлэлийн хүрээнд хэрэгжиж буй хоёр Үйлдвэрлэл, технологийн паркийн үйл ажиллагаа, бодлогын хэрэгжилтийн явц, тулгамдаж буй асуудал, цаашдын чиг хандлагын талаар гүнзгий хэлэлцүүлэг өрнөв.": {
+  "en": "At the meeting a detailed presentation was given on regional development policy, and views were exchanged on cooperation between the two countries and new development opportunities. There was also an in-depth discussion of the two industrial technology parks run under public–private partnership: their operations, policy implementation, current problems and future direction.",
+  "zh-CN": "会上详细介绍了区域发展政策和方向，双方就两国合作机会和新的发展路径交换了意见，并就政府与社会资本合作框架下两个工业技术园区的运营、政策落实、面临的问题和未来方向进行了深入讨论。"
+ },
+ "Аж үйлдвэр, эрдэс баялгийн сайд Ц.Туваан Хятадын үндэсний химийн инженеринг, барилгын корпораци (CNCEC)-н төлөөлөгчдийг хүлээн авч уулзав. Уулзалтаар талууд аж үйлдвэрийн салбарын хамтын ажиллагаа, нүүрс хими, кокс химийн салбарт хамтран ажиллах боломжийн талаар санал солилцов. Мөн энэ үеэр Монгол Улсын Аж үйлдвэржилтийн үндэсний хорооны Ажлын алба тус компанитай хамтын ажиллагааны санамж бичигт гарын үсэг зурлаа.": {
+  "en": "Minister of Industry and Mineral Resources Ts. Tuvaan received representatives of China National Chemical Engineering & Construction Corporation (CNCEC). They discussed cooperation in industry, coal chemicals and coke chemicals. On this occasion the Secretariat of Mongolia's National Industrialization Committee signed a memorandum of cooperation with the company.",
+  "zh-CN": "工业和矿产资源部部长Ts.图万会见了中国化学工程建设集团（CNCEC）代表，双方就工业领域以及煤化工、焦化领域的合作交换了意见。期间，蒙古国国家工业化委员会秘书处与该公司签署了合作备忘录。"
+ },
+ "Монгол Улсын Засгийн газрын 2024-2028 оны үйл ажиллагааны хөтөлбөрийн 3.3.1.5.Түүхий эд, бүтээгдэхүүнийг анхан шатнаас гүн боловсруулах Кокс-химийн цогцолбор, Нүүрс-химийн цогцолбор, Зэс боловсруулах цогцолбор, Ган үйлдвэрлэлийн цогцолбор, Жоншны хүдэр боловсруулах цогцолбор, Барилгын материал үйлдвэрлэлийн цогцолбор зэрэг хүнд үйлдвэрүүдийг ашиглалтад оруулж, нэмүү өртөг шингээсэн бүтээгдэхүүн үйлдвэрлэх зорилгоор үйлдвэрлэл, технологийн паркуудыг байгуулахаар тусгасан.": {
+  "en": "Point 3.3.1.5 of the Government of Mongolia's 2024–2028 Action Programme provides for industrial technology parks that bring heavy industries into operation – a coke-chemical complex, coal-chemical complex, copper processing complex, steel complex, fluorspar processing complex and building-materials complex – to process raw materials from primary to deep processing and make value-added products.",
+  "zh-CN": "《蒙古国政府2024—2028年行动纲要》第3.3.1.5条规定，建设工业技术园区，投产焦化综合体、煤化工综合体、铜加工综合体、钢铁生产综合体、萤石加工综合体、建材生产综合体等重工业，对原材料进行从初级到深度的加工，生产高附加值产品。"
+ },
+ "Улсын Их Хурлын Аж үйлдвэржилтийн бодлогын байнгын хорооны 2024 оны 08 дугаар тогтоолоор байгуулагдсан “Үйлдвэрлэл, технологийн паркийн эрх зүйн байдлын тухай хуулийн хэрэгжилт, үйлдвэрлэл, технологийн паркуудын үйл ажиллагаа, бүтээн байгуулалтын ажлын явц, цаашид шийдвэрлэх асуудлуудын талаар танилцах, санал, дүгнэлт гаргах, шийдвэрийн төсөл боловсруулах үүрэг бүхий” ажлын хэсэг 2025 оны 04 дүгээр сарын 19-өөс 23-ны өдрүүдэд БНХАУ-д Үйлдвэр технологийн паркуудтай танилцлаа.": {
+  "en": "A working group set up by Resolution No. 08 of 2024 of the Standing Committee on Industrialization Policy of the State Great Khural – tasked with reviewing implementation of the Law on the Legal Status of Industrial Technology Parks, the operation and construction of the parks and outstanding issues, and drafting proposals and decisions – visited industrial technology parks in China from 19 to 23 April 2025.",
+  "zh-CN": "根据国家大呼拉尔工业化政策常设委员会2024年第08号决议成立的工作组（负责了解《工业技术园区法律地位法》的执行情况、各园区运营和建设进展及待解决问题，提出意见和结论并起草决定草案）于2025年4月19日至23日赴中国考察工业技术园区。"
+ },
+ "Бүгд Найрамдах Солонгос Улсын Засгийн газар нь хөгжлийн хамтын ажиллагааны хүрээнд түнш орнуудын нийгэм, эдийн засгийн хөгжлийг эрчимжүүлэх бодлогын хамтарсан судалгааг хийх, хөгжлийн талаар зөвлөгөө өгөх, чадавхыг бэхжүүлэх үүднээс “Мэдлэг хуваалцах хөтөлбөр (KSP)” буюу өөрийн улсын хөгжлийн туршлагаас хуваалцах хөтөлбөрийг 2004 оноос эхлэн Солонгосын хөгжлийн хүрээлэн (Korea Development Institute) хариуцан хэрэгжүүлдэг. Манай улс 2010 оноос уг хөтөлбөрт хамрагдаж бодлогын зөвлөгөө авч ирсэн.": {
+  "en": "Since 2004 the Government of the Republic of Korea has run the Knowledge Sharing Program (KSP), managed by the Korea Development Institute, which shares Korea's own development experience through joint policy research, development advice and capacity building for partner countries. Mongolia has taken part and received policy advice since 2010.",
+  "zh-CN": "自2004年起，大韩民国政府委托韩国开发研究院实施“知识分享项目（KSP）”，通过联合政策研究、发展咨询和能力建设，与伙伴国家分享本国发展经验。蒙古国自2010年起参与该项目并获得政策咨询。"
+ },
+ "Налайхын “Барилгын материалын үйлдвэрлэл, технологийн парк”-ийн үйл ажиллагаа, паркад хийгдсэн бүтээн байгуулалтууд, цаашид хийгдэхээр төлөвлөгдсөн ажил болон нэн тулгамдаад буй хөрөнгө оруулалтуудын талаар паркийн дарга С.Батжаргал танилцуулга хүргэв. Тэрбээр “Үйлдвэрлэл, технологийн парктай 2014-2020 онд гэрээ байгуулсан 43 аж ахуйн нэгж байна. 121 аж ахуйн нэгж хамтарч ажиллах хүсэлтээ өгсөн. Одоогийн байдлаар ашиглалтад бүрэн орсон хоёр үйлдвэр үйл ажиллагаагаа явуулж, 140 хүнийг ажлын байраар хангаж байна.": {
+  "en": "Park director S. Batjargal presented the work of the Nalaikh \"Building Materials Industrial Technology Park\", what has been built, planned work and urgent investment needs. He said: \"43 companies signed agreements with the park in 2014–2020 and 121 have applied to work with us. Two fully operating plants currently employ 140 people.\"",
+  "zh-CN": "园区主任S.巴特扎尔嘎勒介绍了纳来哈“建材工业技术园区”的运营情况、已建项目、后续计划及急需的投资。他说：“2014—2020年已有43家企业与园区签约，121家企业提出合作申请。目前两家工厂已全面投产，提供了140个就业岗位。”"
+ },
+ "УИХ-ын дарга Д.Амарбаясгалан өнөөдөр хаврын чуулганыг нээж чухал асуудал хөндлөө. Хот, хөдөөгийн ялгаа улам нэмэгдэж байна. Улаанбаатарын төвлөрөл саарахгүй, өснө. Үүнээс гарах нэг арга нь хөдөө Үйлдвэр технологийн парк байгуулж, түүнд баригдах үйлдвэрүүдийг тодорхой хугцаанд татвараас чөлөөлөх шийдэл юм. Тосонцэнгэлийн дулааны станц, уурын үйлдвэрийг түшиглэн баруун болон төвийн бүсийн хэрэгцээг хангах үйлдвэр, технологийн парк байгуулж, жижиг үйлдвэрүүдийг татвараас чөлөөлөх шийдлийн хойноос хөөцөлдөх нь зөв болно.": {
+  "en": "Speaker D. Amarbayasgalan opened the spring session today and raised an important issue: the gap between town and countryside keeps widening, and Ulaanbaatar's concentration will grow rather than ease. One way out is to set up industrial technology parks in the countryside and exempt the plants built there from tax for a set period. It would be right to pursue a park serving the western and central regions based on the Tosontsengel thermal plant and steam plant, with tax exemption for small manufacturers.",
+  "zh-CN": "国家大呼拉尔主席D.阿玛尔巴雅斯嘎朗今天宣布春季会议开幕，并提出重要问题：城乡差距日益扩大，乌兰巴托的集中不会减缓，只会加剧。出路之一是在地方建设工业技术园区，对入园工厂在一定期限内免税。应依托托松臣格勒热电站和蒸汽厂建设服务西部和中部地区的工业技术园区，并推动对小型企业免税。"
+ },
+ "Мөн уулзалтад “Эрдэнэс Монгол” ХХК-ийн дэргэдэх “Эрдэнэс” үйлдвэрлэл, технологийн паркийн хэрэгжүүлж буй төрийн өмчит үйлдвэрлэл, технологийн зургаан паркийн танилцуулга, хувийн өмчит үйлдвэрлэл, технологийн парк болох Дорноговь аймгийн Алтанширээ сумын нутагт хэрэгжиж буй “Алтан ширээт” үйлдвэрлэл, технологийн парк, орон нутгийн өмчит үйлдвэрлэл, технологийн парк болох Налайхын барилгын материалын үйлдвэрлэл, технологийн паркийн төлөөллүүд өөрсдийн ҮТП-ийн үйл ажиллагаа, бүтээн байгуулалтын явцын талаар танилцууллаа.": {
+  "en": "At the meeting, representatives presented their parks' operations and construction progress: the six state-owned industrial technology parks run by Erdenes ITP under Erdenes Mongol LLC; the privately owned \"Altanshireet\" park in Altanshiree soum, Dornogovi province; and the locally owned Nalaikh Building Materials Industrial Technology Park.",
+  "zh-CN": "会上，额尔德尼斯蒙古公司旗下额尔德尼斯工业技术园区负责的六个国有园区、东戈壁省阿拉坦希雷苏木的私营“阿拉坦希雷特”园区以及地方所属的纳来哈建材工业技术园区的代表，分别介绍了各自园区的运营和建设进展。"
+ },
+ "Тус уулзалтаар АҮЭБ-ийн сайд Ц.Туваан төрөөс үйлдвэрлэл, технологийн паркийн талаар баримталж буй бодлого, түүний хэрэгжилтийн талаар танилцуулав. Монгол Улсын Засгийн газрын 2024-2028 оны үйл ажиллагааны хөтөлбөрт 14 мега төслийг хэрэгжүүлэхээр тусгасан бөгөөд үүний долоон төсөл нь АҮЭБЯ-д хамаардаг. Засгийн газрын хуралдаанаар хөтөлбөрт тусгагдсан нүүрс-хими, кокс-химийн цогцолбор, гангийн цогцолбор, зэс боловсруулах цогцолборын байршлыг тогтоож, төслийн ажлыг эрчимжүүлэх албан даалгаврыг гаргасан гэдгийг мэдээллэв.": {
+  "en": "At the meeting, Minister of Industry and Mineral Resources Ts. Tuvaan presented state policy on industrial technology parks and its implementation. The Government's 2024–2028 Action Programme includes 14 mega projects, seven of them under the Ministry of Industry and Mineral Resources. He reported that the Cabinet had set the locations of the coal-chemical and coke-chemical complexes, the steel complex and the copper processing complex and issued an order to speed up the projects.",
+  "zh-CN": "会上，工业和矿产资源部部长Ts.图万介绍了国家关于工业技术园区的政策及落实情况。政府2024—2028年行动纲要列入14个大型项目，其中7个属于工业和矿产资源部。他通报，内阁会议已确定煤化工、焦化综合体、钢铁综合体和铜加工综合体的选址，并下达了加快推进项目的正式任务。"
+ },
+ "4.“Электрокем Монголиа” ХХК /Дэлхий дээр ашиглалтаас гарсан хар тугалган батарейны байгаль орчинд үзүүлэх сөрөг нөлөөллийг бууруулах, хянах үндсэн арга нь батарейг дахин боловсруулах бөгөөд манай компани сүүлийн 3-4 жилд холбогдох судалгааг Олон улсын Хар Тугалганы Холбоо болон энэ чиглэлээр дэлхийн тэргүүлэх зөвлөх үйлчилгээ үзүүлэгч компани болох “Global Lead Technologies Pty” компанийн зөвлөгөөний үндсэн дээр хийж, улмаар хар тугалган батарейг байгаль орчинд ээлтэй, хаягдалгүй технологи ашиглан дахин боловсруулах үйлдвэрийг ашиглалтад оруулаад байна./": {
+  "en": "4. Electrochem Mongolia LLC: recycling is the main way to reduce and control the environmental damage of spent lead batteries. Over the past 3–4 years our company carried out the relevant research with advice from the International Lead Association and Global Lead Technologies Pty, a world-leading consultancy in this field, and has commissioned a plant that recycles lead batteries with clean, zero-waste technology.",
+  "zh-CN": "4. Electrochem Mongolia公司：回收利用是减少和控制废旧铅蓄电池环境危害的主要途径。过去3—4年，我公司在国际铅协会及该领域全球领先的咨询公司Global Lead Technologies Pty指导下开展了相关研究，并已投产采用环保、无废技术回收铅蓄电池的工厂。"
+ },
+ "Байнгын хорооны дарга Р.Сэддорж хэлэлцүүлгийг нээж хэлсэн үгэндээ, Үйлдвэрлэл технологийн паркийн хөгжлийн стратегийн шийдлийн салшгүй хэсэг нь техник-технологийн асуудал байдаг. Бид хөгжлийг түргэтгэх нэрээр маш олон хуучирсан, эдийн засгийн эргэлтээс гарсан, байгаль орчны шаардлагад нийцэхгүй технологиудыг оруулж ирсэн жишээ олон бий. Энэ нь төрийн болон хувийн хэвшлийн хөрөнгө оруулалтын эрсдэлийг нэмэгдүүлж, эдийн засгийг хүндрүүлэх, тооцогдоогүй зардлыг өсөн нэмэгдүүлэх, төслийн үр ашгийг илэрхий бууруулах олон талын сөрөг үр дагавартайг онцлон тэмдэглэв.": {
+  "en": "Opening the discussion, Standing Committee Chairman R. Seddorj said that technology is an integral part of any strategy for industrial technology parks. There are many examples of outdated, uneconomic technologies that fail environmental standards being brought in for the sake of faster development. He stressed that this raises the risk of public and private investment, burdens the economy, adds hidden costs and clearly lowers project returns.",
+  "zh-CN": "常设委员会主席R.赛德尔吉在研讨会开幕致辞中表示，技术问题是工业技术园区发展战略不可分割的一部分。以加快发展为名引进大量陈旧、不经济、不符合环保要求技术的例子很多。他强调，这会加大公共和私人投资风险，加重经济负担，增加未预见成本，明显降低项目效益。"
+ },
+ "Улс орны нийгэм, эдийн засгийг хөгжүүлэх, импортыг орлох бүтээгдэхүүн үйлдвэрлэх, эдийн засгийн өрсөлдөх чадварыг дээшлүүлэх, бүс нутгийн хөгжлийг дэмжих, үндэсний хэмжээний төсөл, хөтөлбөрийг хэрэгжүүлэхэд Аж үйлдвэрийн парк нэн чухал байгаа. Иймд хууль эрхүйн орчны зөрчилтэй байдлыг арилгах, харилцан уялдаа холбоогоо сайжруулах, үүсээд байгаа хүндрэл бэрхшээлийг цаг алдалгүй шийдвэрлэх шаардлагатай гэдгийг онцлоод цаашдаа Аж үйлдвэржилтийн бодлогын байнгын хорооны зүгээс дэмжиж, хамтран ажиллахаа илэрхийлэхийн хамт, үйл ажиллагаагаа улам эрчимжүүлэх чиглэл өгөв.": {
+  "en": "Industrial parks are vital for Mongolia's social and economic development, import substitution, competitiveness, regional development and national projects. He stressed the need to remove contradictions in the legal framework, improve coordination and resolve the problems without delay, and said the Standing Committee on Industrialization Policy would support and work with the parks, urging them to step up their work.",
+  "zh-CN": "工业园区对国家经济社会发展、进口替代、提升经济竞争力、支持区域发展和实施国家级项目至关重要。他强调必须消除法律环境中的矛盾、加强相互协调、及时解决出现的困难，并表示工业化政策常设委员会将给予支持与合作，要求各方进一步加强工作。"
+ },
+ "Тус байршилд “Эрдэнэс Монгол” ХХК-ийн охин компани “Цемент шохой” ТӨХК нь Хөтөл-1, Хөтөл 2 шохойн ордыг түшиглэн үйл ажиллагаа явуулдаг. Ордын нөөцийг бүрэн ашиглах, уурхайн насжилтыг уртасгах, улс, орон нутгийн эдийн засагт оруулах үр ашиг, баяжуулах үйлдвэрүүдийн технологийн үндсэн материал болох технологийн шохойн үйлдвэрлэлийг нэмэгдүүлэх, импортыг орлох бүтээгдэхүүн үйлдвэрлэх зорилгоор үйлдвэрлэл, технологийн паркийг байгуулна. Хөтөл-1, Хөтөл-2 шохойн ордууд нь 4 сая.тн шохойн чулууны нөөцтэй, Сэлэнгэ аймгийн Сайхан сумын хувьд дэд бүтэц сайн хөгжсөн, 9300 иргэн амьдардаг.": {
+  "en": "At this site, Cement Shokhoi SOE, a subsidiary of Erdenes Mongol LLC, operates on the Khutul-1 and Khutul-2 limestone deposits. An industrial technology park will be set up to make full use of the deposits, extend the mine's life, benefit the national and local economy, increase production of process lime – a key material for concentrators – and produce import substitutes. The deposits hold 4 million tonnes of limestone; Saikhan soum of Selenge province has well-developed infrastructure and 9,300 residents.",
+  "zh-CN": "该地，额尔德尼斯蒙古公司子公司“水泥石灰”国有股份公司依托胡图勒-1、胡图勒-2石灰石矿床开展经营。将建设工业技术园区，以充分利用矿床资源、延长矿山寿命、提高对国家和地方经济的贡献、增加选矿厂主要工艺材料——工艺石灰的产量，并生产进口替代产品。两矿床石灰石储量400万吨，色楞格省赛汗苏木基础设施完善，居民9300人。"
+ },
+ "Баруун бүс нийт мал сүргийн 24 орчим хувь буюу 15 орчим сая толгой малтай, түүхий эдийн нөөц бүрдүүлэх боломжтой боловч төвийн үйлдвэрлэлийн бүсээс алслагдмал байдаг. Ховд аймгийн хувьд баруун бүсийн тулгуур төв, хилийн 2 боомттой зах зээл харьцангуй нэвтрэх боломж сайтайг харгалзан үзэж үйлдвэрлэл, технологийн парк байгуулахаар шийдвэрлэсэн. Шинэ ховд үйлдвэрлэл, технологийн парк нь УБ хотоос баруун зүгт 1,460 км, Ховд аймгийн Жаргалант суманд 100 га газарт төлөвлөсөн. Жилд 1 сая ширхэг арьс шир боловсруулах, жилд 3000 тн ноос, 300 тн ноолуур боловсруулах зэрэг нийт 19 үйлдвэр үйлдвэрүүд баригдана.": {
+  "en": "The western region has about 24% of the national herd, some 15 million head, and could supply raw materials, but it is far from the central industrial zone. Khovd province was chosen for an industrial technology park as the region's hub, with two border crossings and relatively good market access. The Shine Khovd Industrial Technology Park is planned on 100 hectares in Jargalant soum, Khovd province, 1,460 km west of Ulaanbaatar. 19 plants will be built, processing 1 million hides a year, 3,000 tonnes of wool and 300 tonnes of cashmere.",
+  "zh-CN": "西部地区牲畜约占全国总数的24%，约1500万头，具备原料供应条件，但远离中部生产区。考虑到科布多省是西部地区的中心，拥有2个边境口岸，市场准入条件较好，决定在此建设工业技术园区。新科布多工业技术园区规划位于乌兰巴托以西1460公里的科布多省扎尔嘎朗特苏木，占地100公顷，将建设19家工厂，年加工皮张100万张、羊毛3000吨、羊绒300吨。"
+ },
+ "Mordor intelligence байгууллагын судалгаагаар цар тахлын дараах Ази-Номхон далайн бүс нутаг дахь химийн аж үйлдвэрийн салбарын өсөлт, ган үйлдвэрлэлийн хэмжээ нэмэгдэж буй, литий ионы батарейд хэрэглэдэг фторполимерийн эрэлт (жоншноос гарган авдаг) өсөн нэмэгдсэн зэргээс шалтгаалан дэлхийн зах зээл дээр жоншны эрэлт 2028 он хүртэл жил бүр 7 хувиар өснө гэж тооцоолсон байна. Дэлхийн хэмжээнд жоншны салбарын хамгийн том тоглогчдын тоонд Mexichem Fluor SA de CV (Koura) (Мексик), China Kings Resources Group Co. Ltd., (БНХАУ), “Монголросцветмет” ТӨҮГ, Minersa Group (Испани), Masan Resources Corporation (Вьетнам) компаниуд ордог.": {
+  "en": "According to Mordor Intelligence, global demand for fluorspar will grow by 7% a year to 2028, driven by the post-pandemic growth of the chemical industry in Asia-Pacific, rising steel output and growing demand for fluoropolymers (made from fluorspar) used in lithium-ion batteries. The largest players in the global fluorspar industry include Mexichem Fluor SA de CV (Koura) (Mexico), China Kings Resources Group Co. Ltd. (China), Mongolrostsvetmet SOE, Minersa Group (Spain) and Masan Resources Corporation (Vietnam).",
+  "zh-CN": "据Mordor Intelligence研究，受疫情后亚太地区化学工业增长、钢铁产量增加以及锂离子电池所用含氟聚合物（以萤石为原料）需求增长推动，到2028年全球萤石需求将每年增长7%。全球萤石行业主要企业包括Mexichem Fluor SA de CV（Koura）（墨西哥）、中国金石资源集团（中国）、蒙俄有色金属国有企业、Minersa集团（西班牙）和Masan Resources公司（越南）。"
+ },
+ "Манай улсын хэмжээнд сүүлийн жилүүдэд жилд дунджаар 300 мянга орчим тонн металлургийн буюу ФК-75, ФК-85, ФК-92 маркийн бүхэллэг жонш, 150 мянга орчим тонн ФФ-95, ФФ-97 маркийн флотацийн баяжмал экспортолж байгаагаас гадна 300-600 мянган тонн хайлуур жоншны хүдрийг (фторт кальцийн агууламж 20-55%) түүхийгээр нь экспортолж байна. Иймд цаашид хайлуур жоншны нөөцөд түшиглэсэн хими-технологийн үйлдвэрлэлийг хөгжүүлж, тэргүүн ээлжид хайлуур жоншны баяжмалыг боловсруулан фторт нэгдлүүдийг гарган авснаар жоншны салбарт бизнесийн орчин сайжирч, бүтээгдэхүүний нэр төрөл, өрсөлдөх чадвар, худалдааны эргэлт нэмэгдэн, фторын хүчил, фторт хөнгөн цагаан үйлдвэрлэгч, экспортлогч улс болно.": {
+  "en": "In recent years Mongolia has exported on average about 300,000 tonnes a year of metallurgical lump fluorspar (grades FK-75, FK-85, FK-92) and about 150,000 tonnes of flotation concentrate (FF-95, FF-97), plus 300,000–600,000 tonnes of raw fluorspar ore (20–55% calcium fluoride). Developing chemical processing based on fluorspar reserves, starting with turning concentrate into fluorine compounds, will improve the business environment, widen the product range, competitiveness and trade, and make Mongolia a producer and exporter of hydrofluoric acid and aluminium fluoride.",
+  "zh-CN": "近年来，我国年均出口FK-75、FK-85、FK-92牌号冶金块状萤石约30万吨、FF-95、FF-97牌号浮选精矿约15万吨，另以原矿形式出口萤石矿石30万—60万吨（氟化钙含量20—55%）。今后发展以萤石资源为基础的化工产业，首先将萤石精矿加工为氟化合物，将改善萤石行业营商环境，增加产品品种、竞争力和贸易额，使我国成为氢氟酸和氟化铝的生产国和出口国。"
+ },
+ "Тус байршилд “Эрдэнэс Монгол” ХХК-ийн харьяа “Эрдэнэт үйлдвэр” ТӨҮГ нь Эрдэнэтийн овоо стратегийн ордод үйл ажиллагаа явуулдаг бөгөөд ордыг иж бүрэн буюу бага агуулгатай зэсийн хүдрийн нөөцийг бүрэн ашиглах, уурхайн насжилтыг уртасгах, уурхай дагасан хотын хөгжлийн асуудлыг шийдвэрлэхэд хувь нэмэр оруулах, улс, орон нутгийн эдийн засагт оруулах үр өгөөжийг дээшлүүлэх, ажлын байрыг нэмэгдүүлэх зорилгоор тухайн бүс нутагт үйлдвэрлэл, технологийн паркийг байгуулна. Эрдэнэтийн овоо стратегийн орд нь 10,7 сая.тн зэс, 499 мян.тн молибден бүхий 2,9 тэрбум.тн хүдрийн нөөцтэй ба уг ордоос “Эрдэнэт үйлдвэр” ТӨҮГ жилд 40 сая тн хүдэр олборлож, 560 мян.тн зэсийн баяжмал, 6.0 мян.тн молибдены баяжмал үйлдвэрлэдэг.": {
+  "en": "At this site, Erdenet Mining Corporation SOE, part of Erdenes Mongol LLC, operates the strategic Erdenetiin Ovoo deposit. An industrial technology park will be set up in the area to make full use of the deposit's low-grade copper ore, extend the mine's life, help solve the development problems of the mining town, raise the benefit to the national and local economy and create jobs. The deposit holds 2.9 billion tonnes of ore with 10.7 million tonnes of copper and 499,000 tonnes of molybdenum; the company mines 40 million tonnes of ore a year and produces 560,000 tonnes of copper concentrate and 6,000 tonnes of molybdenum concentrate.",
+  "zh-CN": "该地，额尔德尼斯蒙古公司所属额尔登特矿业国有企业在额尔登特敖包战略矿床开展经营。将在该地区建设工业技术园区，以充分综合利用矿床低品位铜矿资源、延长矿山寿命、助力解决矿区城市发展问题、提高对国家和地方经济的贡献并增加就业。该矿床矿石储量29亿吨，含铜1070万吨、钼49.9万吨，企业年采矿4000万吨，生产铜精矿56万吨、钼精矿6000吨。"
+ },
+ "Тус байршилд “Эрдэнэс Монгол” ХХК-ийн охин компани “Дарханы төмөрлөгийн үйлдвэр” ХХК Төмөртэйн төмрийн хүдрийн стратегийн ордыг түшиглэн металлургийн чиглэлээр үйл ажиллагаа явуулж байна. Төмөртэйн ордыг иж бүрэн буюу бага агуулгатай төмрийн хүдрийн нөөцийг бүрэн ашиглах, уурхайн насжилтыг уртасгах, улс, орон нутгийн эдийн засагт оруулах үр ашиг, барилгын үндсэн материалын үйлдвэрлэлийг нэмэгдүүлэх зорилгоор үйлдвэрлэл, технологийн паркийг байгуулна. Төмөртэйн төмрийн хүдрийн стратегийн орд нь 220 сая.тн төмрийн хүдрийн нөөцтэй, аймгийн хэмжээнд дэд бүтэц сайн хөгжсөн, 104.6 мянган иргэн амьдардаг, мэргэжлийн боловсон хүчин бэлтгэхэд шаардлагатай ШУТИС-ийн харьяа Технологийн дээд сургууль, 3 политехникийн коллеж үйл ажиллагаа явуулдаг.": {
+  "en": "At this site, Darkhan Metallurgical Plant LLC, a subsidiary of Erdenes Mongol LLC, works in metallurgy based on the strategic Tumurtei iron ore deposit. An industrial technology park will be set up to make full use of the deposit's low-grade iron ore, extend the mine's life, benefit the national and local economy and increase production of basic building materials. The Tumurtei deposit holds 220 million tonnes of iron ore; the province has well-developed infrastructure and 104,600 residents, and the Technology College of MUST and three polytechnic colleges train the skilled workforce needed.",
+  "zh-CN": "该地，额尔德尼斯蒙古公司子公司达尔汗冶金厂依托图木尔泰战略铁矿床从事冶金业务。将建设工业技术园区，以充分综合利用矿床低品位铁矿资源、延长矿山寿命、提高对国家和地方经济的贡献并增加基础建材产量。图木尔泰铁矿储量2.2亿吨，该省基础设施完善，居民10.46万人，蒙古科技大学技术学院及3所理工学院可培养所需专业人才。"
+ },
+ "XXI зуунд олон улсад хайлуур жоншийг стратегийн баялаг гэж үзэн бодлоготойгоор ашиглаж байна. Жонш нь олон улсын биржээр арилжаалагддаггүй металл бус ашигт малтмал. Хайлуур жоншны үйлдвэрлэл нь цемент, хар болон өнгөт төмөрлөгийн үйлдвэрлэлтэй цогц хүрээнд үйл ажиллагаа нь явагддаг тул улс орны аж үйлдвэржилтийг хөгжүүлэхэд онцгой байр суурийг эзэлдэг гэж үзэн түүхийгээр нь экспортлохыг дэлхийн бүх орон хориглосон байдаг. Дэлхийн хайлуур жоншны нийт нөөц баялгийг 500 сая тонн гэж үнэлдэг. Монгол улс хайлуур жоншны нөөцийн 9 хувийг эзэлж, Мексик, БНХАУ, ӨАБНУ-ын дараа дэлхийд дөрөвдүгээрт ордог. Өнөөгийн байдлаар манай улсад 163 орд, 545 илрэлд 122 сая тонн хүдрийн буюу 48.3 сая тонн эрдсийн нөөц бүртгэгдсэн. Хайлуур жоншны нөөцийн 90 гаруй хувь Төв, Дорноговь, Хэнтий, Дундговь, Сүхбаатар аймагт төвлөрч байна.": {
+  "en": "In the 21st century fluorspar is treated internationally as a strategic resource and used according to policy. Fluorspar is a non-metallic mineral that is not traded on international exchanges. Because its production is closely tied to cement and ferrous and non-ferrous metallurgy, countries regard it as especially important for industrialization and ban its export in raw form. World fluorspar reserves are estimated at 500 million tonnes. Mongolia holds 9% of them and ranks fourth after Mexico, China and South Africa. 163 deposits and 545 occurrences with 122 million tonnes of ore, or 48.3 million tonnes of mineral, are registered in Mongolia, over 90% of them in Tuv, Dornogovi, Khentii, Dundgovi and Sukhbaatar provinces.",
+  "zh-CN": "21世纪以来，萤石在国际上被视为战略资源并按政策加以利用。萤石是一种不在国际交易所交易的非金属矿产。由于萤石生产与水泥、黑色和有色冶金密切相关，对国家工业化具有特殊地位，各国均禁止原矿出口。全球萤石总储量估计为5亿吨，蒙古国占9%，位居墨西哥、中国、南非之后，排名世界第四。目前我国已登记163个矿床、545个矿点，矿石储量1.22亿吨，矿物储量4830万吨，90%以上集中在中央省、东戈壁省、肯特省、中戈壁省和苏赫巴托尔省。"
+ },
+ "Улсын Их Хурлын 2020 оны 24 дүгээр тогтоолоор батлагдсан “Монгол Улсын Засгийн газрын 2020-2024 оны үйл ажиллагааны хөтөлбөр”-ийн 3.3.10 заалтад “Мал, малын гаралтай түүхий эдийг боловсруулах байгальд ээлтэй цогцолбор байгуулж, хөдөө аж ахуйн гаралтай бараа, бүтээгдэхүүн экспортыг нэмэгдүүлнэ...”, Монгол Улсын Засгийн газрын 2020 оны 203 дугаар тогтоолоор батлагдсан “Монгол Улсын Засгийн газрын 2020-2024 оны үйл ажиллагааны хөтөлбөрийг хэрэгжүүлэх арга хэмжээний төлөвлөгөө”-ний 3.3.10.2-т “Шинэ Ховд үйлдвэрлэл, технологийн паркийн үйл ажиллагааг эрчимжүүлнэ” гэж тусгагдсан. Мөн УИХ-аас баталсан “Шинэ сэргэлтийн бодлого”-д Баруун бүсэд мал аж ахуйн гаралтай түүхий эдийн анхан шатны боловсруулалтын түвшнийг сайжруулж, нэмүү өртөг шингэсэн бүтээгдэхүүний үнэ цэнийг нэмэгдүүлэх хүрээнд Шинэ ховд үйлдвэрлэл, технологийн паркийг байгуулахаар тусгаад байна.": {
+  "en": "Point 3.3.10 of the \"Government of Mongolia Action Programme for 2020–2024\", approved by State Great Khural Resolution No. 24 of 2020, says: \"Build environmentally friendly complexes for processing livestock and animal raw materials and increase exports of agricultural goods...\", and point 3.3.10.2 of the implementation plan approved by Government Resolution No. 203 of 2020 says: \"Step up the work of the Shine Khovd Industrial Technology Park\". The New Recovery Policy approved by the State Great Khural also provides for the Shine Khovd park to raise the level of primary processing of livestock raw materials in the western region and the value of value-added products.",
+  "zh-CN": "国家大呼拉尔2020年第24号决议批准的《蒙古国政府2020—2024年行动纲要》第3.3.10条规定：“建设环境友好型畜牧及畜产品原料加工综合体，扩大农牧业产品出口……”；政府2020年第203号决议批准的实施计划第3.3.10.2条规定：“加快新科布多工业技术园区建设”。国家大呼拉尔批准的“新复兴政策”亦提出建设新科布多工业技术园区，以提高西部地区畜产品原料初加工水平，提升高附加值产品价值。"
+ },
+ "“Эрдэнэс Тавантолгой” ХК дунд хугацааны “А6-20” бизнес төлөвлөгөөний хүрээнд жилд 30 сая тонн нүүрс баяжуулах хүчин чадал бүхий үйлдвэрийг ашиглалтад оруулахаар тусгасан. Нүүрс баяжуулах үйлдвэрийн 1-р шатад 10 сая тонн коксжих нүүрсийг угааж 5.4 сая тонн баяжуулсан нүүрс, 3 сая тонн завсрын бүтээгдэхүүн (мидлинг) үйлдвэрлэнэ. Баяжуулсан 2.7 сая тонн нүүрсийг кокс үйлдвэрлэл, завсрын 1.5 сая тонн мидлингийг Тавантолгой ДЦС-ын эрчим хүч үйлдвэрлэлд ашиглаж, дотоодын хэрэглээнээс илүү гарсан 2.7 сая тонн баяжуулсан нүүрс болон 1.5 сая тонн завсрын бүтээгдэхүүнийг хувийн хэвшлийн үйлдвэрлэлийг дэмжих, нэгдлийн аж үйлдвэрийн гинжин хэлхээг бүрдүүлэх, бүтээгдэхүүнийг төрөлжүүлэх зорилгын хүрээнд ашиглана. Нүүрс баяжуулах үйлдвэр ашиглалтад орсноор Тавантолгой ордын харьцангуй чанар, эрэлт муутай 0, 5, 8, 9 дүгээр давхаргуудыг олборлон баяжуулж нэмүү өртөг шингээх, уурхайн насжилтыг уртасгах боломж бүрдэнэ.": {
+  "en": "Under its medium-term \"A6-20\" business plan, Erdenes Tavantolgoi JSC will commission a coal washing plant with a capacity of 30 million tonnes a year. In phase 1 it will wash 10 million tonnes of coking coal into 5.4 million tonnes of washed coal and 3 million tonnes of middlings. 2.7 million tonnes of washed coal will go to coke production and 1.5 million tonnes of middlings to power generation at the Tavantolgoi thermal power plant; the 2.7 million tonnes of washed coal and 1.5 million tonnes of middlings above domestic demand will be used to support private industry, build the group's value chain and diversify products. The plant will also allow seams 0, 5, 8 and 9 of the Tavantolgoi deposit, of lower quality and demand, to be mined and upgraded, adding value and extending the mine's life.",
+  "zh-CN": "根据中期“A6-20”业务计划，额尔德尼斯塔温陶勒盖股份公司将投产年处理能力3000万吨的洗煤厂。一期洗选焦煤1000万吨，产出精煤540万吨、中煤300万吨。其中270万吨精煤用于焦炭生产，150万吨中煤用于塔温陶勒盖热电厂发电；超出国内需求的270万吨精煤和150万吨中煤将用于支持私营企业生产、构建集团产业链和丰富产品。洗煤厂投产后，可开采并洗选塔温陶勒盖矿床质量和需求相对较低的0、5、8、9号煤层，增加附加值并延长矿山寿命。"
+ },
+ "Үйлдвэрийн 2-р үе шатыг ашиглалтад оруулснаар 2.5 сая тонн/жил нүүрснээс метанол суурьтай 500 мян.тонн полипропелин (PP) зэрэг төрөл бүрийн хуванцрын үйлдвэрлэлийн химийн үндсэн элементүүд болон 190 мян.тонн автобензин үйлдвэрлэх боломжтой. Хувийн хэвшлийн аж ахуй нэгжүүд зах зээлийн эрэлттэй уялдуулж үйлдвэрлэлээс гарсан бүтээгдэхүүнийг түүхий эд хэлбэрээр ашиглаж дараагийн шатны боловсруулалтыг хийснээр олон төрлийн эцсийн бүтээгдэхүүн үйлдвэрлэнэ. Ингэснээр дотоодын нэмүү өртөг шингэсэн бүтээгдэхүүн үйлдвэрлэлийг дэмжих суурь нөхцөл бүрдэх бөгөөд гүн боловсруулалтын үр дүнд гаргах олефин, полипропелинийг ашиглан цэвэрлэгээний бодис, цавуу, будаг, хүнсний сав, савлагаа, ханын обой, хивс, олс, доторлогоо, барилгын материал зэрэг олон нэр төрлийн бүтээгдэхүүнийг үйлдвэрлэх боломжийг үйлдвэрлэгчдэд олгоно. Улмаар дотоодын үйлдвэрлэлийн хэрэгцээнээс илүү гарсан химийн элементүүдийг бүтээгдэхүүн хэлбэрээр экспортод гаргаж нэгдлийн бүтээгдэхүүний төрлийг солонгоруулна.": {
+  "en": "Phase 2 will turn 2.5 million tonnes of coal a year into methanol-based chemical building blocks for plastics, including 500,000 tonnes of polypropylene (PP), and 190,000 tonnes of motor gasoline. Private companies will use these products as feedstock for further processing into many end products in line with market demand. This creates the basis for domestic value-added production: olefins and polypropylene from deep processing can be made into detergents, glue, paint, food containers, packaging, wallpaper, carpets, rope, linings and building materials. Chemicals beyond domestic needs will be exported as products, diversifying the group's product range.",
+  "zh-CN": "二期投产后，可将每年250万吨煤转化为以甲醇为基础的塑料化工原料（含50万吨聚丙烯）及19万吨车用汽油。私营企业将根据市场需求，以这些产品为原料进行下一步加工，生产多种最终产品。由此为国内高附加值产品生产奠定基础：深加工产出的烯烃和聚丙烯可用于生产洗涤剂、胶粘剂、涂料、食品容器、包装、墙纸、地毯、绳索、衬里和建材等。超出国内需求的化工产品将以成品形式出口，丰富集团产品种类。"
+ },
+ "Үйлчилгээ | МҮТПНХ": {
+  "en": "Services | MIPA",
+  "zh-CN": "服务 | MIPA"
+ },
+ "1. “Сарьдаг Хангай Оргил” ХХК /БНХАУ дахь Fengyan “Investment llc”-ийн Монгол улс дахь салбар компани болох “Сарьдаг Хангайн Оргил”ХХК нь Монгол улсад жилд 2,5 сая тонн нүүрс боловсруулах 1,9 сая тонн металлургийн кокс, 1 сая кВт эрчим хүч үйлдвэрлэх, үйлдвэрийн төслийг хэрэгжүүлэхээр зорьж байна. Цахилгаан хангамж: Нийт 60мВТ эрчим хүч үйлдвэрлэх хүчин чадалтай. Өөрсдийн хэрэгцээнд 40мВТ-г ашиглаж, 20мВТ төвийн эрчим хүчний сүлжээнд нийлүүлэх боломжтой./": {
+  "en": "1. Saridag Khangai Orgil LLC, the Mongolian subsidiary of China's Fengyan Investment LLC, plans a plant in Mongolia that will process 2.5 million tonnes of coal a year into 1.9 million tonnes of metallurgical coke and generate power. Power supply: 60 MW total capacity, 40 MW for its own use and 20 MW to the central grid.",
+  "zh-CN": "1. Saridag Khangai Orgil公司为中国丰岩投资有限公司在蒙古的子公司，计划在蒙古建设年加工煤炭250万吨、生产冶金焦190万吨并发电的工厂。供电：总装机容量60兆瓦，其中40兆瓦自用，20兆瓦并入中央电网。"
+ },
+ "Нүүрс-Химийн үйлдвэрийн 1-р үе шатад 0.5 сая тонн/жил нүүрсийг хийжүүлэх, нийлэгжүүлэх аргаар метанол үйлдвэрлэнэ. Метанолоос 300 мян.тонн нийлэг хий суурьтай ахуйн болон хийн түлш (тухайлбал хүхэргүй, үнэргүй, байгаль орчинд ээлтэй диметиллийн эфир) үйлдвэрлэн импортыг орлох бүтээгдэхүүнийг зах зээлд нийлүүлнэ. Монголын Улсын гаалийн байгууллагын мэдээлснээр 2022 онд 18.9 сая ам. долларын 45.9 мян.тонн, 2023 онд 17.7 сая ам.долларын 61.8 мян.тонн хийн түлш импортолсон байна.": {
+  "en": "Phase 1 of the coal-chemical plant will turn 0.5 million tonnes of coal a year into methanol by gasification and synthesis. From the methanol it will make 300,000 tonnes of syngas-based household and gas fuel (sulphur-free, odourless, environmentally friendly dimethyl ether) to replace imports. According to Mongolian Customs, the country imported 45,900 tonnes of gas fuel worth USD 18.9 million in 2022 and 61,800 tonnes worth USD 17.7 million in 2023.",
+  "zh-CN": "煤化工厂一期将通过煤气化和合成工艺，每年将50万吨煤转化为甲醇，并以甲醇生产30万吨合成气基民用及燃气燃料（无硫、无味、环保的二甲醚），替代进口。据蒙古国海关统计，2022年进口燃气燃料4.59万吨，价值1890万美元；2023年进口6.18万吨，价值1770万美元。"
+ },
+ "- Хэнтий аймгийн Бор-Өндөр сумын нутаг дэвсгэрт Бор-Өндөрийн жоншны орд, Баргилтын төмрийн хүдрийн орд болон бүс нутгийн бусад ордуудын нөөцөд тулгуурлан байгуулагдах Бор-Өндөр үйлдвэрлэл, технологийн паркийн “Жонш боловсруулах цогцолбор”;": {
+  "en": "- the \"Fluorspar Processing Complex\" of the Bor-Undur Industrial Technology Park in Bor-Undur soum, Khentii province, to be built on the reserves of the Bor-Undur fluorspar deposit, the Bargilt iron ore deposit and other deposits in the region;",
+  "zh-CN": "- 肯特省宝日温都尔苏木境内，依托宝日温都尔萤石矿、巴尔吉勒特铁矿及区域内其他矿床资源建设的宝日温都尔工业技术园区“萤石加工综合体”；"
+ },
+ "- Өмнөговь аймгийн Цогтцэций сумын нутаг дэвсгэрт Эрдэнэс Тавантолгой ХК-ийн нүүрс угаах үйлдвэрт тулгуурлан байгуулагдах Тавантолгой үйлдвэрлэл, технологийн паркийн “Кокс-химийн цогцолбор”-ын газруудыг тус тус Улсын тусгай хэрэгцээнд авлаа.": {
+  "en": "- and the site of the \"Coke-Chemical Complex\" of the Tavantolgoi Industrial Technology Park in Tsogttsetsii soum, Umnugovi province, to be built on the coal washing plant of Erdenes Tavantolgoi JSC, were each taken for special state use.",
+  "zh-CN": "- 以及南戈壁省察干策吉苏木境内，依托额尔德尼斯塔温陶勒盖股份公司洗煤厂建设的塔温陶勒盖工业技术园区“焦化综合体”用地，均已划为国家专用。"
+ },
+ "12.5.Энэ хуулийн 12.3-т заасан нөхцөл үүссэн бол төрийн захиргааны төв байгууллага тусгай зөвшөөрлийг хүчингүй болгох саналыг Зөвшөөрлийн тухай хуулийн 6.3 дугаар зүйлийн 2-т заасан хугацаа дууссанаас хойш ажлын таван өдөрт багтаан Засгийн газарт хүргүүлнэ.": {
+  "en": "12.5. If the circumstances in Article 12.3 of this Law arise, the central state administrative body shall submit a proposal to revoke the licence to the Government within five working days after the period set in Article 6.3.2 of the Law on Permits expires.",
+  "zh-CN": "12.5.出现本法第12.3条规定情形的，中央国家行政机关应在《许可法》第6.3条第2款规定的期限届满后五个工作日内，向政府提交撤销许可的建议。"
  }
 }
