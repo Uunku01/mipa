@@ -133,7 +133,9 @@ export function About() {
       <div className="mp-wrap">
         <p className="mp-eyebrow">{ABOUT.eyebrow}</p>
         <h2>{ABOUT.title}</h2>
-        <p className="mp-lead">{ABOUT.lead}</p>
+        <p className="mp-lead">
+          <span className="scrub">{ABOUT.lead}</span>
+        </p>
         <div className="mp-strategy">
           {ABOUT.strategies.map((s) => (
             <article key={s.num}>

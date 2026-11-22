@@ -2427,17 +2427,50 @@ html[data-translating] body {
 /* ---------- Motion (see components/Motion.tsx) ---------- */
 .reveal {
   opacity: 0;
-  transform: translateY(22px);
+  transform: translateY(48px);
   transition:
-    opacity 0.6s ease var(--reveal-delay, 0ms),
-    transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
+    opacity 0.9s ease var(--reveal-delay, 0ms),
+    transform 1s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
 }
 .reveal.is-in {
   opacity: 1;
   transform: none;
 }
+/* Photos settle from a slight zoom as their card comes in */
+.reveal img {
+  transform: scale(1.14);
+}
+.reveal.is-in img {
+  transform: none;
+  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+}
+
+/* Paragraphs that fill in from grey to dark while scrolled past */
+.scrub.is-scrubbing {
+  background: linear-gradient(90deg, var(--ink) var(--scrub, 0%), #b9c3cf calc(var(--scrub, 0%) + 6%));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Home hero: the photo drifts slower than the page and the text fades as it leaves */
+.home-hero {
+  background-position: center calc(50% + var(--hero-shift, 0px));
+}
+.home-hero-inner {
+  opacity: var(--hero-fade, 1);
+  transform: translateY(calc(var(--hero-shift, 0px) * -0.4));
+  will-change: transform, opacity;
+}
+
+/* The header is see-through over the home hero, solid once scrolled */
+.site-header.is-over-hero {
+  background: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
 .site-header {
-  transition: box-shadow 0.25s ease, background 0.25s ease;
+  transition: box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
 }
 .site-header.is-scrolled {
   box-shadow: 0 6px 24px #0412234d;

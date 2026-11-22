@@ -64,7 +64,9 @@ export function Landing() {
           <div>
             <p className="mp-eyebrow">{ABOUT.eyebrow}</p>
             <h2>{ABOUT.title}</h2>
-            <p className="hs-lead">{ABOUT.lead}</p>
+            <p className="hs-lead">
+              <span className="scrub">{ABOUT.lead}</span>
+            </p>
             <Link className="hs-more" href="/about">
               Холбооны тухай дэлгэрэнгүй <span aria-hidden>→</span>
             </Link>
