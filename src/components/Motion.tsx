@@ -32,7 +32,6 @@ const TARGETS = [
   ".news-card",
   ".dp-card",
   ".tb-wrap",
-  ".footer-grid > *",
 ].join(",");
 
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
