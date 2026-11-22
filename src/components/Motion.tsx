@@ -4,8 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
 // Site motion, in the spirit of and.global:
-// - smooth, slightly gliding mouse-wheel scrolling (desktop only)
-// - blocks below the fold rise and fade in as they scroll into view, photos settle from a zoom
+// - blocks below the fold rise and fade in as they scroll into view
 // - the home hero drifts slower than the page (parallax) and the header is see-through over it
 // - key paragraphs fill in from grey to dark, word by word, as they are scrolled past
 // Nothing above the fold is hidden, nothing is hidden without JavaScript, and visitors who ask for
@@ -38,51 +37,6 @@ const TARGETS = [
 
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Wheel scrolling that eases towards its target instead of jumping. Keyboard, scrollbar, touch and
-// in-page links keep the browser's own scrolling; scrollable boxes inside the page scroll natively.
-function smoothWheel() {
-  if (reducedMotion() || !window.matchMedia("(pointer: fine)").matches) return () => {};
-  let target = window.scrollY;
-  let current = target;
-  let frame = 0;
-  const max = () => document.documentElement.scrollHeight - window.innerHeight;
-  const scrollsItself = (el: Element | null) => {
-    for (; el && el !== document.body; el = el.parentElement) {
-      const { overflowY } = getComputedStyle(el);
-      if ((overflowY === "auto" || overflowY === "scroll") && el.scrollHeight > el.clientHeight) return true;
-    }
-    return false;
-  };
-  const tick = () => {
-    current += (target - current) * 0.12;
-    if (Math.abs(target - current) < 0.5) current = target;
-    window.scrollTo({ top: current, behavior: "instant" });
-    frame = current === target ? 0 : requestAnimationFrame(tick);
-  };
-  const onWheel = (e: WheelEvent) => {
-    if (e.ctrlKey || e.defaultPrevented || Math.abs(e.deltaX) > Math.abs(e.deltaY) || scrollsItself(e.target as Element)) return;
-    e.preventDefault();
-    if (!frame) current = target = window.scrollY;
-    const step = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY;
-    target = Math.max(0, Math.min(max(), target + step));
-    if (!frame) frame = requestAnimationFrame(tick);
-  };
-  // Anything else that scrolls the page (keys, links, scrollbar) takes over from the wheel
-  const onOtherScroll = () => {
-    if (frame) cancelAnimationFrame(frame);
-    frame = 0;
-  };
-  window.addEventListener("wheel", onWheel, { passive: false });
-  window.addEventListener("keydown", onOtherScroll);
-  window.addEventListener("mousedown", onOtherScroll);
-  return () => {
-    onOtherScroll();
-    window.removeEventListener("wheel", onWheel);
-    window.removeEventListener("keydown", onOtherScroll);
-    window.removeEventListener("mousedown", onOtherScroll);
-  };
-}
-
 // Scroll-driven effects, updated once per frame while scrolling
 function scrollEffects() {
   const hero = document.querySelector<HTMLElement>(".home-hero");
@@ -93,8 +47,8 @@ function scrollEffects() {
     const vh = window.innerHeight;
     if (hero) {
       const y = Math.min(window.scrollY, hero.offsetHeight);
-      hero.style.setProperty("--hero-shift", `${y * 0.35}px`);
-      hero.style.setProperty("--hero-fade", String(1 - (y / hero.offsetHeight) * 0.9));
+      hero.style.setProperty("--hero-shift", `${y * 0.2}px`);
+      hero.style.setProperty("--hero-fade", String(1 - (y / hero.offsetHeight) * 0.5));
     }
     for (const el of scrubs) {
       const r = el.getBoundingClientRect();
@@ -119,8 +73,6 @@ function scrollEffects() {
 
 export function Motion() {
   const pathname = usePathname();
-
-  useEffect(() => smoothWheel(), []);
 
   useEffect(() => {
     const header = document.querySelector(".site-header");
@@ -168,7 +120,7 @@ export function Motion() {
       const parent = el.parentElement;
       const i = parent ? (order.get(parent) ?? 0) : 0;
       if (parent) order.set(parent, i + 1);
-      (el as HTMLElement).style.setProperty("--reveal-delay", `${Math.min(i, 5) * 90}ms`);
+      (el as HTMLElement).style.setProperty("--reveal-delay", `${Math.min(i, 5) * 60}ms`);
       el.classList.add("reveal");
       observer.observe(el);
     }

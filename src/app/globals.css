@@ -2427,24 +2427,15 @@ html[data-translating] body {
 /* ---------- Motion (see components/Motion.tsx) ---------- */
 .reveal {
   opacity: 0;
-  transform: translateY(48px);
+  transform: translateY(20px);
   transition:
-    opacity 0.9s ease var(--reveal-delay, 0ms),
-    transform 1s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+    opacity 0.6s ease var(--reveal-delay, 0ms),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
 }
 .reveal.is-in {
   opacity: 1;
   transform: none;
 }
-/* Photos settle from a slight zoom as their card comes in */
-.reveal img {
-  transform: scale(1.14);
-}
-.reveal.is-in img {
-  transform: none;
-  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
-}
-
 /* Paragraphs that fill in from grey to dark while scrolled past */
 .scrub.is-scrubbing {
   background: linear-gradient(90deg, var(--ink) var(--scrub, 0%), #b9c3cf calc(var(--scrub, 0%) + 6%));
@@ -2459,7 +2450,7 @@ html[data-translating] body {
 }
 .home-hero-inner {
   opacity: var(--hero-fade, 1);
-  transform: translateY(calc(var(--hero-shift, 0px) * -0.4));
+  transform: translateY(calc(var(--hero-shift, 0px) * -0.3));
   will-change: transform, opacity;
 }
 
