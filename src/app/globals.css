@@ -2629,3 +2629,10 @@ html[data-translating] body {
 .home-hero-actions {
   justify-content: center;
 }
+/* Hero title on two lines, the strategy line on one */
+.home-hero h1 {
+  max-width: 1100px;
+}
+.home-hero-lead {
+  max-width: 760px;
+}
