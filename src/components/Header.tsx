@@ -29,12 +29,7 @@ export function Header() {
     <header className="site-header" data-nosnippet>
       <div className="site-header-inner">
         <Link href="/" className="site-logo">
-          <img src={LOGO} alt="" />
-          <span className="site-name">
-            Монголын үйлдвэрлэл технологийн
-            <br />
-            паркуудын нэгдсэн холбоо
-          </span>
+          <img src={LOGO} alt="Монголын үйлдвэрлэл технологийн паркуудын нэгдсэн холбоо" />
         </Link>
         <button type="button" className="burger" aria-label="Цэс" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span />
