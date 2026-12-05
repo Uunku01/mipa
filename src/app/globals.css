@@ -2583,13 +2583,6 @@ html[data-translating] body {
   max-width: 100%;
   max-height: 68px;
   object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.75;
-  transition: filter 0.25s, opacity 0.25s;
-}
-.marquee-list li:hover img {
-  filter: none;
-  opacity: 1;
 }
 @keyframes marquee {
   to {

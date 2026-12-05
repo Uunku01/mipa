@@ -27,7 +27,7 @@ function Strip({ hidden }: { hidden?: boolean }) {
 }
 
 // Partner logos running right to left; the list is drawn twice so the loop has no gap.
-// Stops while hovered, and stands still for visitors who prefer reduced motion.
+// Logos in their own colours. Stops while hovered, and stands still for visitors who prefer reduced motion.
 export function PartnerMarquee() {
   return (
     <section className="hs marquee-section">
