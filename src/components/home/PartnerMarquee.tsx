@@ -30,7 +30,7 @@ function Strip({ hidden }: { hidden?: boolean }) {
 // Stops while hovered, and stands still for visitors who prefer reduced motion.
 export function PartnerMarquee() {
   return (
-    <section className="hs hs-tint marquee-section">
+    <section className="hs marquee-section">
       <div className="mp-wrap hs-head">
         <div>
           <p className="mp-eyebrow">ТҮНШ БАЙГУУЛЛАГУУД</p>

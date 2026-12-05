@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ABOUT, HERO, MEMBERSHIP, NEWS, SERVICES } from "@/content/home";
+import { ABOUT, HERO, MEMBERSHIP, NEWS } from "@/content/home";
 import { HEAVY_PARKS, LIGHT_PARKS } from "@/content/parks";
 import { CONTACT } from "@/content/site";
 import { SmartLink } from "@/components/SmartLink";
@@ -94,24 +94,9 @@ export function Landing() {
 
       <Purpose />
 
-      <section className="hs">
-        <div className="mp-wrap">
-          <SectionHead eyebrow={SERVICES.eyebrow} title={SERVICES.title} more={{ label: "Бүх үйлчилгээ", href: "/services" }} />
-          <div className="hs-services">
-            {SERVICES.items.map((s) => (
-              <article key={s.num}>
-                <span>{s.num}</span>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <PartnerMarquee />
 
-      <section className="hs">
+      <section className="hs hs-tint">
         <div className="mp-wrap">
           <SectionHead eyebrow={NEWS.eyebrow} title="Сүүлийн мэдээ" more={{ label: "Бүх мэдээ", href: "/news" }} />
           <div className="hs-news">
